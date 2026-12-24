@@ -1,0 +1,480 @@
+[
+ {
+  "date": "2026-12-18",
+  "winner": "Luigi Mangione",
+  "title": "Luigi_Mangione",
+  "views": 115920,
+  "baseline": 4398,
+  "spike": 26.4,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American killer (born 1998)",
+  "extract": "Luigi Nicholas Mangione is an American former computer engineer, data scientist, and video game creator who was convicted of shooting and killing Brian Thompson, the CEO of UnitedHealthcare in December 2024.",
+  "top5": [
+   {
+    "title": "Luigi_Mangione",
+    "name": "Luigi Mangione",
+    "views": 115920,
+    "baseline": 4398,
+    "spike": 26.4,
+    "extra_views": 111522,
+    "description": "American killer (born 1998)",
+    "extract": "Luigi Nicholas Mangione is an American former computer engineer, data scientist, and video game creator who was convicted of shooting and killing Brian Thompson, the CEO of UnitedHealthcare in December 2024.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Howard_Lutnick",
+    "name": "Howard Lutnick",
+    "views": 86841,
+    "baseline": 6646,
+    "spike": 13.1,
+    "extra_views": 80195,
+    "description": "American businessman and government official (born 1961)",
+    "extract": "Howard William Lutnick is an American businessman and government official who has served as the 41st United States secretary of commerce since 2025.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Anya_Taylor-Joy",
+    "name": "Anya Taylor-Joy",
+    "views": 78060,
+    "baseline": 12530,
+    "spike": 6.2,
+    "extra_views": 65530,
+    "description": "Actress (born 1996)",
+    "extract": "Anya-Josephine Marie Taylor-Joy is an actress. Her accolades include an Actor Award and Golden Globe Award, in addition to a nomination for a Primetime Emmy Award.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg/330px-Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Tommy_Tuberville",
+    "name": "Tommy Tuberville",
+    "views": 59831,
+    "baseline": 2426,
+    "spike": 24.7,
+    "extra_views": 57405,
+    "description": "American politician and football coach (born 1954)",
+    "extract": "Thomas Hawley Tuberville is an American politician, businessman, and retired college football coach and sports broadcaster who is the governor-elect of Alabama. Tuberville is a member of the Republican Party and has served since 2021 as a United States senator from Alabama.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tommy_tuberville.jpg/330px-Tommy_tuberville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tommy_tuberville.jpg/3840px-Tommy_tuberville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jeff_Bezos",
+    "name": "Jeff Bezos",
+    "views": 118402,
+    "baseline": 63100,
+    "spike": 1.9,
+    "extra_views": 55302,
+    "description": "American businessman (born 1964)",
+    "extract": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billionaires Index and Forbes, he was the world's wealthiest person from 2017 to 2021, and in 2026, his net worth was approximately US$284 billion. He is commonly considered part of the ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false
+ },
+ {
+  "date": "2026-12-19",
+  "winner": "Luigi Mangione",
+  "title": "Luigi_Mangione",
+  "views": 146952,
+  "baseline": 4398,
+  "spike": 33.4,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American killer (born 1998)",
+  "extract": "Luigi Nicholas Mangione is an American former computer engineer, data scientist, and video game creator who was convicted of shooting and killing Brian Thompson, the CEO of UnitedHealthcare in December 2024.",
+  "top5": [
+   {
+    "title": "Luigi_Mangione",
+    "name": "Luigi Mangione",
+    "views": 146952,
+    "baseline": 4398,
+    "spike": 33.4,
+    "extra_views": 142554,
+    "description": "American killer (born 1998)",
+    "extract": "Luigi Nicholas Mangione is an American former computer engineer, data scientist, and video game creator who was convicted of shooting and killing Brian Thompson, the CEO of UnitedHealthcare in December 2024.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 40
+   },
+   {
+    "title": "Tabby_Stoecker",
+    "name": "Tabby Stoecker",
+    "views": 114911,
+    "baseline": 210,
+    "spike": 547.2,
+    "extra_views": 114701,
+    "description": "British skeleton racer (born 2000)",
+    "extract": "Tabitha Clare Stoecker is a British skeleton racer. Partnering with Matt Weston, she became an Olympic champion in the inaugural edition of the mixed team event at the 2026 Winter Olympics in Milano-Cortina. She is a two-time IBSF World Championships silver medallist in the same event.",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Delta_Goodrem",
+    "name": "Delta Goodrem",
+    "views": 108393,
+    "baseline": 4901,
+    "spike": 22.1,
+    "extra_views": 103492,
+    "description": "Australian singer-songwriter (born 1984)",
+    "extract": "Delta Lea Goodrem is an Australian singer, songwriter and actress. She has a total of nine number-one singles and 17 top-ten hits on the ARIA Singles Chart. She has sold over nine million albums globally and overall has won three World Music Awards, 12 ARIA Music Awards, an MTV Video Music Award and several other awards.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ESC_2026_Delta_Goodrem_014_%28cropped%29.jpg/330px-ESC_2026_Delta_Goodrem_014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/90/ESC_2026_Delta_Goodrem_014_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bear_Bachmeier",
+    "name": "Bear Bachmeier",
+    "views": 96619,
+    "baseline": 522,
+    "spike": 185.3,
+    "extra_views": 96097,
+    "description": "American football player (born 2006)",
+    "extract": "Michael \"Bear\" Bachmeier is an American college football quarterback for the BYU Cougars.",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Geneviève_Bujold",
+    "name": "Geneviève Bujold",
+    "views": 92395,
+    "baseline": 565,
+    "spike": 163.5,
+    "extra_views": 91830,
+    "description": "Canadian actress (1942–2026)",
+    "extract": "Geneviève Bujold was a Canadian actress. For her portrayal of Anne Boleyn in the period drama film Anne of the Thousand Days (1969), Bujold received a nomination for the Academy Award for Best Actress. Her other film credits include The Trojan Women (1971), Earthquake (1974), Obsession (1976), Coma (1978), Murder by Decree (1979), Tightrope (1984), Choose Me (1984), Dead Ringers (1988), The House ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Genevi%C3%A8ve_Bujold_-_1969.jpg/330px-Genevi%C3%A8ve_Bujold_-_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Genevi%C3%A8ve_Bujold_-_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "gdelt"
+  ],
+  "seed": false
+ },
+ {
+  "date": "2026-12-20",
+  "winner": "Antti Niemi",
+  "title": "Antti_Niemi_(ice_hockey)",
+  "views": 159268,
+  "baseline": 43,
+  "spike": 3703.9,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Finnish ice hockey player (1983–2026)",
+  "extract": "Antti Niemi was a Finnish professional ice hockey player who played as a goaltender. During the 2009–10 season, as a member of the Chicago Blackhawks, he became the first Finnish goaltender to win the Stanley Cup. He also played for the San Jose Sharks, Dallas Stars, Pittsburgh Penguins, Florida Panthers, and Montreal Canadiens.",
+  "top5": [
+   {
+    "title": "Antti_Niemi_(ice_hockey)",
+    "name": "Antti Niemi",
+    "views": 159268,
+    "baseline": 43,
+    "spike": 3703.9,
+    "extra_views": 159225,
+    "description": "Finnish ice hockey player (1983–2026)",
+    "extract": "Antti Niemi was a Finnish professional ice hockey player who played as a goaltender. During the 2009–10 season, as a member of the Chicago Blackhawks, he became the first Finnish goaltender to win the Stanley Cup. He also played for the San Jose Sharks, Dallas Stars, Pittsburgh Penguins, Florida Panthers, and Montreal Canadiens.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Antti_Niemi_4_2017-10-04.jpg/330px-Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nick_Cannon",
+    "name": "Nick Cannon",
+    "views": 109456,
+    "baseline": 7678,
+    "spike": 14.3,
+    "extra_views": 101778,
+    "description": "American comedian (born 1980)",
+    "extract": "Nicholas Scott Cannon is an American comedian, actor, and rapper. He began his career on Nickelodeon's All That before going on to host Wild 'n Out, America's Got Talent, Lip Sync Battle Shorties, and The Masked Singer.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Beau_Greaves",
+    "name": "Beau Greaves",
+    "views": 89076,
+    "baseline": 676,
+    "spike": 131.8,
+    "extra_views": 88400,
+    "description": "English darts player (born 2004)",
+    "extract": "Beau Greaves is an English professional darts player who competes in Professional Darts Corporation (PDC) events and previously competed in World Darts Federation (WDF) and British Darts Organisation (BDO) events. She is a three-time women's world champion, having won three consecutive WDF World Darts Championship titles. She is a three-time Women's World Matchplay champion and has won a record 61",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Beau_Greaves_in_2026.jpg/330px-Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "John_Tuggle",
+    "name": "John Tuggle",
+    "views": 106385,
+    "baseline": 20104,
+    "spike": 5.3,
+    "extra_views": 86281,
+    "description": "American football player (1961–1986)",
+    "extract": "John Davis Tuggle was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two ye",
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Timothée_Chalamet",
+    "name": "Timothée Chalamet",
+    "views": 91047,
+    "baseline": 16944,
+    "spike": 5.4,
+    "extra_views": 74103,
+    "description": "American and French actor (born 1995)",
+    "extract": "Timothée Hal Chalamet is an American and French actor. Known for his work in a diverse range of films, he is the recipient of numerous accolades including an Actor Award, a Golden Globe Award, and two Critics' Choice Awards, in addition to nominations for four Academy Awards, six BAFTAs, and a Grammy Award. His films as an actor have grossed over US$4.6 billion worldwide.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false
+ },
+ {
+  "date": "2026-12-21",
+  "winner": "Frankie Valli",
+  "title": "Frankie_Valli",
+  "views": 633832,
+  "baseline": 2438,
+  "spike": 260.0,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American singer (1934–2026)",
+  "extract": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor voice.",
+  "top5": [
+   {
+    "title": "Frankie_Valli",
+    "name": "Frankie Valli",
+    "views": 633832,
+    "baseline": 2438,
+    "spike": 260.0,
+    "extra_views": 631394,
+    "description": "American singer (1934–2026)",
+    "extract": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor voice.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg/330px-Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Lance_Henriksen",
+    "name": "Lance Henriksen",
+    "views": 323468,
+    "baseline": 1260,
+    "spike": 256.7,
+    "extra_views": 322208,
+    "description": "American actor (1940–2026)",
+    "extract": "Lance James Henriksen was an American actor. He was known for his roles in various science fiction, action and horror genre productions, including Bishop in the Alien film franchise and Frank Black in the television series Millennium (1996–1999), for which he received three Golden Globe Awards nominations, and The X-Files (1999).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg/330px-Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Lance_Henriksen_Dragon_Con_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nick_Cannon",
+    "name": "Nick Cannon",
+    "views": 109476,
+    "baseline": 8772,
+    "spike": 12.5,
+    "extra_views": 100704,
+    "description": "American comedian (born 1980)",
+    "extract": "Nicholas Scott Cannon is an American comedian, actor, and rapper. He began his career on Nickelodeon's All That before going on to host Wild 'n Out, America's Got Talent, Lip Sync Battle Shorties, and The Masked Singer.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bob_Gaudio",
+    "name": "Bob Gaudio",
+    "views": 84558,
+    "baseline": 494,
+    "spike": 171.3,
+    "extra_views": 84064,
+    "description": "American songwriter and musician (born 1942)",
+    "extract": "Robert John Gaudio is an American singer, songwriter, musician and record producer, best known as the keyboardist and backing vocalist of the 1960s pop rock band The Four Seasons. Gaudio wrote or co-wrote the vast majority of the group's music, including hits like \"Sherry\" and \"December, 1963 \", as well as \"Can't Take My Eyes Off You\" for Frankie Valli. Though he stopped performing live with the b",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Four_Seasons_%28Gaudio%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Four_Seasons_%28Gaudio%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Carol_Kirkwood",
+    "name": "Carol Kirkwood",
+    "views": 80269,
+    "baseline": 178,
+    "spike": 450.9,
+    "extra_views": 80091,
+    "description": "Scottish weather presenter (born 1962)",
+    "extract": "Carol Anne Kirkwood is a retired Scottish weather presenter. She was trained by the Met Office and worked for the BBC between 1998 and 2026. She is best known for being the main weather presenter for BBC Breakfast for over 25 years. She is also a published author.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Carol_Kirkwood_2008-08-08.jpg/330px-Carol_Kirkwood_2008-08-08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Carol_Kirkwood_2008-08-08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false
+ },
+ {
+  "date": "2026-12-22",
+  "winner": "Tommy DeVito",
+  "title": "Tommy_DeVito_(American_football)",
+  "views": 241253,
+  "baseline": 2620,
+  "spike": 92.1,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "NFL quarterback (born 1998)",
+  "extract": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023 and joined the Patriots two years later. He is known for",
+  "top5": [
+   {
+    "title": "Tommy_DeVito_(American_football)",
+    "name": "Tommy DeVito",
+    "views": 241253,
+    "baseline": 2620,
+    "spike": 92.1,
+    "extra_views": 238633,
+    "description": "NFL quarterback (born 1998)",
+    "extract": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023 and joined the Patriots two years later. He is known for",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Frankie_Valli",
+    "name": "Frankie Valli",
+    "views": 186284,
+    "baseline": 2438,
+    "spike": 76.4,
+    "extra_views": 183846,
+    "description": "American singer (1934–2026)",
+    "extract": "Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor voice.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg/330px-Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Richard_Portnow",
+    "name": "Richard Portnow",
+    "views": 158334,
+    "baseline": 182,
+    "spike": 872.4,
+    "extra_views": 158152,
+    "description": "American actor (1947–2026)",
+    "extract": "Richard Portnow was an American actor known for Good Morning, Vietnam, Barton Fink, Kindergarten Cop, Sister Act, Bogus, Law Abiding Citizen, Private Parts, The Sopranos, Trumbo, Find Me Guilty, and Boston Legal.",
+    "photo": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/d/d6/Richard_Portnow_in_Suits_%28TV_Series%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Rav_Wilding",
+    "name": "Rav Wilding",
+    "views": 121790,
+    "baseline": 762,
+    "spike": 159.9,
+    "extra_views": 121028,
+    "description": "British television personality and former police officer (born 1977)",
+    "extract": "Ravin Mika Wilding is a British television presenter and former police officer who served with the British Transport Police and Metropolitan Police Service.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rav_Wilding_TV_Presenter.jpg/330px-Rav_Wilding_TV_Presenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Rav_Wilding_TV_Presenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bo_Bragason",
+    "name": "Bo Bragason",
+    "views": 94089,
+    "baseline": 1822,
+    "spike": 51.6,
+    "extra_views": 92267,
+    "description": "British actress (born 2004)",
+    "extract": "Bo Bragason is an English actress. On television, she is known for her roles in the BBC One series Three Girls (2017), The Jetty (2024) and King & Conqueror (2025), the Disney+ series Renegade Nell (2024), and the Amazon Prime Video series Sterling Point (2026). She began acting in the 2007 film Hidden Love, performed motion capture for Kingsglaive: Final Fantasy XV (2016), and will star as Prince",
+    "photo": "",
+    "photo_original": ""
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews"
+  ],
+  "seed": false
+ },
+ {
+  "date": "2026-12-23",
+  "winner": "Clint Eastwood",
+  "title": "Clint_Eastwood",
+  "views": 4144898,
+  "baseline": 12358,
+  "spike": 335.4,
+  "why": "Clint Eastwood died on December 22 at age 96.",
+  "why_source": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actor and filmmaker (1930–2026)",
+  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+  "top5": [
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 4144898,
+    "baseline": 12358,
+    "spike": 335.4,
+    "extra_views": 4132540,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 40
+   },
+   {
+    "title": "Scott_Eastwood",
+    "name": "Scott Eastwood",
+    "views": 350912,
+    "baseline": 2912,
+    "spike": 120.5,
+    "extra_views": 348000,
+    "description": "American actor and producer (born 1986)",
+    "extract": "Scott Eastwood is an American actor. The son of the Hollywood actor Clint Eastwood, he has starred in several of his father's films, including Flags of Our Fathers (2006), Gran Torino (2008), Invictus (2009), and Trouble with the Curve (2012). He also starred in Fury (2014), The Longest Ride (2015), Suicide Squad (2016), Snowden (2016), The Fate of the Furious (2017), Pacific Rim Uprising (2018), ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/3840px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Sondra_Locke",
+    "name": "Sondra Locke",
+    "views": 349810,
+    "baseline": 2277,
+    "spike": 153.6,
+    "extra_views": 347533,
+    "description": "American actress (1944–2018)",
+    "extract": "Sandra Louise Anderson, professionally known as Sondra Locke, was an American actress and director.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sondra_Locke_1969.jpg/330px-Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Francesca_Eastwood",
+    "name": "Francesca Eastwood",
+    "views": 228492,
+    "baseline": 1284,
+    "spike": 177.9,
+    "extra_views": 227208,
+    "description": "American television personality",
+    "extract": "Francesca Ruth Fisher-Eastwood is an American actress, socialite, and television personality. The daughter of Clint Eastwood and Frances Fisher, she garnered attention starring with her family on the E! reality series Mrs. Eastwood & Company (2012). She is best known for her roles in films such as Jersey Boys (2014), Final Girl (2015), Outlaws and Angels (2016), M.F.A., The Vault, and Old (2021). ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Frances_Fisher",
+    "name": "Frances Fisher",
+    "views": 225857,
+    "baseline": 2238,
+    "spike": 100.9,
+    "extra_views": 223619,
+    "description": "American actress (born 1952)",
+    "extract": "Frances Louise Fisher is an American actress. She began her career in theater and later starred as Detective Deborah Saxon in the ABC daytime soap opera The Edge of Night (1976–1981). In film, she is known for her roles in Unforgiven (1992), Titanic (1997), True Crime (1999), House of Sand and Fog (2003), Laws of Attraction (2004), The Kingdom (2007), In the Valley of Elah (2007), Jolene (2008), T",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FrancesFisher-byPhilipRomano.jpg/330px-FrancesFisher-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FrancesFisher-byPhilipRomano.jpg/3840px-FrancesFisher-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "gdelt"
+  ],
+  "seed": false
+ }
+]
