@@ -32,11 +32,13 @@ jobs:
             cp -a yesterdayfamous/. .
             rm -rf yesterdayfamous yesterdayfamous-site.zip
           fi
-          rm -f .github/workflows/unpack.yml
+          if [ -f .github/workflows/daily.yml ]; then
+            mv .github/workflows/daily.yml .github/daily.yml.pending
+          fi
           test -f README.md
           test -f data/days.json
           test -f scripts/build_site.py
-          test -f .github/workflows/daily.yml
+          test -f .github/daily.yml.pending
           test -f site/index.html
           ls -la
           ls -la site
