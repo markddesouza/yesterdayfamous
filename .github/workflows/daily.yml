@@ -7,10 +7,19 @@ on:
 
 permissions:
   contents: write            # commit the new day + rebuilt site back to the repo
+  pages: write               # deploy site/ to GitHub Pages
+  id-token: write            # required by actions/deploy-pages
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   compute-and-build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,4 +36,13 @@ jobs:
           git add data/days.json site/
           git diff --cached --quiet || git commit -m "Yesterday: $(date -u -d yesterday +%F)"
           git push
-      # Cloudflare Pages watches the repo and deploys site/ on every push.
+      # Deploy the rebuilt site/ to GitHub Pages.
+      # (If Cloudflare Pages is connected later, it can watch the repo and
+      # deploy site/ on every push instead.)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
