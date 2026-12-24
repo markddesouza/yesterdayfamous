@@ -407,7 +407,7 @@
   "why_source": "https://en.wikipedia.org/wiki/Clint_Eastwood",
   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American actor and filmmaker (1930–2026)",
-  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, ",
   "top5": [
    {
     "title": "Clint_Eastwood",
@@ -417,10 +417,9 @@
     "spike": 335.4,
     "extra_views": 4132540,
     "description": "American actor and filmmaker (1930–2026)",
-    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, ",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "gdelt_mentions": 40
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    },
    {
     "title": "Scott_Eastwood",
@@ -430,7 +429,7 @@
     "spike": 120.5,
     "extra_views": 348000,
     "description": "American actor and producer (born 1986)",
-    "extract": "Scott Eastwood is an American actor. The son of the Hollywood actor Clint Eastwood, he has starred in several of his father's films, including Flags of Our Fathers (2006), Gran Torino (2008), Invictus (2009), and Trouble with the Curve (2012). He also starred in Fury (2014), The Longest Ride (2015), Suicide Squad (2016), Snowden (2016), The Fate of the Furious (2017), Pacific Rim Uprising (2018), ",
+    "extract": "Scott Eastwood is an American actor. The son of the late Hollywood actor Clint Eastwood, he has starred in several of his father's films, including Flags of Our Fathers (2006), Gran Torino (2008), Invictus (2009), and Trouble with the Curve (2012). He also starred in Fury (2014), The Longest Ride (2015), Suicide Squad (2016), Snowden (2016), The Fate of the Furious (2017), Pacific Rim Uprising (20",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/3840px-Scott_Eastwood_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
@@ -472,8 +471,7 @@
    }
   ],
   "sources": [
-   "wikipedia-pageviews",
-   "gdelt"
+   "wikipedia-pageviews"
   ],
   "seed": false
  }
