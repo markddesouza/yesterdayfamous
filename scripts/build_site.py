@@ -467,9 +467,20 @@ def main():
     archive_extra = (f'<h2 class="section">All months</h2><ul class="past">{month_links}</ul>'
                      f'<a class="more" href="../stats/index.html">Stats &rarr;</a> · '
                      f'<a class="more" href="../feed.xml">RSS</a>')
-    (SITE / "archive" / "index.html").write_text(
-        calendar_page(ly, lm, by_date, months, latest["date"],
-                      canonical="/archive/", extra_html=archive_extra))
+    archive_index = calendar_page(ly, lm, by_date, months, latest["date"],
+                      canonical="/archive/", extra_html=archive_extra)
+    # Guard against stale/partial archive navigation (live index once showed
+    # only Jan+Dec while Feb-Nov calendars existed): every month in the data
+    # must be linked from the index, and prev/next must chain through all.
+    for ym in months:
+        assert f'href="{ym}.html"' in archive_index, f"archive index missing {ym}"
+    for i, ym in enumerate(months):
+        html = (SITE / "archive" / f"{ym}.html").read_text()
+        if i > 0:
+            assert f'href="{months[i-1]}.html"' in html, f"{ym} prev != {months[i-1]}"
+        if i < len(months) - 1:
+            assert f'href="{months[i+1]}.html"' in html, f"{ym} next != {months[i+1]}"
+    (SITE / "archive" / "index.html").write_text(archive_index)
 
     people = {p["name"] for d in days for p in d.get("top5", [])}
     people |= {d["winner"] for d in days}
