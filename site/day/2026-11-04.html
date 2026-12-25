@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/85/Deportivo_da_Coru%C3%B1a_-_CD_Castell%C3%B3n%2C_ida_da_final_da_Primeira_RFEF_2023-24_-_13_%28Jes%C3%BAs_de_Miguel%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Jesús de Miguel" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/jesus-de-miguel.html">Jesús de Miguel</a><div class="meta"><a class="d" href="../day/2026-11-03.html">Nov 3, 2026</a> · <b>585,057</b> additional views · 195020&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Haley_Stevens%2C_official_portrait%2C_116th_Congress.jpg/960px-Haley_Stevens%2C_official_portrait%2C_116th_Congress.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Haley Stevens" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/haley-stevens.html">Haley Stevens</a><div class="meta"><a class="d" href="../day/2026-11-02.html">Nov 2, 2026</a> · <b>546,182</b> additional views · 253.5&times; usual</div></span><span class="chip">Politics · mixed</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Haley_Stevens%2C_official_portrait%2C_116th_Congress.jpg/960px-Haley_Stevens%2C_official_portrait%2C_116th_Congress.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Haley Stevens" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/haley-stevens.html">Haley Stevens</a><div class="meta"><a class="d" href="../day/2026-11-01.html">Nov 1, 2026</a> · <b>358,118</b> additional views · 177.4&times; usual</div></span><span class="chip">Politics · mixed</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Patrick_Stewart_1999_%28retouch%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Patrick Stewart" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/patrick-stewart.html">Patrick Stewart</a><div class="meta"><a class="d" href="../day/2026-10-31.html">Oct 31, 2026</a> · <b>446,299</b> additional views · 117.8&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Patrick_Stewart_1999_%28retouch%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Patrick Stewart" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/patrick-stewart.html">Patrick Stewart</a><div class="meta"><a class="d" href="../day/2026-10-30.html">Oct 30, 2026</a> · <b>1,878,566</b> additional views · 492.7&times; usual</div></span><span class="chip neg">Death · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Gina_Hinojosa_in_February_2026.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Gina Hinojosa" loading="lazy"><span class="who"><a href="../person/gina-hinojosa.html">Gina Hinojosa</a><div class="meta">1,242,354 views · 148&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Senator-elect_James_Talarico_meets_Senator_John_Cornyn_%28cropped%29.jpg/960px-Senator-elect_James_Talarico_meets_Senator_John_Cornyn_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="James Talarico" loading="lazy"><span class="who"><a href="../person/james-talarico.html">James Talarico</a><div class="meta">1,256,040 views · 32.9&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/960px-Jon_Ossoff_Senate_Portrait_2021.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Jon Ossoff" loading="lazy"><span class="who"><a href="../person/jon-ossoff.html">Jon Ossoff</a><div class="meta">611,863 views · 31.1&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Keisha_Lance_Bottoms.jpg/960px-Keisha_Lance_Bottoms.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Keisha Lance Bottoms" loading="lazy"><span class="who"><a href="../person/keisha-lance-bottoms.html">Keisha Lance Bottoms</a><div class="meta">431,379 views · 101.1&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

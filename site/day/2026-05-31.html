@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Andoni_Iraola_Liverpool_FC_20261103_%283%29.JPG/960px-Andoni_Iraola_Liverpool_FC_20261103_%283%29.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Andoni Iraola" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/andoni-iraola.html">Andoni Iraola</a><div class="meta"><a class="d" href="../day/2026-05-30.html">May 30, 2026</a> · <b>250,284</b> additional views · 52.2&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude-Lemieux-circa-1999-2000.jpg/960px-Claude-Lemieux-circa-1999-2000.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Claude Lemieux" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/claude-lemieux.html">Claude Lemieux</a><div class="meta"><a class="d" href="../day/2026-05-29.html">May 29, 2026</a> · <b>347,046</b> additional views · 1276.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude-Lemieux-circa-1999-2000.jpg/960px-Claude-Lemieux-circa-1999-2000.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Claude Lemieux" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/claude-lemieux.html">Claude Lemieux</a><div class="meta"><a class="d" href="../day/2026-05-28.html">May 28, 2026</a> · <b>375,550</b> additional views · 1453.8&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/K_Paxton.jpg/960px-K_Paxton.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ken Paxton" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ken-paxton.html">Ken Paxton</a><div class="meta"><a class="d" href="../day/2026-05-27.html">May 27, 2026</a> · <b>186,775</b> additional views · 129.1&times; usual</div></span><span class="chip">Politics · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jalen_Brunson_2023_%28cropped%29.jpg/960px-Jalen_Brunson_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Jalen Brunson" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/jalen-brunson.html">Jalen Brunson</a><div class="meta"><a class="d" href="../day/2026-05-26.html">May 26, 2026</a> · <b>145,511</b> additional views · 21.4&times; usual</div></span><span class="chip">Sports · unknown</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Mitch_Johnson_%28cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Mitch Johnson" loading="lazy"><span class="who"><a href="../person/mitch-johnson.html">Mitch Johnson</a><div class="meta">173,690 views · 26.1&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Callum_Turner-69856_%28cropped%29.jpg/960px-Callum_Turner-69856_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Callum Turner" loading="lazy"><span class="who"><a href="../person/callum-turner.html">Callum Turner</a><div class="meta">166,869 views · 20.6&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kelly_Curtis_%281979%29.jpg/960px-Kelly_Curtis_%281979%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Kelly Curtis" loading="lazy"><span class="who"><a href="../person/kelly-curtis.html">Kelly Curtis</a><div class="meta">149,941 views · 185.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Dylan_Harper_in_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Dylan Harper" loading="lazy"><span class="who"><a href="../person/dylan-harper.html">Dylan Harper</a><div class="meta">122,389 views · 16.5&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

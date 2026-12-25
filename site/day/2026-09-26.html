@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Lizzie_Borden_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Lizzie Borden" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lizzie-borden.html">Lizzie Borden</a><div class="meta"><a class="d" href="../day/2026-09-25.html">Sep 25, 2026</a> · <b>388,903</b> additional views · 22.4&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Lizzie_Borden_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Lizzie Borden" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lizzie-borden.html">Lizzie Borden</a><div class="meta"><a class="d" href="../day/2026-09-24.html">Sep 24, 2026</a> · <b>466,317</b> additional views · 27.4&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Lizzie_Borden_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Lizzie Borden" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lizzie-borden.html">Lizzie Borden</a><div class="meta"><a class="d" href="../day/2026-09-23.html">Sep 23, 2026</a> · <b>576,667</b> additional views · 35.1&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Lizzie_Borden_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Lizzie Borden" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lizzie-borden.html">Lizzie Borden</a><div class="meta"><a class="d" href="../day/2026-09-22.html">Sep 22, 2026</a> · <b>674,244</b> additional views · 42.2&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/71/Lizzie_Borden_1890.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Lizzie Borden" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lizzie-borden.html">Lizzie Borden</a><div class="meta"><a class="d" href="../day/2026-09-21.html">Sep 21, 2026</a> · <b>802,093</b> additional views · 50.1&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ted_Kaczynski_2_%28cropped%29.jpg/960px-Ted_Kaczynski_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ted Kaczynski" loading="lazy"><span class="who"><a href="../person/ted-kaczynski.html">Ted Kaczynski</a><div class="meta">380,524 views · 27&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Justin_Verlander_in_2016.jpg/960px-Justin_Verlander_in_2016.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Justin Verlander" loading="lazy"><span class="who"><a href="../person/justin-verlander.html">Justin Verlander</a><div class="meta">205,729 views · 122.9&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Aileen_Wuornos_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Aileen Wuornos" loading="lazy"><span class="who"><a href="../person/aileen-wuornos.html">Aileen Wuornos</a><div class="meta">121,362 views · 24.9&times; usual</div></span></li><li><span class="rank">5</span><span class="thumb initials">CP</span><span class="who"><a href="../person/christa-pike.html">Christa Pike</a><div class="meta">131,011 views · 5.5&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

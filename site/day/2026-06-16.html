@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Oliver_Tree%2C_cantante_en_2022_%283x4_cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Oliver Tree" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/oliver-tree.html">Oliver Tree</a><div class="meta"><a class="d" href="../day/2026-06-15.html">Jun 15, 2026</a> · <b>1,494,302</b> additional views · 1754.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Oliver_Tree%2C_cantante_en_2022_%283x4_cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Oliver Tree" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/oliver-tree.html">Oliver Tree</a><div class="meta"><a class="d" href="../day/2026-06-14.html">Jun 14, 2026</a> · <b>1,507,816</b> additional views · 1770.7&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg/960px-Folarin_Balogun_Australia_v_USA_19_June_2026-64.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Folarin Balogun" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/folarin-balogun.html">Folarin Balogun</a><div class="meta"><a class="d" href="../day/2026-06-13.html">Jun 13, 2026</a> · <b>955,746</b> additional views · 336.2&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/9/9f/David_Hockney_in_Washington_Square_Park_%281977%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="David Hockney" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/david-hockney.html">David Hockney</a><div class="meta"><a class="d" href="../day/2026-06-12.html">Jun 12, 2026</a> · <b>286,198</b> additional views · 348.1&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/03/OG_Anunoby_%2841708749222%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="OG Anunoby" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/og-anunoby.html">OG Anunoby</a><div class="meta"><a class="d" href="../day/2026-06-11.html">Jun 11, 2026</a> · <b>481,186</b> additional views · 71.3&times; usual</div></span><span class="chip">Sports · unknown</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/960px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Kylian Mbappé" loading="lazy"><span class="who"><a href="../person/kylian-mbappe.html">Kylian Mbappé</a><div class="meta">382,926 views · 22.7&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Vozinha_Fifa_World_Cup_2026_Saudia_Arabia_vs_Cabo_Verde_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Vozinha" loading="lazy"><span class="who"><a href="../person/vozinha.html">Vozinha</a><div class="meta">228,546 views · 471.2&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Elijah_Just_%28cropped%29.jpg/960px-Elijah_Just_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Elijah Just" loading="lazy"><span class="who"><a href="../person/elijah-just.html">Elijah Just</a><div class="meta">226,374 views · 557.6&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Erling Haaland" loading="lazy"><span class="who"><a href="../person/erling-haaland.html">Erling Haaland</a><div class="meta">204,725 views · 14.1&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

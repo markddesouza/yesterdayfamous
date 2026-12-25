@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AnneHathaway-byPhilipRomano-Crop.jpg/960px-AnneHathaway-byPhilipRomano-Crop.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anne Hathaway" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/anne-hathaway.html">Anne Hathaway</a><div class="meta"><a class="d" href="../day/2026-06-19.html">Jun 19, 2026</a> · <b>418,505</b> additional views · 29.9&times; usual</div></span><span class="chip">Entertainment · unknown</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Daveigh_Chase_LF_adjusted.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Daveigh Chase" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/daveigh-chase.html">Daveigh Chase</a><div class="meta"><a class="d" href="../day/2026-06-18.html">Jun 18, 2026</a> · <b>728,113</b> additional views · 1078.1&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Lionel Messi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lionel-messi.html">Lionel Messi</a><div class="meta"><a class="d" href="../day/2026-06-17.html">Jun 17, 2026</a> · <b>681,597</b> additional views · 27&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Oliver_Tree%2C_cantante_en_2022_%283x4_cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Oliver Tree" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/oliver-tree.html">Oliver Tree</a><div class="meta"><a class="d" href="../day/2026-06-16.html">Jun 16, 2026</a> · <b>472,901</b> additional views · 556&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Oliver_Tree%2C_cantante_en_2022_%283x4_cropped%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Oliver Tree" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/oliver-tree.html">Oliver Tree</a><div class="meta"><a class="d" href="../day/2026-06-15.html">Jun 15, 2026</a> · <b>1,494,302</b> additional views · 1754.9&times; usual</div></span><span class="chip neg">Death · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/960px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Deniz Undav" loading="lazy"><span class="who"><a href="../person/deniz-undav.html">Deniz Undav</a><div class="meta">456,036 views · 217.9&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AnneHathaway-byPhilipRomano-Crop.jpg/960px-AnneHathaway-byPhilipRomano-Crop.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anne Hathaway" loading="lazy"><span class="who"><a href="../person/anne-hathaway.html">Anne Hathaway</a><div class="meta">297,747 views · 20.5&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Brian_Brobbey_Leeds_v_Sunderland_30_July_2026-107_%28cropped%29.jpg/960px-Brian_Brobbey_Leeds_v_Sunderland_30_July_2026-107_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Brian Brobbey" loading="lazy"><span class="who"><a href="../person/brian-brobbey.html">Brian Brobbey</a><div class="meta">177,873 views · 128.4&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Daveigh_Chase_LF_adjusted.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Daveigh Chase" loading="lazy"><span class="who"><a href="../person/daveigh-chase.html">Daveigh Chase</a><div class="meta">165,798 views · 232.5&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

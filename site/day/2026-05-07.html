@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ted_Turner_April_1985_%28cropped%29.jpg/960px-Ted_Turner_April_1985_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ted Turner" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ted-turner.html">Ted Turner</a><div class="meta"><a class="d" href="../day/2026-05-06.html">May 6, 2026</a> · <b>834,714</b> additional views · 344.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d8/JosephVijay.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="C. Joseph Vijay" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/c-joseph-vijay.html">C. Joseph Vijay</a><div class="meta"><a class="d" href="../day/2026-05-05.html">May 5, 2026</a> · <b>510,678</b> additional views · 57.8&times; usual</div></span><span class="chip pos">Politics · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d8/JosephVijay.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="C. Joseph Vijay" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/c-joseph-vijay.html">C. Joseph Vijay</a><div class="meta"><a class="d" href="../day/2026-05-04.html">May 4, 2026</a> · <b>794,496</b> additional views · 90.6&times; usual</div></span><span class="chip">Politics · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/960px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Michael Jackson" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/michael-jackson.html">Michael Jackson</a><div class="meta"><a class="d" href="../day/2026-05-03.html">May 3, 2026</a> · <b>265,924</b> additional views · 7.4&times; usual</div></span><span class="chip">Entertainment · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Alex_Zanardi_%28cropped%29.JPG/960px-Alex_Zanardi_%28cropped%29.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Alex Zanardi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/alex-zanardi.html">Alex Zanardi</a><div class="meta"><a class="d" href="../day/2026-05-02.html">May 2, 2026</a> · <b>294,920</b> additional views · 674.3&times; usual</div></span><span class="chip neg">Death · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/David_Attenborough_in_2025.jpg/960px-David_Attenborough_in_2025.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="David Attenborough" loading="lazy"><span class="who"><a href="../person/david-attenborough.html">David Attenborough</a><div class="meta">213,285 views · 12.8&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d8/JosephVijay.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="C. Joseph Vijay" loading="lazy"><span class="who"><a href="../person/c-joseph-vijay.html">C. Joseph Vijay</a><div class="meta">173,413 views · 18.3&times; usual</div></span></li><li><span class="rank">4</span><span class="thumb initials">RB</span><span class="who"><a href="../person/r-b-choudary.html">R. B. Choudary</a><div class="meta">119,515 views · 553.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jane_Fonda_gaslit-65.jpg/960px-Jane_Fonda_gaslit-65.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Jane Fonda" loading="lazy"><span class="who"><a href="../person/jane-fonda.html">Jane Fonda</a><div class="meta">119,018 views · 22.7&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

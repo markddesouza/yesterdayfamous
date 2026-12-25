@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fery_WMQ22_%2813%29_%2852191184348%29.jpg/960px-Fery_WMQ22_%2813%29_%2852191184348%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Arthur Fery" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/arthur-fery.html">Arthur Fery</a><div class="meta"><a class="d" href="../day/2026-07-08.html">Jul 8, 2026</a> · <b>595,912</b> additional views · 500.3&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Erling Haaland" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/erling-haaland.html">Erling Haaland</a><div class="meta"><a class="d" href="../day/2026-07-07.html">Jul 7, 2026</a> · <b>554,478</b> additional views · 6.6&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Erling Haaland" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/erling-haaland.html">Erling Haaland</a><div class="meta"><a class="d" href="../day/2026-07-06.html">Jul 6, 2026</a> · <b>1,129,069</b> additional views · 13&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Erling Haaland" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/erling-haaland.html">Erling Haaland</a><div class="meta"><a class="d" href="../day/2026-07-05.html">Jul 5, 2026</a> · <b>803,857</b> additional views · 10.4&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Vozinha_Fifa_World_Cup_2026_Saudia_Arabia_vs_Cabo_Verde_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Vozinha" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/vozinha.html">Vozinha</a><div class="meta"><a class="d" href="../day/2026-07-04.html">Jul 4, 2026</a> · <b>509,675</b> additional views · 52.6&times; usual</div></span><span class="chip">Sports · unknown</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Erling Haaland" loading="lazy"><span class="who"><a href="../person/erling-haaland.html">Erling Haaland</a><div class="meta">510,106 views · 4.6&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/960px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Kylian Mbappé" loading="lazy"><span class="who"><a href="../person/kylian-mbappe.html">Kylian Mbappé</a><div class="meta">461,866 views · 5.9&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fery_WMQ22_%2813%29_%2852191184348%29.jpg/960px-Fery_WMQ22_%2813%29_%2852191184348%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Arthur Fery" loading="lazy"><span class="who"><a href="../person/arthur-fery.html">Arthur Fery</a><div class="meta">216,737 views · 130.1&times; usual</div></span></li><li><span class="rank">5</span><span class="thumb initials">RS</span><span class="who"><a href="../person/robert-sullivan-judoka.html">Robert Sullivan (judoka)</a><div class="meta">170,768 views · 691.4&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

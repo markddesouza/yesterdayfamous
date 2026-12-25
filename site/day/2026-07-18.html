@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/df/Brenda_Fricker_%282106633526%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Brenda Fricker" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/brenda-fricker.html">Brenda Fricker</a><div class="meta"><a class="d" href="../day/2026-07-17.html">Jul 17, 2026</a> · <b>292,317</b> additional views · 572.5&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Lionel Messi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lionel-messi.html">Lionel Messi</a><div class="meta"><a class="d" href="../day/2026-07-16.html">Jul 16, 2026</a> · <b>312,523</b> additional views · 3.5&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Lionel Messi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lionel-messi.html">Lionel Messi</a><div class="meta"><a class="d" href="../day/2026-07-15.html">Jul 15, 2026</a> · <b>432,465</b> additional views · 4.5&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/61/Sam_Neill_2010.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Sam Neill" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/sam-neill.html">Sam Neill</a><div class="meta"><a class="d" href="../day/2026-07-14.html">Jul 14, 2026</a> · <b>624,880</b> additional views · 207.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/61/Sam_Neill_2010.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Sam Neill" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/sam-neill.html">Sam Neill</a><div class="meta"><a class="d" href="../day/2026-07-13.html">Jul 13, 2026</a> · <b>2,471,525</b> additional views · 819.2&times; usual</div></span><span class="chip neg">Death · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/ChristopherNolan-byPhilipRomano_%28cropped%29.jpg/960px-ChristopherNolan-byPhilipRomano_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Christopher Nolan" loading="lazy"><span class="who"><a href="../person/christopher-nolan.html">Christopher Nolan</a><div class="meta">203,605 views · 16.3&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg/960px-Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Bukayo Saka" loading="lazy"><span class="who"><a href="../person/bukayo-saka.html">Bukayo Saka</a><div class="meta">163,026 views · 17.1&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/df/Brenda_Fricker_%282106633526%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Brenda Fricker" loading="lazy"><span class="who"><a href="../person/brenda-fricker.html">Brenda Fricker</a><div class="meta">139,623 views · 273&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg/960px-Lamine_Yamal_France_v_Spain_7.24.26-142.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Lamine Yamal" loading="lazy"><span class="who"><a href="../person/lamine-yamal.html">Lamine Yamal</a><div class="meta">215,159 views · 2.6&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

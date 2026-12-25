@@ -112,12 +112,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -125,6 +128,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -218,39 +224,53 @@ FILTER_JS = """<script>
 (function(){
  var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));
  var box=document.getElementById('catfilters'); if(!box||!cells.length)return;
+ var KEY='yesterday-archive-filters';
  var cats=[...new Set(cells.map(function(c){return c.dataset.cat;}))];
  var sents=['positive','negative','mixed','unknown','neutral'].filter(function(x){
    return cells.some(function(c){return c.dataset.sent===x;});});
  var state={cat:new Set(),sent:new Set(),repeat:false,spike:false,big:false};
+ try{var saved=JSON.parse(sessionStorage.getItem(KEY)||'null');
+   if(saved){state.cat=new Set(saved.cat||[]);state.sent=new Set(saved.sent||[]);
+     state.repeat=!!saved.repeat;state.spike=!!saved.spike;state.big=!!saved.big;}
+ }catch(e){}
  var btn=document.createElement('button');btn.textContent='Filter';
  btn.setAttribute('aria-expanded','false');
  var panel=document.createElement('div');panel.className='filter-panel';panel.hidden=true;
+ panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Archive filters');
+ function isOn(key,value){return key?state[key].has(value):!!state[value];}
  function group(title,items,key){
    var h=document.createElement('h3');h.textContent=title;panel.appendChild(h);
    items.forEach(function(it){
      var b=document.createElement('button');b.textContent=it.label;
-     b.setAttribute('aria-pressed','false');
-     b.onclick=function(){
-       var on;
-       if(key){ on=!state[key].has(it.value);
-         if(on)state[key].add(it.value);else state[key].delete(it.value);
-       }else{ state[it.value]=!state[it.value]; on=state[it.value]; }
-       b.className=on?'on':'';b.setAttribute('aria-pressed',on);apply();};
+     var on=isOn(key,it.value);
+     b.className=on?'on':'';b.setAttribute('aria-pressed',on);
+     b.onclick=function(ev){ev.stopPropagation();
+       var now;
+       if(key){ now=!state[key].has(it.value);
+         if(now)state[key].add(it.value);else state[key].delete(it.value);
+       }else{ state[it.value]=!state[it.value]; now=state[it.value]; }
+       b.className=now?'on':'';b.setAttribute('aria-pressed',now);apply();};
      panel.appendChild(b);});}
  group('Genre',cats.map(function(c){return{label:c,value:c};}),'cat');
  group('Sentiment',sents.map(function(c){return{label:c,value:c};}),'sent');
  group('Extras',[{label:'Repeat winners',value:'repeat'},
    {label:'100\u00d7+ spike',value:'spike'},
    {label:'1M+ additional views',value:'big'}],null);
+ var foot=document.createElement('div');foot.className='panel-foot';
  var clear=document.createElement('button');clear.className='clear';clear.textContent='Clear all';
- clear.onclick=function(){state.cat.clear();state.sent.clear();
+ clear.onclick=function(ev){ev.stopPropagation();state.cat.clear();state.sent.clear();
    state.repeat=state.spike=state.big=false;
    panel.querySelectorAll('button.on').forEach(function(b){b.className='';
      b.setAttribute('aria-pressed','false');});apply();};
- var h=document.createElement('h3');panel.appendChild(h);panel.appendChild(clear);
+ var stats=document.createElement('a');stats.href='../stats/index.html';stats.textContent='Stats \u2192';
+ foot.appendChild(clear);foot.appendChild(stats);panel.appendChild(foot);
+ function save(){try{sessionStorage.setItem(KEY,JSON.stringify({
+   cat:[...state.cat],sent:[...state.sent],repeat:state.repeat,
+   spike:state.spike,big:state.big}));}catch(e){}}
  function apply(){
    var n=state.cat.size+state.sent.size+(state.repeat?1:0)+(state.spike?1:0)+(state.big?1:0);
    btn.textContent=n?'Filter \u00b7 '+n:'Filter';btn.className=n?'on':'';
+   save();
    cells.forEach(function(c){
      var ok=(!state.cat.size||state.cat.has(c.dataset.cat))
        &&(!state.sent.size||state.sent.has(c.dataset.sent))
@@ -258,9 +278,18 @@ FILTER_JS = """<script>
        &&(!state.spike||parseFloat(c.dataset.spike||0)>=100)
        &&(!state.big||parseFloat(c.dataset.extra||0)>=1000000);
      c.classList.toggle('dim',!ok);});}
- btn.onclick=function(){panel.hidden=!panel.hidden;
+ function close(){panel.hidden=true;btn.setAttribute('aria-expanded','false');}
+ btn.onclick=function(ev){ev.stopPropagation();panel.hidden=!panel.hidden;
    btn.setAttribute('aria-expanded',!panel.hidden);};
- box.appendChild(btn);box.appendChild(panel);
+ panel.onclick=function(ev){if(ev.target===panel)close();};
+ document.addEventListener('click',function(ev){
+   if(!panel.hidden&&!panel.contains(ev.target)&&ev.target!==btn)close();});
+ document.addEventListener('keydown',function(ev){
+   if(ev.key==='Escape'&&!panel.hidden)close();});
+ box.appendChild(btn);
+ var wrap=document.querySelector('.cal-wrap');
+ (wrap||box).appendChild(panel);
+ apply();
 })();
 </script>"""
 
@@ -328,8 +357,15 @@ def countdown_html():
             '<div id="ontrack"></div></div>' + COUNTDOWN_JS)
 
 
+CLEAR_FILTER_JS = ("<script>try{sessionStorage.removeItem("
+                   "'yesterday-archive-filters')}catch(e){}</script>")
+
+
 def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image=""):
     prefix = "../" * depth
+    # Archive filters persist across month navigation only; leaving the
+    # archive (any non-archive page) resets them.
+    clear_js = "" if canonical_path.startswith("/archive/") else CLEAR_FILTER_JS
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -344,9 +380,7 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <header class="top"><a class="home" href="{prefix}index.html">Yesterday</a>
 <a class="home" href="{prefix}archive/index.html">Archive</a></header>
 {body}
-<footer>{BRAND} — {TAGLINE}<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="{prefix}stats/index.html">Stats</a> · <a href="{prefix}feed.xml">RSS</a></footer>
+<footer>{BRAND} — {TAGLINE}</footer>{clear_js}
 </div></body></html>
 """
 
@@ -458,11 +492,18 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
             else:
                 cells.append(f'<td class="nodata"><span class="num">{dnum}</span></td>')
         rows.append(f"<tr>{''.join(cells)}</tr>")
+    biggest = max(by_date.values(),
+                  key=lambda d: d["views"] - (d.get("baseline") or 0))
+    teaser = (f'<p class="stats-teaser">{len(by_date)} days judged · most additional '
+              f'views {biggest["views"] - (biggest.get("baseline") or 0):,} '
+              f'{esc(biggest["winner"])} · '
+              f'<a href="{prefix}stats/index.html">Stats &rarr;</a></p>')
     body = f"""
 <div class="calnav">{prev_link}<h1>{cal.month_name[month]} {year}</h1>{next_link}</div>
+{teaser}
 <div class="filters" id="catfilters"></div>
-<table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
-{''.join(rows)}</table>
+<div class="cal-wrap"><table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
+{''.join(rows)}</table></div>
 <p style="color:var(--muted);font-size:14px">Each day's most famous person. Tap a day for the full ranking.{f" {sum(1 for d in by_date if d.startswith(ym))} of {cal.monthrange(year, month)[1]} days on record so far — the archive fills month by month." if sum(1 for d in by_date if d.startswith(ym)) < cal.monthrange(year, month)[1] else ""}</p>
 {FILTER_JS}
 {extra_html}
@@ -584,9 +625,7 @@ def main():
         f'<li><a class="n" href="{ym}.html">'
         f'{cal.month_name[int(ym[5:7])]} {ym[:4]}</a></li>' for ym in reversed(months))
     ly, lm = int(months[-1][:4]), int(months[-1][5:7])
-    archive_extra = (f'<h2 class="section">All months</h2><ul class="past">{month_links}</ul>'
-                     f'<a class="more" href="../stats/index.html">Stats &rarr;</a> · '
-                     f'<a class="more" href="../feed.xml">RSS</a>')
+    archive_extra = f'<h2 class="section">All months</h2><ul class="past">{month_links}</ul>'
     archive_index = calendar_page(ly, lm, by_date, months, latest["date"],
                       canonical="/archive/", extra_html=archive_extra)
     # Guard against stale/partial archive navigation (live index once showed

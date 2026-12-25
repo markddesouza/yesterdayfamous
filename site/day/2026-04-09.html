@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Aubrey_Plaza_at_the_2026_Tribeca_Festival_-42_%28cropped%29.jpg/960px-Aubrey_Plaza_at_the_2026_Tribeca_Festival_-42_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Aubrey Plaza" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/aubrey-plaza.html">Aubrey Plaza</a><div class="meta"><a class="d" href="../day/2026-04-08.html">Apr 8, 2026</a> · <b>284,114</b> additional views · 54.8&times; usual</div></span><span class="chip">Entertainment · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20260211_Dusty_May_crop_03.jpg/960px-20260211_Dusty_May_crop_03.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Dusty May" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/dusty-may.html">Dusty May</a><div class="meta"><a class="d" href="../day/2026-04-07.html">Apr 7, 2026</a> · <b>195,268</b> additional views · 35.5&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Michael_Malone_2026.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Michael Malone" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/michael-malone.html">Michael Malone</a><div class="meta"><a class="d" href="../day/2026-04-06.html">Apr 6, 2026</a> · <b>198,559</b> additional views · 476&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lauren_Betts_51_Fenerbah%C3%A7e_WB_EuroLeague_Women_20261103_%283%29_%28cropped%29.JPG/960px-Lauren_Betts_51_Fenerbah%C3%A7e_WB_EuroLeague_Women_20261103_%283%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Lauren Betts" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/lauren-betts.html">Lauren Betts</a><div class="meta"><a class="d" href="../day/2026-04-05.html">Apr 5, 2026</a> · <b>191,936</b> additional views · 78.9&times; usual</div></span><span class="chip">Sports · unknown</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Dawn_Staley_Headshot_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Dawn Staley" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/dawn-staley.html">Dawn Staley</a><div class="meta"><a class="d" href="../day/2026-04-04.html">Apr 4, 2026</a> · <b>145,249</b> additional views · 76&times; usual</div></span><span class="chip">Sports · unknown</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Aubrey_Plaza_at_the_2026_Tribeca_Festival_-42_%28cropped%29.jpg/960px-Aubrey_Plaza_at_the_2026_Tribeca_Festival_-42_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Aubrey Plaza" loading="lazy"><span class="who"><a href="../person/aubrey-plaza.html">Aubrey Plaza</a><div class="meta">88,831 views · 16.8&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Africa_bambaataa-08.jpg/960px-Africa_bambaataa-08.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Afrika Bambaataa" loading="lazy"><span class="who"><a href="../person/afrika-bambaataa.html">Afrika Bambaataa</a><div class="meta">80,820 views · 183.1&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Christopher_Abbott_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/960px-Christopher_Abbott_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Christopher Abbott" loading="lazy"><span class="who"><a href="../person/christopher-abbott.html">Christopher Abbott</a><div class="meta">64,821 views · 43.1&times; usual</div></span></li><li><span class="rank">5</span><span class="thumb initials">MC</span><span class="who"><a href="../person/mukul-choudhary.html">Mukul Choudhary</a><div class="meta">62,259 views · 1185.9&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

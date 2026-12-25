@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ilia_Malinin_-_2026_United_States_Figure_Skating_Championships_01.jpg/960px-Ilia_Malinin_-_2026_United_States_Figure_Skating_Championships_01.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ilia Malinin" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ilia-malinin.html">Ilia Malinin</a><div class="meta"><a class="d" href="../day/2026-02-14.html">Feb 14, 2026</a> · <b>461,895</b> additional views · 84.5&times; usual</div></span><span class="chip neg">Sports · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/JamesVanDerBeekSept2013TIFF_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="James Van Der Beek" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/james-van-der-beek.html">James Van Der Beek</a><div class="meta"><a class="d" href="../day/2026-02-13.html">Feb 13, 2026</a> · <b>594,508</b> additional views · 259.8&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/JamesVanDerBeekSept2013TIFF_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="James Van Der Beek" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/james-van-der-beek.html">James Van Der Beek</a><div class="meta"><a class="d" href="../day/2026-02-12.html">Feb 12, 2026</a> · <b>1,733,560</b> additional views · 759.7&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/JamesVanDerBeekSept2013TIFF_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="James Van Der Beek" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/james-van-der-beek.html">James Van Der Beek</a><div class="meta"><a class="d" href="../day/2026-02-11.html">Feb 11, 2026</a> · <b>1,880,716</b> additional views · 837.4&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/960px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Bad Bunny" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/bad-bunny.html">Bad Bunny</a><div class="meta"><a class="d" href="../day/2026-02-10.html">Feb 10, 2026</a> · <b>575,440</b> additional views · 28.2&times; usual</div></span><span class="chip pos">Entertainment · positive</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/PGA_Championship_-_2009_-_Anthony_Kim_on_9_%283815895710%29_%28cropped%29.jpg/960px-PGA_Championship_-_2009_-_Anthony_Kim_on_9_%283815895710%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anthony Kim" loading="lazy"><span class="who"><a href="../person/anthony-kim.html">Anthony Kim</a><div class="meta">179,259 views · 623.5&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/John_Kennedy_Jr_1997_%28HQ%29.jpg/960px-John_Kennedy_Jr_1997_%28HQ%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="John F. Kennedy Jr." loading="lazy"><span class="who"><a href="../person/john-f-kennedy-jr.html">John F. Kennedy Jr.</a><div class="meta">158,181 views · 25.7&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/JamesVanDerBeekSept2013TIFF_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="James Van Der Beek" loading="lazy"><span class="who"><a href="../person/james-van-der-beek.html">James Van Der Beek</a><div class="meta">139,728 views · 57.8&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Carolyn_Bessete_Kennedy_1999.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Carolyn Bessette Kennedy" loading="lazy"><span class="who"><a href="../person/carolyn-bessette-kennedy.html">Carolyn Bessette Kennedy</a><div class="meta">139,079 views · 67.9&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

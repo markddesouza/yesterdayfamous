@@ -99,12 +99,15 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.filters{text-align:center;margin:18px 0}
+.cal-wrap{position:relative}
+.stats-teaser{text-align:center;color:var(--muted);font-size:14px;margin:0 0 6px}
+.stats-teaser a{color:var(--ink)}
+.filters{text-align:center;margin:12px 0 18px}
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
- background:#fff;padding:14px 16px;text-align:left}
+.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -112,6 +115,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
  border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
 .filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+.filter-panel .panel-foot{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px;
+ display:flex;justify-content:space-between;align-items:center}
+.filter-panel .panel-foot a{font-size:14px}
 table.cal td.dim{opacity:.15;filter:grayscale(1)}
 .chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
 .initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
@@ -147,7 +153,5 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Jensen Huang" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/jensen-huang.html">Jensen Huang</a><div class="meta"><a class="d" href="../day/2026-11-24.html">Nov 24, 2026</a> · <b>219,436</b> additional views · 7.3&times; usual</div></span><span class="chip">Business · unknown</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Jensen Huang" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/jensen-huang.html">Jensen Huang</a><div class="meta"><a class="d" href="../day/2026-11-23.html">Nov 23, 2026</a> · <b>203,727</b> additional views · 7.7&times; usual</div></span><span class="chip pos">Business · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Tom_Jackson_2010.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Tom Jackson (American football, born 1951)" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/tom-jackson-american-football-born-1951.html">Tom Jackson (American football, born 1951)</a><div class="meta"><a class="d" href="../day/2026-11-22.html">Nov 22, 2026</a> · <b>263,831</b> additional views · 1852.4&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg/960px-Robert_Pattinson_Venice_Film_Festival_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Robert Pattinson" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/robert-pattinson.html">Robert Pattinson</a><div class="meta"><a class="d" href="../day/2026-11-21.html">Nov 21, 2026</a> · <b>107,723</b> additional views · 10.3&times; usual</div></span><span class="chip">Entertainment · unknown</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Kenneth_McElroy_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Ken McElroy" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ken-mcelroy.html">Ken McElroy</a><div class="meta"><a class="d" href="../day/2026-11-20.html">Nov 20, 2026</a> · <b>157,473</b> additional views · 253.8&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Miss_Universe_Puerto_Rico_2026_Jennifer_Barreto_%28July_2026%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Jennifer Barreto" loading="lazy"><span class="who"><a href="../person/jennifer-barreto.html">Jennifer Barreto</a><div class="meta">149,785 views · 266.8&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Andy_Taylor_-_Duran_Duran_1983.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Andy Taylor (guitarist)" loading="lazy"><span class="who"><a href="../person/andy-taylor-guitarist.html">Andy Taylor (guitarist)</a><div class="meta">135,665 views · 228.6&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mike_McCarthy_%28cropped%29.jpg/960px-Mike_McCarthy_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Mike McCarthy" loading="lazy"><span class="who"><a href="../person/mike-mccarthy.html">Mike McCarthy</a><div class="meta">128,019 views · 123.9&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg/960px-Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Aaron Rodgers" loading="lazy"><span class="who"><a href="../person/aaron-rodgers.html">Aaron Rodgers</a><div class="meta">120,910 views · 24.8&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
-<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
+<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>
