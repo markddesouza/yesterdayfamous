@@ -64,11 +64,12 @@ ol.also li{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom
 .also.compact li{padding:6px 0;gap:10px}
 .also.compact .thumb{width:36px;height:36px}
 .also.compact .also-name,.also.compact li a{font-size:16px}
-.past .meta{color:var(--muted);font-size:14px}
-ul.past li{align-items:center}
+.past .meta{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.past .meta b{color:var(--ink)}
 ul.past .thumb{width:52px;height:52px}
 ul.past{list-style:none;margin:0;padding:0}
-ul.past li{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--hair)}
+ul.past li{display:flex;gap:14px;align-items:center;min-height:52px;padding:9px 0;border-bottom:1px solid var(--hair)}
+ul.past .who{display:flex;flex-direction:column;justify-content:center;line-height:1.35}
 ul.past .d{color:var(--muted);font-size:14px;white-space:nowrap;text-decoration:none}
 ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
@@ -290,10 +291,11 @@ def day_body(day, days, depth, hero=True):
         def card(d):
             wp=next((x for x in d.get("top5",[]) if x["name"]==d["winner"]),{"name":d["winner"],"photo":d.get("photo","")})
             spike=f' · {d["spike"]:g}&times; usual' if d.get("spike") else ""
+            extra=d["views"]-(d.get("baseline") or 0)
             return (f'<li>{thumb(wp,depth)}<span class="who" style="flex:1">'
               f'<a class="n" href="{prefix}person/{slug(d["winner"])}.html">{esc(d["winner"])}</a>'
               f'<div class="meta"><a class="d" href="{prefix}day/{d["date"]}.html">{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
-              f' · {d["views"]:,} views{spike}</div></span>{chip(d)}</li>')
+              f' · <b>+{extra:,}</b> additional views{spike}</div></span>{chip(d)}</li>')
         items="".join(card(d) for d in past)
         past_html = (f'<h2 class="section">Past five days</h2><ul class="past">{items}</ul>'
                      f'<a class="more" href="{prefix}archive/index.html">See the full archive calendar &rarr;</a>')
