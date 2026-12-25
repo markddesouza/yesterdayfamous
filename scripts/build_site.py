@@ -192,8 +192,8 @@ def views_line(day):
     # compact usual gives the baseline context (not "above average",
     # which at high spikes reads as if the usual day were zero).
     base = day.get("baseline") or 0
-    usual = f' · usually <b>{compact(base)}</b>' if base else ""
-    return (f'<p class="stats"><b>+{day["views"] - base:,}</b> '
+    usual = f' · usually <b>{base:,}</b>' if base else ""
+    return (f'<p class="stats"><b>{day["views"] - base:,}</b> '
             f'additional Wikipedia views{usual}</p>')
 
 
@@ -311,7 +311,7 @@ def day_body(day, days, depth, hero=True):
             return (f'<li>{thumb(wp,depth)}<span class="who" style="flex:1">'
               f'<a class="n" href="{prefix}person/{slug(d["winner"])}.html">{esc(d["winner"])}</a>'
               f'<div class="meta"><a class="d" href="{prefix}day/{d["date"]}.html">{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
-              f' · <b>+{extra:,}</b> additional views{spike}</div></span>{chip(d)}</li>')
+              f' · <b>{extra:,}</b> additional views{spike}</div></span>{chip(d)}</li>')
         items="".join(card(d) for d in past)
         past_html = (f'<h2 class="section">Past five days</h2><ul class="past">{items}</ul>'
                      f'<a class="more" href="{prefix}archive/index.html">See the full archive calendar &rarr;</a>')
