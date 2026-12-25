@@ -126,8 +126,8 @@ CATEGORY_RULES = [
     ("Science", "neutral", r"\b(scientist|physicist|chemist|biologist|astronaut|mathematician|inventor)\b"),
     ("Entertainment", "neutral", r"\b(actor|actress|singer|musician|comedian|rapper|filmmaker|songwriter|television|presenter)\b"),
 ]
-POSITIVE = r"\b(won|wins|award|champion|elected|released|launched|record|honou?red)\b"
-NEGATIVE = r"\b(scandal|controversy|fired|resigned|injured|hospital|accused|alleged)\b"
+POSITIVE = r"\b(won|wins|win|beat|defeated|award|champion|title|gold|scored|hat trick|record|semifinal|quarterfinal|selected|draft|contract|signed|elected|sworn in|released|launched|honou?red|birthday)\b"
+NEGATIVE = r"\b(loss|lost|fell|crashed|scandal|controversy|fired|dismissal|resigned|injured|hospital|accused|alleged|arrested|eliminated)\b"
 
 
 def classify(record):
@@ -144,10 +144,14 @@ def classify(record):
     for cat, sent, pat in CATEGORY_RULES[1:]:
         if re.search(pat, text):
             if sent == "neutral":
-                if re.search(POSITIVE, record.get("why","").lower()): sent = "positive"
-                elif re.search(NEGATIVE, record.get("why","").lower()): sent = "negative"
+                why = record.get("why","").lower()
+                if not why: sent = "unknown"  # reason unknown, not neutral
+                elif "honored the late" in why or "anniversary of the deaths" in why: sent = "mixed"
+                elif re.search(NEGATIVE, why): sent = "negative"
+                elif re.search(POSITIVE, why): sent = "positive"
+                else: sent = "unknown"
             return cat, sent
-    return "Other", "neutral"
+    return "Other", "unknown" if not record.get("why") else "mixed"
 
 
 def compute(d):

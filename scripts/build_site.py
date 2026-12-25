@@ -61,6 +61,12 @@ ol.also li{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom
 .also .who a{font-size:19px;text-decoration:none}
 .also .who a:hover{text-decoration:underline}
 .also .meta{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.also.compact li{padding:6px 0;gap:10px}
+.also.compact .thumb{width:36px;height:36px}
+.also.compact .also-name,.also.compact li a{font-size:16px}
+.past .meta{color:var(--muted);font-size:14px}
+ul.past li{align-items:center}
+ul.past .thumb{width:52px;height:52px}
 ul.past{list-style:none;margin:0;padding:0}
 ul.past li{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--hair)}
 ul.past .d{color:var(--muted);font-size:14px;white-space:nowrap;text-decoration:none}
@@ -122,6 +128,18 @@ def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
+def clean_extract(text):
+    """Complete sentences only — never cut off mid-sentence."""
+    text=(text or "").strip()
+    if not text: return ""
+    parts=re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“])',text)
+    out=[]
+    for part in parts:
+        if re.search(r'[.!?]["”)]?$',part.strip()): out.append(part.strip())
+        else: break
+    return " ".join(out) if out else text
+
+
 def slug(name):
     import unicodedata
     name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
@@ -149,6 +167,8 @@ def chip(day):
 
 def multiplier(day):
     """Huge spike multiplier only — no graph (log bars were misleading)."""
+    if not day.get("spike"):
+        return '<div class="peak"><div class="mult">New</div><div class="mult-lab">no usual day yet</div></div>'
     return f"""<div class="peak" aria-label="{day["spike"]:g} times their usual day">
 <div class="mult">{day["spike"]:g}&times;</div>
 <div class="mult-lab">their usual day</div></div>"""
@@ -241,15 +261,17 @@ def thumb(person, depth):
     return f'<span class="thumb initials">{esc(initials)}</span>'
 
 
-def also_that_day(day, depth):
+def also_that_day(day, depth, compact=False):
     prefix = "../" * depth
     rows = []
     for i, p in enumerate(day.get("top5", [])[1:5], 2):
+        spike = (f' · {p["spike"]:g}&times; usual' if p.get("spike") else ' · new page')
         rows.append(
             f'<li><span class="rank">{i}</span>{thumb(p, depth)}'
             f'<span class="who"><a href="{prefix}person/{slug(p["name"])}.html">{esc(p["name"])}</a>'
-            f'<div class="meta">{p["views"]:,} views · {p["spike"]:g}&times; usual</div></span></li>')
-    return f'<h2 class="section">Also that day</h2><ol class="also">{"".join(rows)}</ol>'
+            f'<div class="meta">{p["views"]:,} views{spike}</div></span></li>')
+    cls="also compact" if compact else "also"
+    return f'<h2 class="section">Also that day</h2><ol class="{cls}">{"".join(rows)}</ol>'
 
 
 def day_body(day, days, depth, hero=True):
@@ -265,11 +287,14 @@ def day_body(day, days, depth, hero=True):
     past = [d for d in days if d["date"] < day["date"]][-5:][::-1]
     past_html = ""
     if past:
-        items = "".join(
-            f'<li><a class="d" href="{prefix}archive/{d["date"][:7]}.html#{d["date"]}">'
-            f'{date.fromisoformat(d["date"]).strftime("%b %-d")}</a>'
-            f'<a class="n" href="{prefix}person/{slug(d["winner"])}.html">{esc(d["winner"])}</a></li>'
-            for d in past)
+        def card(d):
+            wp=next((x for x in d.get("top5",[]) if x["name"]==d["winner"]),{"name":d["winner"],"photo":d.get("photo","")})
+            spike=f' · {d["spike"]:g}&times; usual' if d.get("spike") else ""
+            return (f'<li>{thumb(wp,depth)}<span class="who" style="flex:1">'
+              f'<a class="n" href="{prefix}person/{slug(d["winner"])}.html">{esc(d["winner"])}</a>'
+              f'<div class="meta"><a class="d" href="{prefix}day/{d["date"]}.html">{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
+              f' · {d["views"]:,} views{spike}</div></span>{chip(d)}</li>')
+        items="".join(card(d) for d in past)
         past_html = (f'<h2 class="section">Past five days</h2><ul class="past">{items}</ul>'
                      f'<a class="more" href="{prefix}archive/index.html">See the full archive calendar &rarr;</a>')
     share_text = f'{day["winner"]} was the most famous person on {fmt_date(day["date"])}.'
@@ -281,14 +306,14 @@ def day_body(day, days, depth, hero=True):
 {f'<div class="desc">{esc(day["description"])}</div>' if day.get("description") else ""}
 {img}
 {views_line(day)}
-{f"<div>{chip(day)}</div>" if depth else ""}
+<div>{chip(day)}</div>
 {multiplier(day)}
 {why}
 {countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
 </div>
-{also_that_day(day, depth)}
 {past_html}
+{also_that_day(day, depth, compact=True) if depth else ""}
 """
 
 
@@ -343,49 +368,20 @@ def person_page(name, days):
     photo = person.get("photo_original") or person.get("photo") or (ref.get("photo", "") if wins else "")
     img = (f'<img class="person-photo" src="{esc(photo)}" alt="{esc(name)}">'
            if photo else "")
-    biggest = max(wins, key=lambda d: d["views"]) if wins else None
     owned = "".join(
         f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
-        f'{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
-        f'<span>{d["views"]:,} views · {d["spike"]:g}&times; usual'
-        f'{" — " + esc(d["why"]) if d.get("why") else ""} {chip(d)}</span></li>'
+        f'{date.fromisoformat(d["date"]).strftime("%B %-d, %Y")}</a></li>'
         for d in reversed(wins))
     top5_html = "".join(
         f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
-        f'{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
+        f'{date.fromisoformat(d["date"]).strftime("%B %-d, %Y")}</a>'
         f'<span>#{rank} that day</span></li>'
         for d, rank in reversed(top5_days))
-    if wins:
-        # Same structure as front/day pages, featured on their biggest day:
-        # views vs usual, chip, huge multiplier, why, share.
-        why = ""
-        if biggest.get("why"):
-            src = (f' <a href="{esc(biggest["why_source"])}">source</a>'
-                   if biggest.get("why_source") else "")
-            why = f'<p class="why">{esc(biggest["why"])}{src}</p>'
-        share_text = (f'{name} was the most famous person on '
-                      f'{fmt_date(biggest["date"])}.')
-        featured = f"""
-<div class="winner">
-{views_line(biggest)}
-<div>{chip(biggest)}</div>
-{multiplier(biggest)}
-{why}
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/person/' + slug(name) + '.html')});this.textContent='Copied'">Share</button></div>
-</div>
-<p class="stats" style="text-align:center;margin-top:22px">
-<b>{len(wins)}</b> day{"s" if len(wins) != 1 else ""} owned
-· biggest: <b>{biggest["views"]:,}</b> views on {fmt_date(biggest["date"])}
-</p>"""
-    else:
-        # Never won: keep it simple — no multiplier, chip, or category stats.
-        featured = ""
     body = f"""
 <div class="winner"><h1>{esc(name)}</h1>
 {f'<div class="desc">{esc(person.get("description",""))}</div>' if person.get("description") else ""}
 {img}</div>
-{f'<p class="bio">{esc(person["extract"])}</p>' if person.get("extract") else ""}
-{featured}
+{f'<p class="bio">{esc(clean_extract(person["extract"]))}</p>' if clean_extract(person.get("extract")) else ""}
 {f'<h2 class="section">Days they owned</h2><ul class="past">{owned}</ul>' if wins else ""}
 {f'<h2 class="section">Top-five days</h2><ul class="past">{top5_html}</ul>' if top5_days else ""}
 """
@@ -440,8 +436,8 @@ def main():
             streak+=1
         else:
             streak=1; streak_name=b["winner"]
-        if streak>best_streak: best_streak,streak_name=streak,b["winner"]
-    biggest_spike=max(days,key=lambda d:d["spike"]); most_views=max(days,key=lambda d:d["views"])
+        if streak>best_streak: best_streak,best_name=streak,b["winner"]
+    biggest_spike=max(days,key=lambda d:d["spike"] or 0); most_views=max(days,key=lambda d:d["views"])
     def stat_rows(counter):
         mx=max(counter.values()) if counter else 1
         return "".join(f'<tr><td>{esc(k)}<div class="sbar" style="width:{v/mx*100:.0f}%"></div></td><td class="n">{v}</td></tr>'
@@ -452,7 +448,7 @@ def main():
 <h2 class="section">Positive vs negative</h2><table class="stats">{stat_rows(sent_counts)}</table>
 <h2 class="section">Repeat winners</h2><table class="stats">{repeat_html}</table>
 <h2 class="section">Records</h2><table class="stats">
-<tr><td>Longest streak — {esc(streak_name)}</td><td class="n">{best_streak} days</td></tr>
+<tr><td>Longest streak — {esc(best_name)}</td><td class="n">{best_streak} days</td></tr>
 <tr><td>Biggest spike — <a href="../day/{biggest_spike['date']}.html">{esc(biggest_spike['winner'])}</a></td><td class="n">{biggest_spike['spike']:g}&times;</td></tr>
 <tr><td>Most views — <a href="../day/{most_views['date']}.html">{esc(most_views['winner'])}</a></td><td class="n">{most_views['views']:,}</td></tr>
 </table>
