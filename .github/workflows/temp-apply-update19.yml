@@ -1,0 +1,45 @@
+name: Temp apply update19
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/temp-apply-update19.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply update19 zip over repo root
+        run: |
+          set -e
+          test -f yesterdayfamous-update19.zip
+          unzip -o yesterdayfamous-update19.zip
+          rm yesterdayfamous-update19.zip .github/workflows/temp-apply-update19.yml
+          git checkout -- .github/workflows/daily.yml
+          git config user.name "yesterday-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          git status --short
+          git diff --cached --quiet || git commit -m "Apply update19: Wikipedia page photos for missing people"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
