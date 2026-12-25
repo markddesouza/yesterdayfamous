@@ -6,6 +6,7 @@ https://yesterdayfamous.com so the pages.dev -> .com swap needs no rebuild.
 No external fonts, no JS frameworks (one tiny inline script for share/copy).
 """
 import calendar as cal
+import math
 import html
 import json
 import re
@@ -102,13 +103,21 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .countdown button:hover{color:var(--ink)}
 .countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
 #ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
-.graph{max-width:560px;margin:26px auto 0;text-align:left}
-.graph .row{display:flex;align-items:center;gap:10px;margin:6px 0}
-.graph .lab{width:92px;text-align:right;font-size:13px;color:var(--muted);flex:none}
-.graph .bar{height:20px;background:var(--ink);min-width:2px}
-.graph .bar.usual{background:#c9c4b8}
-.graph .val{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.graph .scale{font-size:12px;color:var(--muted);margin-left:102px}
+.peak{max-width:560px;margin:30px auto 0;text-align:center}
+.peak .mult{font-size:clamp(44px,10vw,64px);font-weight:bold;line-height:1}
+.peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
+.peak .sentence{font-size:17px;margin:12px 0 20px}
+.peak .row{display:flex;align-items:center;gap:10px;margin:7px 0;text-align:left}
+.peak .lab{width:82px;text-align:right;font-size:13px;color:var(--muted);flex:none}
+.peak .track{flex:1;position:relative;height:18px;background:#f0ede4}
+.peak .bar{height:18px;background:var(--ink);min-width:3px}
+.peak .bar.usual{background:#b9b2a2}
+.peak .val{width:118px;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.peak .axis{position:relative;height:18px;margin:2px 128px 0 92px;font-size:11px;color:var(--muted)}
+.peak .axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.peak .axis span::before{content:"";position:absolute;left:50%;top:-5px;width:1px;height:4px;background:var(--muted)}
+.peak .scale{font-size:12px;color:var(--muted);margin-top:2px}
+@media(max-width:560px){.peak .lab{width:64px}.peak .val{width:96px;font-size:13px}.peak .axis{margin:2px 106px 0 74px}}
 .filters{text-align:center;margin:18px 0}
 .filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
  border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
@@ -152,12 +161,28 @@ def chip(day):
 
 
 def graph(day):
-    views,base=day["views"],max(day.get("baseline") or 1,1)
-    peak_w=100.0; usual_w=max(base/views*100,0.4)
-    return f"""<div class="graph" aria-label="Peak day versus usual day">
-<div class="row"><span class="lab">That day</span><div class="bar" style="width:{peak_w:.1f}%"></div><span class="val">{views:,} views</span></div>
-<div class="row"><span class="lab">Usual day</span><div class="bar usual" style="width:{usual_w:.2f}%"></div><span class="val">{base:,} views</span></div>
-<div class="scale">Bar length ∝ views · 0 — {compact(views)} · {day["spike"]:g}&times; usual</div></div>"""
+    """Peak vs usual: typographic multiplier + log-scale bars.
+
+    Linear bars made the usual day invisible (spikes run 26x-3,704x), so
+    bar length is log10(views) with a labeled power-of-ten axis; exact
+    values are printed beside each bar and the multiplier is the headline.
+    """
+    views, base = day["views"], max(day.get("baseline") or 1, 1)
+    top = max(math.ceil(math.log10(max(views, base, 10))), 1)
+    def w(v):
+        return max(math.log10(max(v, 1)) / top * 100, 1.5)
+    ticks = "".join(
+        f'<span style="left:{p/top*100:.1f}%">{compact(10**p)}</span>'
+        for p in range(1, top + 1))
+    spike = day["spike"]
+    return f"""<div class="peak" aria-label="Peak day versus usual day">
+<div class="mult">{spike:g}&times;</div>
+<div class="mult-lab">their usual day</div>
+<p class="sentence">One day of attention worth <b>{spike:g} usual days</b>.</p>
+<div class="row"><span class="lab">That day</span><div class="track"><div class="bar" style="width:{w(views):.1f}%"></div></div><span class="val">{views:,} views</span></div>
+<div class="row"><span class="lab">Usual day</span><div class="track"><div class="bar usual" style="width:{w(base):.1f}%"></div></div><span class="val">{base:,} views</span></div>
+<div class="axis">{ticks}</div>
+<div class="scale">Log scale — each tick is 10&times; the one before. Exact views printed at right.</div></div>"""
 
 
 FILTER_JS = "<script>\n(function(){var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));\nvar cats=['All'].concat([...new Set(cells.map(function(c){return c.dataset.cat;}))]);\nvar box=document.getElementById('catfilters');\ncats.forEach(function(cat,i){var b=document.createElement('button');b.textContent=cat;\n if(i===0)b.className='on';\n b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.className='';});\n  b.className='on';\n  cells.forEach(function(c){c.style.opacity=(cat==='All'||c.dataset.cat===cat)?'1':'0.18';});};\n box.appendChild(b);});})();\n</script>"
@@ -282,7 +307,7 @@ def day_body(day, days, depth, hero=True):
 {img}
 <p class="stats"><b>{day["views"]:,}</b> Wikipedia views · <b>{day["spike"]:g}&times;</b> their usual day</p>
 {why}
-<div>{chip(day)}</div>
+{f"<div>{chip(day)}</div>" if depth else ""}
 {graph(day)}
 {countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
@@ -372,7 +397,8 @@ def person_page(name, days):
 
 
 def main():
-    days = sorted(json.loads(DATA.read_text()), key=lambda d: d["date"])
+    raw = json.loads(DATA.read_text())
+    days = sorted({d["date"]: d for d in raw}.values(), key=lambda d: d["date"])  # unique dates only
     if not days:
         raise SystemExit("data/days.json is empty — run scripts/compute_day.py first")
     by_date = {d["date"]: d for d in days}

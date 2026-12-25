@@ -89,13 +89,21 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .countdown button:hover{color:var(--ink)}
 .countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
 #ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
-.graph{max-width:560px;margin:26px auto 0;text-align:left}
-.graph .row{display:flex;align-items:center;gap:10px;margin:6px 0}
-.graph .lab{width:92px;text-align:right;font-size:13px;color:var(--muted);flex:none}
-.graph .bar{height:20px;background:var(--ink);min-width:2px}
-.graph .bar.usual{background:#c9c4b8}
-.graph .val{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.graph .scale{font-size:12px;color:var(--muted);margin-left:102px}
+.peak{max-width:560px;margin:30px auto 0;text-align:center}
+.peak .mult{font-size:clamp(44px,10vw,64px);font-weight:bold;line-height:1}
+.peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
+.peak .sentence{font-size:17px;margin:12px 0 20px}
+.peak .row{display:flex;align-items:center;gap:10px;margin:7px 0;text-align:left}
+.peak .lab{width:82px;text-align:right;font-size:13px;color:var(--muted);flex:none}
+.peak .track{flex:1;position:relative;height:18px;background:#f0ede4}
+.peak .bar{height:18px;background:var(--ink);min-width:3px}
+.peak .bar.usual{background:#b9b2a2}
+.peak .val{width:118px;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.peak .axis{position:relative;height:18px;margin:2px 128px 0 92px;font-size:11px;color:var(--muted)}
+.peak .axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.peak .axis span::before{content:"";position:absolute;left:50%;top:-5px;width:1px;height:4px;background:var(--muted)}
+.peak .scale{font-size:12px;color:var(--muted);margin-top:2px}
+@media(max-width:560px){.peak .lab{width:64px}.peak .val{width:96px;font-size:13px}.peak .axis{margin:2px 106px 0 74px}}
 .filters{text-align:center;margin:18px 0}
 .filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
  border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
@@ -118,11 +126,15 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <img class="hero" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Clint Eastwood">
 <p class="stats"><b>4,144,898</b> Wikipedia views · <b>335.4&times;</b> their usual day</p>
 <p class="why">Clint Eastwood died on December 22 at age 96. <a href="https://en.wikipedia.org/wiki/Clint_Eastwood">source</a></p>
-<div><span class="chip neg">Death · negative</span></div>
-<div class="graph" aria-label="Peak day versus usual day">
-<div class="row"><span class="lab">That day</span><div class="bar" style="width:100.0%"></div><span class="val">4,144,898 views</span></div>
-<div class="row"><span class="lab">Usual day</span><div class="bar usual" style="width:0.40%"></div><span class="val">12,358 views</span></div>
-<div class="scale">Bar length ∝ views · 0 — 4.1M · 335.4&times; usual</div></div>
+
+<div class="peak" aria-label="Peak day versus usual day">
+<div class="mult">335.4&times;</div>
+<div class="mult-lab">their usual day</div>
+<p class="sentence">One day of attention worth <b>335.4 usual days</b>.</p>
+<div class="row"><span class="lab">That day</span><div class="track"><div class="bar" style="width:94.5%"></div></div><span class="val">4,144,898 views</span></div>
+<div class="row"><span class="lab">Usual day</span><div class="track"><div class="bar usual" style="width:58.5%"></div></div><span class="val">12,358 views</span></div>
+<div class="axis"><span style="left:14.3%">10</span><span style="left:28.6%">100</span><span style="left:42.9%">1k</span><span style="left:57.1%">10k</span><span style="left:71.4%">100k</span><span style="left:85.7%">1M</span><span style="left:100.0%">10M</span></div>
+<div class="scale">Log scale — each tick is 10&times; the one before. Exact views printed at right.</div></div>
 <div class="countdown"><button id="ontrack-btn" title="Who is on track?">Next verdict in <b id="cd">--:--:--</b></button><div id="ontrack"></div></div>
 <script>
 (function(){
