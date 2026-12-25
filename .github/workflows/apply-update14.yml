@@ -1,0 +1,45 @@
+name: Apply update14 (temporary)
+
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-update14.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update14 over repo root, preserve daily.yml, remove zip and temp workflow
+        run: |
+          set -e
+          cp .github/workflows/daily.yml /tmp/daily.yml
+          unzip -o yesterdayfamous-update14.zip
+          mkdir -p .github/workflows
+          cp /tmp/daily.yml .github/workflows/daily.yml
+          rm -f yesterdayfamous-update14.zip .github/workflows/apply-update14.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Apply yesterdayfamous-update14 (filter overlay, footer cleanup, stats teaser)" || echo "No changes to commit"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
