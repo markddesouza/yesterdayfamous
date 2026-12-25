@@ -647,14 +647,14 @@ def main():
                        for k,v in counter.most_common())
     repeat_html="".join(f'<tr><td><a href="../person/{slug(n)}.html">{esc(n)}</a></td><td class="n">{c} days</td></tr>' for n,c in repeat) or '<tr><td>No repeat winners yet</td><td class="n">—</td></tr>'
     stats_body=f"""<div class="masthead"><div class="brand">Stats</div><div class="tag">{len(days)} days on record.</div></div>
-<h2 class="section">Why they were famous</h2><table class="stats">{stat_rows(cat_counts)}</table>
-<h2 class="section">Positive vs Negative</h2><table class="stats">{stat_rows(sent_counts, capitalize=True)}</table>
-<h2 class="section">Top repeat winners</h2><table class="stats">{repeat_html}</table>
 <h2 class="section">Records</h2><table class="stats">
 <tr><td>Longest streak — {esc(best_name)}</td><td class="n">{best_streak} days</td></tr>
 <tr><td>Biggest spike — <a href="../day/{biggest_spike['date']}.html">{esc(biggest_spike['winner'])}</a></td><td class="n">{biggest_spike['spike']:g}&times;</td></tr>
 <tr><td>Most views — <a href="../day/{most_views['date']}.html">{esc(most_views['winner'])}</a></td><td class="n">{most_views['views']:,}</td></tr>
-</table>"""
+</table>
+<h2 class="section">Top repeat winners</h2><table class="stats">{repeat_html}</table>
+<h2 class="section">Why they were famous</h2><table class="stats">{stat_rows(cat_counts)}</table>
+<h2 class="section">Positive vs Negative</h2><table class="stats">{stat_rows(sent_counts, capitalize=True)}</table>"""
     (SITE / "stats").mkdir(exist_ok=True)
     (SITE / "stats" / "index.html").write_text(page("Stats","/stats/",stats_body,depth=1))
     # RSS
