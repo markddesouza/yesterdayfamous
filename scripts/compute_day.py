@@ -22,6 +22,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
+import base64 as _b64, gzip as _gz, glob as _glob
+_parts=sorted(_glob.glob(str(ROOT/"data"/"days.json.gz.b64.part*")))
+if _parts:
+    _raw=b"".join(open(x,"rb").read() for x in _parts)
+    (ROOT/"data"/"days.json").write_bytes(_gz.decompress(_b64.b64decode(_raw)))
+    for x in _parts: __import__("os").remove(x)
+
 UA = "YesterdayFamous/0.1 (https://yesterdayfamous.com; daily fame archive)"
 SKIP_PREFIXES = ("Special:", "Wikipedia:", "Portal:", "File:", "Category:",
                  "Help:", "Template:", "Talk:", "User:", "Main_Page")

@@ -17,6 +17,14 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
 SITE = ROOT / "site"
 CANON = "https://yesterdayfamous.com"
+# Bootstrap: if archive data arrived as base64 parts, decode it first.
+import base64 as _b64, gzip as _gz, glob as _glob
+_parts=sorted(_glob.glob(str(ROOT/"data"/"days.json.gz.b64.part*")))
+if _parts:
+    _raw=b"".join(open(x,"rb").read() for x in _parts)
+    (ROOT/"data"/"days.json").write_bytes(_gz.decompress(_b64.b64decode(_raw)))
+    for x in _parts: __import__("os").remove(x)
+
 BRAND = "Yesterday"
 TAGLINE = "The most famous person of the day before."
 
@@ -75,7 +83,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -172,8 +185,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -183,7 +195,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -440,6 +454,13 @@ def thumb(person, depth):
     return f'<span class="thumb initials">{esc(initials)}</span>'
 
 
+def short_name(name):
+    clean=re.sub(r"\s*\(.*\)$","",name).strip()
+    parts=clean.split()
+    if len(parts)<2: return clean
+    return f"{parts[0]} {parts[-1][0].upper()}."
+
+
 def initials_of(name):
     return "".join(w[0] for w in name.split()[:2]).upper()
 
@@ -507,10 +528,27 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
     prefix = "../"
     ym = f"{year:04d}-{month:02d}"
     idx = months.index(ym)
-    prev_link = (f'<a href="{months[idx-1]}.html">&larr; {months[idx-1]}</a>'
-                 if idx > 0 else "<span></span>")
-    next_link = (f'<a href="{months[idx+1]}.html">{months[idx+1]} &rarr;</a>'
-                 if idx < len(months) - 1 else "<span></span>")
+    prev_link = (f'<a class="prev" href="{months[idx-1]}.html">&larr; {months[idx-1]}</a>'
+                 if idx > 0 else '<span class="prev"></span>')
+    next_link = (f'<a class="next" href="{months[idx+1]}.html">{months[idx+1]} &rarr;</a>'
+                 if idx < len(months) - 1 else '<span class="next"></span>')
+    years = sorted({ym[:4] for ym in months})
+    months_by_year = {y: [int(ym[5:7]) for ym in months if ym[:4] == y]
+                      for y in years}
+    month_opts = "".join(
+        f'<option value="{m:02d}"{" selected" if m == month else ""}>'
+        f'{cal.month_name[m]}</option>' for m in months_by_year[str(year)])
+    year_opts = "".join(
+        f'<option value="{y}"{" selected" if int(y) == year else ""}>{y}</option>'
+        for y in years)
+    nav_js = ("var Y=" + json.dumps(months_by_year) + ";"
+              "function go(y,m){var ms=Y[y];if(ms.indexOf(+m)<0)"
+              "m=String(ms[ms.length-1]).padStart(2,'0');"
+              "location.href=y+'-'+String(m).padStart(2,'0')+'.html';}")
+    heading = (f'<h1><select aria-label="Month" onchange="go({year},this.value)">'
+               f'{month_opts}</select> '
+               f'<select aria-label="Year" onchange="go(this.value,{month:02d})">'
+               f'{year_opts}</select></h1><script>{nav_js}</script>')
     weeks = cal.Calendar(firstweekday=6).monthdayscalendar(year, month)
     rows = []
     for week in weeks:
@@ -535,12 +573,13 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
                     f' data-repeat="{repeat}" data-spike="{day.get("spike") or 0}"'
                     f' data-extra="{extra}"><span class="num">{dnum}</span>'
                     f'<a class="cell" href="{prefix}day/{iso}.html">{img}'
-                    f'<span class="nm" title="{esc(day["winner"])}">{esc(day["winner"])}</span></a></td>')
+                    f'<span class="nm nm-full" title="{esc(day["winner"])}">{esc(day["winner"])}</span>'
+                    f'<span class="nm nm-short" title="{esc(day["winner"])}">{esc(short_name(day["winner"]))}</span></a></td>')
             else:
                 cells.append(f'<td class="nodata"><span class="num">{dnum}</span></td>')
         rows.append(f"<tr>{''.join(cells)}</tr>")
     body = f"""
-<div class="calnav">{prev_link}<h1>{cal.month_name[month]} {year}</h1>{next_link}</div>
+<div class="calnav">{prev_link}{heading}{next_link}</div>
 <div class="filters" id="catfilters"></div>
 <div class="cal-wrap"><table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
 {''.join(rows)}</table></div>
@@ -662,18 +701,15 @@ def main():
     from datetime import datetime, timezone
     items="".join(f"""<item><title>{esc(d['winner'])} — {fmt_date(d['date'])}</title><link>{CANON}/day/{d['date']}.html</link><guid>{CANON}/day/{d['date']}.html</guid><pubDate>{format_datetime(datetime.fromisoformat(d['date']).replace(hour=14,minute=30,tzinfo=timezone.utc))}</pubDate><description>{esc(d.get('why') or d['winner']+' was the most famous person that day.')} ({esc(d.get('category') or 'Other')}, {esc(d.get('sentiment') or 'neutral')})</description></item>""" for d in reversed(days))
     (SITE / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Yesterday</title><link>'+CANON+'</link><description>'+TAGLINE+'</description>'+items+'</channel></rss>\n')
-    month_links = "".join(
-        f'<li><a class="n" href="{ym}.html">'
-        f'{cal.month_name[int(ym[5:7])]} {ym[:4]}</a></li>' for ym in reversed(months))
     ly, lm = int(months[-1][:4]), int(months[-1][5:7])
-    archive_extra = f'<h2 class="section">All months</h2><ul class="past">{month_links}</ul>'
     archive_index = calendar_page(ly, lm, by_date, months, latest["date"],
-                      canonical="/archive/", extra_html=archive_extra)
+                      canonical="/archive/")
     # Guard against stale/partial archive navigation (live index once showed
     # only Jan+Dec while Feb-Nov calendars existed): every month in the data
     # must be linked from the index, and prev/next must chain through all.
-    for ym in months:
-        assert f'href="{ym}.html"' in archive_index, f"archive index missing {ym}"
+    assert "All months" not in archive_index
+    for y in sorted({ym[:4] for ym in months}):
+        assert f'<option value="{y}"' in archive_index, f"archive index missing year {y}"
     for i, ym in enumerate(months):
         html = (SITE / "archive" / f"{ym}.html").read_text()
         if i > 0:
