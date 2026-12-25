@@ -152,12 +152,24 @@ def fmt_date(iso):
 
 
 def compact(n):
-    n=float(n)
-    for div,suf in ((1e9,"B"),(1e6,"M"),(1e3,"k")):
-        if abs(n)>=div:
-            v=n/div
-            return (f"{v:.1f}".rstrip("0").rstrip(".")+suf)
-    return f"{n:,.0f}"
+    """Shortened count: >=1M one decimal M (4.1M), >=10k no decimal k
+    (12k), 1k-10k one decimal k (2.6k), <1k exact. Values that would
+    round up to 1000k / 1000.0M promote to the next unit
+    (999,500 -> 1.0M); 9,950+ promotes to 10k, not 10.0k."""
+    n = float(n)
+    sign = "-" if n < 0 else ""
+    a = abs(n)
+    if a >= 999_950_000:  # would render as 1000.0M
+        return f"{sign}{a / 1e9:.1f}B"
+    if a >= 999_500:  # would render as 1000k
+        return f"{sign}{a / 1e6:.1f}M"
+    if a >= 1e6:
+        return f"{sign}{a / 1e6:.1f}M"
+    if a >= 9_950:  # includes 10k+ and values rounding up to 10.0k
+        return f"{sign}{a / 1e3:.0f}k"
+    if a >= 1_000:
+        return f"{sign}{a / 1e3:.1f}k"
+    return f"{sign}{a:,.0f}"
 
 
 def chip(day):
@@ -176,9 +188,13 @@ def multiplier(day):
 
 
 def views_line(day):
-    base = day.get("baseline")
-    usual = f' · usually <b>{base:,}</b>' if base else ""
-    return f'<p class="stats"><b>{day["views"]:,}</b> Wikipedia views{usual}</p>'
+    # Ranking is by additional views, so lead with that exact number;
+    # compact usual gives the baseline context (not "above average",
+    # which at high spikes reads as if the usual day were zero).
+    base = day.get("baseline") or 0
+    usual = f' · usually <b>{compact(base)}</b>' if base else ""
+    return (f'<p class="stats"><b>+{day["views"] - base:,}</b> '
+            f'additional Wikipedia views{usual}</p>')
 
 
 FILTER_JS = "<script>\n(function(){var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));\nvar cats=['All'].concat([...new Set(cells.map(function(c){return c.dataset.cat;}))]);\nvar box=document.getElementById('catfilters');\ncats.forEach(function(cat,i){var b=document.createElement('button');b.textContent=cat;\n if(i===0)b.className='on';\n b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.className='';});\n  b.className='on';\n  cells.forEach(function(c){c.style.opacity=(cat==='All'||c.dataset.cat===cat)?'1':'0.18';});};\n box.appendChild(b);});})();\n</script>"
