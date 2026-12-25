@@ -1,0 +1,55 @@
+name: Apply update9 (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  workflows: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update9 over repo root, commit, remove zip and this workflow
+        run: |
+          set -eux
+          ls -lh yesterdayfamous-update9.zip
+          unzip -l yesterdayfamous-update9.zip
+          if unzip -Z1 yesterdayfamous-update9.zip | grep -E '(^|/)\.github(/|$)'; then
+            echo "Zip contains .github entries; they will be excluded from extraction."
+          fi
+          daily_before=$(sha256sum .github/workflows/daily.yml)
+          unzip -o yesterdayfamous-update9.zip -x ".github/*" "*/.github/*"
+          daily_after=$(sha256sum .github/workflows/daily.yml)
+          test "$daily_before" = "$daily_after"
+          grep -R -F "+4,132,540 additional Wikipedia views" site data README.md || true
+          rm yesterdayfamous-update9.zip .github/workflows/apply-update9.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git diff --cached --quiet -- .github/workflows/daily.yml
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Apply yesterdayfamous-update9 (views line consistency fix)"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
