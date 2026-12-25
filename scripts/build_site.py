@@ -145,6 +145,51 @@ table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
 table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
 .sbar{height:14px;background:var(--ink);min-width:2px}
 @media(max-width:560px){table.cal td .nm{font-size:10px}}
+/* Mobile only — desktop layout above is untouched. */
+@media(max-width:640px){
+ .wrap{padding:0 14px 48px}
+ header.top{flex-wrap:wrap;gap:4px 16px;padding:12px 0 8px}
+ header.top .home{display:inline-flex;align-items:center;min-height:40px}
+ .masthead{padding:18px 0 4px}
+ .masthead .brand{font-size:clamp(38px,13vw,76px)}
+ .masthead .tag{font-size:15px}
+ .dateline{letter-spacing:.12em;margin:14px 0 20px}
+ .winner h1{font-size:clamp(32px,10.5vw,68px);overflow-wrap:break-word}
+ .desc,.why,.bio{overflow-wrap:break-word}
+ .why{font-size:17px}
+ .bio{font-size:16px}
+ .stats{font-size:16px;overflow-wrap:break-word}
+ .hero,.person-photo,.initials-hero{width:100%;margin:14px auto}
+ .initials-hero{font-size:72px}
+ .peak .mult{font-size:clamp(32px,10vw,56px)}
+ .chip,.chip.small{max-width:100%;white-space:normal;text-align:center;line-height:1.5}
+ .share button{min-height:44px;padding:8px 20px}
+ .countdown button{min-height:40px;padding:6px 4px}
+ .more{display:inline-flex;align-items:center;min-height:40px}
+ ol.also li,ul.past li{flex-wrap:wrap}
+ .also .who{flex:1 1 calc(100% - 108px);min-width:0}
+ ul.past .who{flex:1 1 calc(100% - 66px)!important;min-width:0}
+ .also .who a,ul.past .n{overflow-wrap:break-word}
+ .also .meta,.past .meta{overflow-wrap:break-word}
+ ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
+ .calnav{flex-wrap:wrap;gap:2px 8px}
+ .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
+ .filters>button{min-height:40px;padding:8px 20px}
+ .filter-panel{padding:16px 14px;max-width:100%}
+ .filter-panel button{min-height:40px;padding:8px 14px}
+ .filter-panel .clear{min-height:40px;padding:8px 4px}
+ .filter-panel .panel-foot a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
+ table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
+ table.cal td{padding:2px}
+ table.cal td .num{font-size:10px}
+ table.cal td .nm{font-size:9px}
+ table.cal td .cal-initials{font-size:14px}
+ table.stats{table-layout:fixed}
+ table.stats td{font-size:15px;overflow-wrap:break-word}
+ table.stats td.n{white-space:nowrap;padding-left:12px;width:92px}
+ img{max-width:100%}
+}
 """
 
 
@@ -253,7 +298,7 @@ FILTER_JS = """<script>
        b.className=now?'on':'';b.setAttribute('aria-pressed',now);apply();};
      panel.appendChild(b);});}
  group('Genre',cats.map(function(c){return{label:c,value:c};}),'cat');
- group('Sentiment',sents.map(function(c){return{label:c,value:c};}),'sent');
+ group('Sentiment',sents.map(function(c){return{label:c.charAt(0).toUpperCase()+c.slice(1),value:c};}),'sent');
  group('Extras',[{label:'Repeat winners',value:'repeat'},
    {label:'100\u00d7+ spike',value:'spike'},
    {label:'1M+ additional views',value:'big'}],null);
@@ -417,7 +462,7 @@ def day_body(day, days, depth, hero=True):
     photo = day.get("photo", "")
     img = (f'<img class="hero" src="{esc(photo)}" alt="{esc(day["winner"])}">'
            if photo else
-           f'<div class="initials-hero" aria-label="No free photo of {esc(day["winner"])}">'
+           f'<div class="initials-hero" aria-label="{esc(day["winner"])}">'
            f'{esc(initials_of(day["winner"]))}</div>')
     why = ""
     if day.get("why"):
@@ -515,7 +560,7 @@ def person_page(name, days):
     photo = person.get("photo_original") or person.get("photo") or (ref.get("photo", "") if wins else "")
     img = (f'<img class="person-photo" src="{esc(photo)}" alt="{esc(name)}">'
            if photo else
-           f'<div class="initials-hero person" aria-label="No free photo of {esc(name)}">'
+           f'<div class="initials-hero person" aria-label="{esc(name)}">'
            f'{esc(initials_of(name))}</div>')
     def owned_row(d):
         extra = d["views"] - (d.get("baseline") or 0)
@@ -582,7 +627,10 @@ def main():
     cat_counts=Counter(d.get("category") or "Other" for d in days)
     sent_counts=Counter(d.get("sentiment") or "neutral" for d in days)
     win_counts=Counter(d["winner"] for d in days)
-    repeat=[(n,c) for n,c in win_counts.most_common() if c>1]
+    repeat_all=[(n,c) for n,c in win_counts.most_common() if c>1]
+    # Top 5 people only, plus anyone tied with 5th place.
+    repeat=(repeat_all[:5]+[(n,c) for n,c in repeat_all[5:]
+                             if c==repeat_all[4][1]]) if len(repeat_all)>=5 else repeat_all
     # longest streak
     streak=best_streak=1; streak_name=best_name=days[0]["winner"]
     for a,b in zip(days,days[1:]):
@@ -593,21 +641,20 @@ def main():
             streak=1; streak_name=b["winner"]
         if streak>best_streak: best_streak,best_name=streak,b["winner"]
     biggest_spike=max(days,key=lambda d:d["spike"] or 0); most_views=max(days,key=lambda d:d["views"])
-    def stat_rows(counter):
+    def stat_rows(counter, capitalize=False):
         mx=max(counter.values()) if counter else 1
-        return "".join(f'<tr><td>{esc(k)}<div class="sbar" style="width:{v/mx*100:.0f}%"></div></td><td class="n">{v}</td></tr>'
+        return "".join(f'<tr><td>{esc(k.capitalize() if capitalize else k)}<div class="sbar" style="width:{v/mx*100:.0f}%"></div></td><td class="n">{v}</td></tr>'
                        for k,v in counter.most_common())
     repeat_html="".join(f'<tr><td><a href="../person/{slug(n)}.html">{esc(n)}</a></td><td class="n">{c} days</td></tr>' for n,c in repeat) or '<tr><td>No repeat winners yet</td><td class="n">—</td></tr>'
     stats_body=f"""<div class="masthead"><div class="brand">Stats</div><div class="tag">{len(days)} days on record.</div></div>
 <h2 class="section">Why they were famous</h2><table class="stats">{stat_rows(cat_counts)}</table>
-<h2 class="section">Positive vs negative</h2><table class="stats">{stat_rows(sent_counts)}</table>
-<h2 class="section">Repeat winners</h2><table class="stats">{repeat_html}</table>
+<h2 class="section">Positive vs Negative</h2><table class="stats">{stat_rows(sent_counts, capitalize=True)}</table>
+<h2 class="section">Top repeat winners</h2><table class="stats">{repeat_html}</table>
 <h2 class="section">Records</h2><table class="stats">
 <tr><td>Longest streak — {esc(best_name)}</td><td class="n">{best_streak} days</td></tr>
 <tr><td>Biggest spike — <a href="../day/{biggest_spike['date']}.html">{esc(biggest_spike['winner'])}</a></td><td class="n">{biggest_spike['spike']:g}&times;</td></tr>
 <tr><td>Most views — <a href="../day/{most_views['date']}.html">{esc(most_views['winner'])}</a></td><td class="n">{most_views['views']:,}</td></tr>
-</table>
-<p style="color:var(--muted);font-size:14px">Categories are a transparent heuristic, editable in data/days.json.</p>"""
+</table>"""
     (SITE / "stats").mkdir(exist_ok=True)
     (SITE / "stats" / "index.html").write_text(page("Stats","/stats/",stats_body,depth=1))
     # RSS

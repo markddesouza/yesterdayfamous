@@ -132,13 +132,58 @@ table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
 table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
 .sbar{height:14px;background:var(--ink);min-width:2px}
 @media(max-width:560px){table.cal td .nm{font-size:10px}}
+/* Mobile only — desktop layout above is untouched. */
+@media(max-width:640px){
+ .wrap{padding:0 14px 48px}
+ header.top{flex-wrap:wrap;gap:4px 16px;padding:12px 0 8px}
+ header.top .home{display:inline-flex;align-items:center;min-height:40px}
+ .masthead{padding:18px 0 4px}
+ .masthead .brand{font-size:clamp(38px,13vw,76px)}
+ .masthead .tag{font-size:15px}
+ .dateline{letter-spacing:.12em;margin:14px 0 20px}
+ .winner h1{font-size:clamp(32px,10.5vw,68px);overflow-wrap:break-word}
+ .desc,.why,.bio{overflow-wrap:break-word}
+ .why{font-size:17px}
+ .bio{font-size:16px}
+ .stats{font-size:16px;overflow-wrap:break-word}
+ .hero,.person-photo,.initials-hero{width:100%;margin:14px auto}
+ .initials-hero{font-size:72px}
+ .peak .mult{font-size:clamp(32px,10vw,56px)}
+ .chip,.chip.small{max-width:100%;white-space:normal;text-align:center;line-height:1.5}
+ .share button{min-height:44px;padding:8px 20px}
+ .countdown button{min-height:40px;padding:6px 4px}
+ .more{display:inline-flex;align-items:center;min-height:40px}
+ ol.also li,ul.past li{flex-wrap:wrap}
+ .also .who{flex:1 1 calc(100% - 108px);min-width:0}
+ ul.past .who{flex:1 1 calc(100% - 66px)!important;min-width:0}
+ .also .who a,ul.past .n{overflow-wrap:break-word}
+ .also .meta,.past .meta{overflow-wrap:break-word}
+ ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
+ .calnav{flex-wrap:wrap;gap:2px 8px}
+ .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
+ .filters>button{min-height:40px;padding:8px 20px}
+ .filter-panel{padding:16px 14px;max-width:100%}
+ .filter-panel button{min-height:40px;padding:8px 14px}
+ .filter-panel .clear{min-height:40px;padding:8px 4px}
+ .filter-panel .panel-foot a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
+ table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
+ table.cal td{padding:2px}
+ table.cal td .num{font-size:10px}
+ table.cal td .nm{font-size:9px}
+ table.cal td .cal-initials{font-size:14px}
+ table.stats{table-layout:fixed}
+ table.stats td{font-size:15px;overflow-wrap:break-word}
+ table.stats td.n{white-space:nowrap;padding-left:12px;width:92px}
+ img{max-width:100%}
+}
 </style></head><body><div class="wrap">
 <header class="top"><a class="home" href="../index.html">Yesterday</a>
 <a class="home" href="../archive/index.html">Archive</a></header>
 
 <div class="winner"><h1>Antonín Kinský (footballer, born 2003)</h1>
 <div class="desc">Czech footballer (born 2003)</div>
-<div class="initials-hero person" aria-label="No free photo of Antonín Kinský (footballer, born 2003)">AK</div></div>
+<div class="initials-hero person" aria-label="Antonín Kinský (footballer, born 2003)">AK</div></div>
 <p class="bio">Antonín Kinský (born 13 March 2003) is a Czech professional footballer who plays as a goalkeeper for Premier League club Tottenham Hotspur and the Czech Republic national team.</p>
 
 <h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-03-11.html">March 11, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-03-10.html">March 10, 2026</a><span>#5 that day</span></li></ul>
