@@ -3318,8 +3318,10 @@
     "extra_views": 167846,
     "description": "British nurse convicted of murder (born 1990)",
     "extract": "Lucy Letby (born 4 January 1990) is a British former NHS neonatal nurse convicted of murdering seven babies and attempting to murder seven others at the Countess of Chester Hospital in Chester between June 2015 and June 2016. She was investigated after an unusual cluster of deaths in the hospital's neonatal unit.\nCharged in November 2020 with seven counts of murder and fifteen counts of attempted murder relating to seventeen babies, Letby was prosecuted on the basis of her presence at many of the incidents, two abnormal blood test results and skin discolouration interpreted as signs of insulin poisoning and air embolism, inconsistencies in medical records, her removal of nursing handover sheets from the hospital, and handwritten notes interpreted by the prosecution as a confession.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/8/87/Lucy_Letby_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/8/87/Lucy_Letby_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Lucy_Letby",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "sources": [
@@ -3398,8 +3400,10 @@
     "extra_views": 187553,
     "description": "British nurse convicted of murder (born 1990)",
     "extract": "Lucy Letby (born 4 January 1990) is a British former NHS neonatal nurse convicted of murdering seven babies and attempting to murder seven others at the Countess of Chester Hospital in Chester between June 2015 and June 2016. She was investigated after an unusual cluster of deaths in the hospital's neonatal unit.\nCharged in November 2020 with seven counts of murder and fifteen counts of attempted murder relating to seventeen babies, Letby was prosecuted on the basis of her presence at many of the incidents, two abnormal blood test results and skin discolouration interpreted as signs of insulin poisoning and air embolism, inconsistencies in medical records, her removal of nursing handover sheets from the hospital, and handwritten notes interpreted by the prosecution as a confession.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/8/87/Lucy_Letby_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/8/87/Lucy_Letby_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Lucy_Letby",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Vaibhav_Sooryavanshi",
@@ -4610,8 +4614,10 @@
     "extra_views": 212437,
     "description": "American and Australian advocate (1983–2025)",
     "extract": "Virginia Lee Roberts Giuffre ( JOO-fray; née Roberts; 9 August 1983 – 25 April 2025) was an American and Australian advocate for survivors of sex trafficking and one of the most prominent accusers of Jeffrey Epstein. Giuffre provided detailed allegations to media outlets about Epstein and Ghislaine Maxwell. She alleged that Epstein ran a trafficking ring, outsourcing girls for sexual services.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/0/04/Virginia_Lee_Roberts_Giuffre.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/0/04/Virginia_Lee_Roberts_Giuffre.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Virginia_Giuffre",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "sources": [
@@ -7507,7 +7513,7 @@
   "spike": 560.2,
   "why": "OnlyFans announced the death of its owner, Leonid Radvinsky.",
   "why_source": "https://www.reuters.com/world/uk/onlyfans-owner-leonid-radvinsky-dies-cancer-43-bloomberg-news-reports-2026-03-23/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American businessman (1982–2026)",
   "extract": "Leonid Saveliyovych Radvinsky (May 30, 1982 – March 20, 2026) was an American billionaire businessman and the majority owner of OnlyFans. Born in the Ukrainian SSR, Radvinsky was the founder of the cam site MyFreeCams (through his holding company, MFCXY, Inc.), and the majority owner of OnlyFans, a content subscription service website, mostly used by pornographic actresses to sell their pornographic content. His website lists his personal investment portfolio.",
   "top5": [
@@ -7520,8 +7526,10 @@
     "extra_views": 538186,
     "description": "American businessman (1982–2026)",
     "extract": "Leonid Saveliyovych Radvinsky (May 30, 1982 – March 20, 2026) was an American billionaire businessman and the majority owner of OnlyFans. Born in the Ukrainian SSR, Radvinsky was the founder of the cam site MyFreeCams (through his holding company, MFCXY, Inc.), and the majority owner of OnlyFans, a content subscription service website, mostly used by pornographic actresses to sell their pornographic content. His website lists his personal investment portfolio.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Leonid_Radvinsky",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Chuck_Norris",
@@ -7590,7 +7598,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Leonid_Radvinsky",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-03-24",
@@ -7601,7 +7612,7 @@
   "spike": 247.1,
   "why": "The spike followed reports of OnlyFans owner Leonid Radvinsky's death.",
   "why_source": "https://www.reuters.com/world/uk/onlyfans-owner-leonid-radvinsky-dies-cancer-43-bloomberg-news-reports-2026-03-23/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American businessman (1982–2026)",
   "extract": "Leonid Saveliyovych Radvinsky (May 30, 1982 – March 20, 2026) was an American billionaire businessman and the majority owner of OnlyFans. Born in the Ukrainian SSR, Radvinsky was the founder of the cam site MyFreeCams (through his holding company, MFCXY, Inc.), and the majority owner of OnlyFans, a content subscription service website, mostly used by pornographic actresses to sell their pornographic content. His website lists his personal investment portfolio.",
   "top5": [
@@ -7614,8 +7625,10 @@
     "extra_views": 244006,
     "description": "American businessman (1982–2026)",
     "extract": "Leonid Saveliyovych Radvinsky (May 30, 1982 – March 20, 2026) was an American billionaire businessman and the majority owner of OnlyFans. Born in the Ukrainian SSR, Radvinsky was the founder of the cam site MyFreeCams (through his holding company, MFCXY, Inc.), and the majority owner of OnlyFans, a content subscription service website, mostly used by pornographic actresses to sell their pornographic content. His website lists his personal investment portfolio.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Leonid_Radvinsky",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Massimiliana_Landini_Aleotti",
@@ -7684,7 +7697,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4d/Leonid_Radvinsky.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Leonid_Radvinsky",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-03-25",
@@ -7744,8 +7760,10 @@
     "extra_views": 80303,
     "description": "Australian TV personality and coach (1972–2026)",
     "extract": "Melanie Jane Brisbane-Schilling (née Schilling; 20 April 1972 – 24 March 2026) was an Australian television personality, psychologist and relationship coach, best known for appearing as one of the dating experts on the Nine Network reality series Married at First Sight from 2016 until her death in 2026.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/8/8c/Melanie_Jane_Brisbane-Schilling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/8/8c/Melanie_Jane_Brisbane-Schilling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Mel_Schilling",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Aditya_Dhar",
@@ -10859,8 +10877,10 @@
     "extra_views": 90935,
     "description": "Tongan boxer (1934-2006)",
     "extract": "Kitione Takitau Lavemai (16 April 1934 – 2 June 2006), who fought under the name Kitione Lave, was a Tongan heavyweight boxer from the island of Hunga, Vava'u and Kotu, Ha'apai. At the age of 18 he became the South Pacific heavyweight champion and in 1956 he, unsuccessfully, challenged Joe Bygraves for the vacant Commonwealth title. A heavy hitting fighter, with the vast majority of his victories ending in knockouts, he was known as The Tongan Torpedo.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/0/09/Kitione_Lave.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/0/09/Kitione_Lave.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Kitione_Lave",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Entertainment",
@@ -11325,8 +11345,10 @@
     "extra_views": 102416,
     "description": "British actor (1928–2000)",
     "extract": "Donald Marshall Gray (29 August 1928 – 7 March 2000), known professionally as Charles Gray, was an English actor. Gray was best known for playing Ernst Stavro Blofeld in Diamonds Are Forever, Dikko Henderson in You Only Live Twice, Mycroft Holmes in The Adventures of Sherlock Holmes, The Criminologist in The Rocky Horror Picture Show and as Judge Oliver Wright in the 1981 sequel Shock Treatment.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dikko_Henderson_by_Charles_Gray.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/c/c3/Dikko_Henderson_by_Charles_Gray.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Charles_Gray_%28actor%29",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Death",
@@ -11680,8 +11702,10 @@
     "extra_views": 199029,
     "description": "Indian film producer (1949–2026)",
     "extract": "Ratanlal Bhagatram Choudary (18 April 1949 – 5 May 2026) was an Indian film producer who worked in several film industries, predominantly in Tamil and Telugu along with a few films in Malayalam and Hindi. He was the founder of the production company Super Good Films.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/7/77/R._B._Choudary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/77/R._B._Choudary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/R._B._Choudary",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jane_Fonda",
@@ -11783,8 +11807,10 @@
     "extra_views": 119299,
     "description": "Indian film producer (1949–2026)",
     "extract": "Ratanlal Bhagatram Choudary (18 April 1949 – 5 May 2026) was an Indian film producer who worked in several film industries, predominantly in Tamil and Telugu along with a few films in Malayalam and Hindi. He was the founder of the production company Super Good Films.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/7/77/R._B._Choudary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/77/R._B._Choudary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/R._B._Choudary",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jane_Fonda",
@@ -13175,8 +13201,10 @@
     "extra_views": 139664,
     "description": "British television presenter (1935–2026)",
     "extract": "Judith Rosemary Locke Chalmers (10 October 1935 – 21 May 2026) was a British television and radio presenter. She began broadcasting for the BBC as a teenager and went on to present a wide range of programmes, including Family Favourites, Woman's Hour, Come Dancing and ITV's daytime magazine shows. Chalmers was best known for presenting the ITV travel series Wish You Were Here...?",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/b/bc/Judith_Chalmers_in_1974.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/b/bc/Judith_Chalmers_in_1974.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Judith_Chalmers",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Stephen_Colbert",
@@ -14458,8 +14486,10 @@
     "extra_views": 636082,
     "description": "American actor (1945–2026)",
     "extract": "James Handy (March 19, 1945 – June 3, 2026) was an American actor. He appeared in numerous films and television shows since 1977. On film, he appeared as Byers in K-9 (1989) and its sequel, K-911 (1999).",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/4e/James_Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4e/James_Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/James_Handy",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Emily_Head",
@@ -14561,8 +14591,10 @@
     "extra_views": 193764,
     "description": "American actor (1945–2026)",
     "extract": "James Handy (March 19, 1945 – June 3, 2026) was an American actor. He appeared in numerous films and television shows since 1977. On film, he appeared as Byers in K-9 (1989) and its sequel, K-911 (1999).",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/4e/James_Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/4e/James_Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/James_Handy",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jalen_Brunson",
@@ -18716,7 +18748,7 @@
   "spike": 3138.1,
   "why": "Godzilla actor Kaylee Hottle died in a Maryland car crash at 18.",
   "why_source": "https://apnews.com/article/kaylee-hottle-dies-godzilla-actor-7971cbb43107772fe4e9a6174ea84111",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American actress (2008–2026)",
   "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
   "top5": [
@@ -18729,8 +18761,10 @@
     "extra_views": 516046,
     "description": "American actress (2008–2026)",
     "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Kevin_Keegan",
@@ -18800,7 +18834,10 @@
   "sources": [
    "instinct-backfill",
    "instinct-reasons-patch"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-07-22",
@@ -18811,7 +18848,7 @@
   "spike": 2700.6,
   "why": "News outlets reported that Godzilla actor Kaylee Hottle had died in a car crash.",
   "why_source": "https://www.tmz.com/2026/07/23/kaylee-hottle-set-to-be-in-new-film-before-death/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American actress (2008–2026)",
   "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
   "top5": [
@@ -18824,8 +18861,10 @@
     "extra_views": 444078,
     "description": "American actress (2008–2026)",
     "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Andy_Burnham",
@@ -18894,7 +18933,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-07-23",
@@ -18905,7 +18947,7 @@
   "spike": 822.8,
   "why": "The spike followed reports that actor Kaylee Hottle died in a car crash.",
   "why_source": "https://www.tmz.com/2026/07/23/kaylee-hottle-set-to-be-in-new-film-before-death/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American actress (2008–2026)",
   "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
   "top5": [
@@ -18918,8 +18960,10 @@
     "extra_views": 135186,
     "description": "American actress (2008–2026)",
     "extract": "Kaylee Beth Hottle (March 17, 2008 – July 21, 2026) was an American actress who starred in the monster film Godzilla vs. Kong (2021) and its sequel, Godzilla x Kong: The New Empire (2024). For the latter, she was nominated for the Saturn Award for Best Performance by a Younger Actor.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jon-Erik_Hexum",
@@ -18988,7 +19032,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/7/72/Kaylee_hottle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Kaylee_Hottle",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-07-24",
@@ -20884,7 +20931,7 @@
   "spike": 508.0,
   "why": "The World Boxing Council announced the death of former boxer Prichard Colón.",
   "why_source": "https://wbcboxing.com/en/world-boxing-and-the-the-wbc-mourns-the-passing-of-eternal-champion-prichard-colon/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "Puerto Rican boxer (1992–2026)",
   "extract": "Prichard Colón Meléndez (September 19, 1992 – August 13, 2026) was a Puerto Rican professional boxer, honorary WBC World Champion, and gold medal winner at the 2010 Pan American Youth Championship in the 64 kg (141 pounds) category. After a 2015 match with Terrel Williams, in which he was repeatedly struck in the back of the head with a rabbit punch, Colón collapsed in the dressing room and remained in a coma for 221 days due to a brain hemorrhage. He remained in a persistent vegetative state and was unable to speak, receiving physiotherapy until his death in 2026.",
   "top5": [
@@ -20897,8 +20944,10 @@
     "extra_views": 265167,
     "description": "Puerto Rican boxer (1992–2026)",
     "extract": "Prichard Colón Meléndez (September 19, 1992 – August 13, 2026) was a Puerto Rican professional boxer, honorary WBC World Champion, and gold medal winner at the 2010 Pan American Youth Championship in the 64 kg (141 pounds) category. After a 2015 match with Terrel Williams, in which he was repeatedly struck in the back of the head with a rabbit punch, Colón collapsed in the dressing room and remained in a coma for 221 days due to a brain hemorrhage. He remained in a persistent vegetative state and was unable to speak, receiving physiotherapy until his death in 2026.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Prichard_Col%C3%B3n",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Joshua_Kushner",
@@ -20967,7 +21016,10 @@
   "sources": [
    "instinct-backfill",
    "instinct-reasons-patch"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Prichard_Col%C3%B3n",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-08-14",
@@ -21003,8 +21055,10 @@
     "extra_views": 383444,
     "description": "Puerto Rican boxer (1992–2026)",
     "extract": "Prichard Colón Meléndez (September 19, 1992 – August 13, 2026) was a Puerto Rican professional boxer, honorary WBC World Champion, and gold medal winner at the 2010 Pan American Youth Championship in the 64 kg (141 pounds) category. After a 2015 match with Terrel Williams, in which he was repeatedly struck in the back of the head with a rabbit punch, Colón collapsed in the dressing room and remained in a coma for 221 days due to a brain hemorrhage. He remained in a persistent vegetative state and was unable to speak, receiving physiotherapy until his death in 2026.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Prichard_Col%C3%B3n",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Luigi_Mangione",
@@ -21130,8 +21184,10 @@
     "extra_views": 102146,
     "description": "Puerto Rican boxer (1992–2026)",
     "extract": "Prichard Colón Meléndez (September 19, 1992 – August 13, 2026) was a Puerto Rican professional boxer, honorary WBC World Champion, and gold medal winner at the 2010 Pan American Youth Championship in the 64 kg (141 pounds) category. After a 2015 match with Terrel Williams, in which he was repeatedly struck in the back of the head with a rabbit punch, Colón collapsed in the dressing room and remained in a coma for 221 days due to a brain hemorrhage. He remained in a persistent vegetative state and was unable to speak, receiving physiotherapy until his death in 2026.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/6/6d/Prichard_Col%C3%B3n_in.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Prichard_Col%C3%B3n",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Death",
@@ -21563,8 +21619,10 @@
     "extra_views": 71398,
     "description": "Colombian volcano victim (1972–1985)",
     "extract": "Omayra Sánchez Garzón (August 28, 1972 – November 16, 1985) was a Colombian girl trapped and killed by a landslide when she was 13 years old. \nThe landslide was caused by the 1985 eruption of the volcano Nevado del Ruiz in Armero, Tolima. Volcanic debris mixed with ice to form massive lahars (volcanically induced mudflows, landslides, and debris flows), which rushed into the river valleys below the mountain, killing about 25,000 people and destroying Armero and 13 other villages.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/3/3b/Omayra_Sanchez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/3/3b/Omayra_Sanchez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Omayra_S%C3%A1nchez",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Wladimir_Klitschko",
@@ -21735,8 +21793,10 @@
     "extra_views": 205730,
     "description": "American actor (1956–2026)",
     "extract": "Michael Wright (April 30, 1956 – August 19, 2026) was an American actor best known for his roles in the films The Five Heartbeats (1991), Streamers (1983) for which he won the Volpi Cup for Best Actor, and Sugar Hill (1994), and for his television roles Elias Taylor in V: The Series (1984–1985), Omar White in Oz (2001–2003), and Lazarus Prime in Black Lightning (2019).",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5c/Cropped_Photo_of_Michael_Wright.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5c/Cropped_Photo_of_Michael_Wright.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Michael_Wright_%28actor%29",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Natalie_Harp",
@@ -21862,8 +21922,10 @@
     "extra_views": 84614,
     "description": "American actor (1956–2026)",
     "extract": "Michael Wright (April 30, 1956 – August 19, 2026) was an American actor best known for his roles in the films The Five Heartbeats (1991), Streamers (1983) for which he won the Volpi Cup for Best Actor, and Sugar Hill (1994), and for his television roles Elias Taylor in V: The Series (1984–1985), Omar White in Oz (2001–2003), and Lazarus Prime in Black Lightning (2019).",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5c/Cropped_Photo_of_Michael_Wright.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5c/Cropped_Photo_of_Michael_Wright.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Michael_Wright_%28actor%29",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Death",
@@ -22845,8 +22907,10 @@
     "extra_views": 181134,
     "description": "English entrepreneur and environmentalist (1941–2003)",
     "extract": "David Charles Howard Bale (2 September 1941 – 30 December 2003) was an English entrepreneur, environmentalist, and  animal welfare activist. He was the father of actor Christian Bale and the husband of Gloria Steinem.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/c/c4/David_Charles_Howard_Bale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/c/c4/David_Charles_Howard_Bale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/David_Bale",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Christian_Bale",
@@ -22952,8 +23016,10 @@
     "extra_views": 105920,
     "description": "English entrepreneur and environmentalist (1941–2003)",
     "extract": "David Charles Howard Bale (2 September 1941 – 30 December 2003) was an English entrepreneur, environmentalist, and  animal welfare activist. He was the father of actor Christian Bale and the husband of Gloria Steinem.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/c/c4/David_Charles_Howard_Bale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/c/c4/David_Charles_Howard_Bale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/David_Bale",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jai_Arrow",
@@ -23057,8 +23123,10 @@
     "extra_views": 106506,
     "description": "Indian inventor and engineer (1893–1974)",
     "extract": "Gopalaswamy Doraiswamy Naidu (23 March 1893 – 4 January 1974) was an Indian innovator, inventor, industrialist, and educator. He redesigned and transformed imported technologies into practical and affordable innovations for India, and is widely regarded as a versatile genius. His contributions spanned industrial, electrical, mechanical, agricultural, and automobile engineering.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/a/a0/Gopalswamy_D._Naidu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/a/a0/Gopalswamy_D._Naidu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/G._D._Naidu",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Sarvepalli_Radhakrishnan",
@@ -23150,8 +23218,10 @@
     "extra_views": 131947,
     "description": "Indian inventor and engineer (1893–1974)",
     "extract": "Gopalaswamy Doraiswamy Naidu (23 March 1893 – 4 January 1974) was an Indian innovator, inventor, industrialist, and educator. He redesigned and transformed imported technologies into practical and affordable innovations for India, and is widely regarded as a versatile genius. His contributions spanned industrial, electrical, mechanical, agricultural, and automobile engineering.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/a/a0/Gopalswamy_D._Naidu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/a/a0/Gopalswamy_D._Naidu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/G._D._Naidu",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Ainsley_Maitland-Niles",
@@ -23532,8 +23602,10 @@
     "extra_views": 154660,
     "description": "American voice actor (1970–2026)",
     "extract": "Michael McFarland (July 14, 1970 – September 9, 2026) was an American voice actor, automated dialogue replacement (ADR) director, script writer and line producer who worked on English dubs of Japanese anime. He was known as the original English voice of Master Roshi and Yajirobe in Funimation's dubs of Dragon Ball and Dragon Ball Z. McFarland's other notable roles included Teppei Sugo in Psycho-Pass, Jean Havoc in Fullmetal Alchemist, Buggy the Clown in the Funimation dub of One Piece, Jean Kirstein in Attack on Titan, and Mashirao Ojiro in My Hero Academia. He voice directed on multiple Funimation titles, including Dragon Ball, Fullmetal Alchemist, Case Closed, and Attack on Titan, the Rebuild of Evangelion films, and Summer Wars.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/9/94/Cropped_Photo_of_Mike_McFarland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/9/94/Cropped_Photo_of_Mike_McFarland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Mike_McFarland",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Death",
@@ -23852,7 +23924,7 @@
   "spike": 1129.3,
   "why": "A trailer for Mr. Irrelevant showed David Corenswet playing John Tuggle, the final pick of the 1983 NFL draft.",
   "why_source": "https://variety.com/2026/film/news/mr-irrelevant-trailer-john-tuggle-nfl-sports-movie-1236856155/",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American football player (1961–1986)",
   "extract": "John Davis Tuggle (January 13, 1961 – August 30, 1986) was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two years later.",
   "top5": [
@@ -23865,8 +23937,10 @@
     "extra_views": 336227,
     "description": "American football player (1961–1986)",
     "extract": "John Davis Tuggle (January 13, 1961 – August 30, 1986) was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two years later.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/John_Tuggle",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Alexander_Zverev",
@@ -23936,7 +24010,10 @@
   "sources": [
    "instinct-backfill",
    "instinct-reasons-patch"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/John_Tuggle",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-09-15",
@@ -23972,8 +24049,10 @@
     "extra_views": 304783,
     "description": "American football player (1961–1986)",
     "extract": "John Davis Tuggle (January 13, 1961 – August 30, 1986) was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two years later.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/John_Tuggle",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Tom_Pelphrey",
@@ -24558,8 +24637,10 @@
     "extra_views": 213055,
     "description": "American model (1999–2026)",
     "extract": "Presley Walker Gerber (July 2, 1999 – September 20, 2026) was an American model. He was the elder child of Cindy Crawford and Rande Gerber and the brother of model and actress Kaia Gerber. \nHe began modeling as a teenager and later appeared in runway shows and advertising campaigns for several major fashion brands.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/b/b7/Presley_Walker_Gerber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/b/b7/Presley_Walker_Gerber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Presley_Gerber",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Crime & courts",
@@ -25015,8 +25096,10 @@
     "extra_views": 106979,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Crime & courts",
@@ -25256,8 +25339,10 @@
     "extra_views": 484323,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Dennis_Haskins",
@@ -25322,7 +25407,7 @@
   "spike": 47.9,
   "why": "Tennessee halted an attempt to execute Christa Pike after she survived it.",
   "why_source": "https://apnews.com/article/christa-pike-execution-tennessee-f826a60582083b90ac7695ecb16afbdf",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25335,8 +25420,10 @@
     "extra_views": 1321562,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Lizzie_Borden",
@@ -25404,7 +25491,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-01",
@@ -25415,7 +25505,7 @@
   "spike": 150.9,
   "why": "Christa Pike survived Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/tennessee-execution-what-to-know-christa-pike-8a834e15b8f2d5397b7620bc33d0ec10",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25428,8 +25518,10 @@
     "extra_views": 4315118,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Sebastian_Croft",
@@ -25497,7 +25589,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-02",
@@ -25508,7 +25603,7 @@
   "spike": 58.4,
   "why": "The spike followed reports that Christa Pike survived Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/tennessee-execution-what-to-know-christa-pike-8a834e15b8f2d5397b7620bc33d0ec10",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25521,8 +25616,10 @@
     "extra_views": 1696892,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Gypsy-Rose_Blanchard",
@@ -25590,7 +25687,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-03",
@@ -25601,7 +25701,7 @@
   "spike": 26.6,
   "why": "The spike followed reports that Christa Pike survived Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/tennessee-execution-what-to-know-christa-pike-8a834e15b8f2d5397b7620bc33d0ec10",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25614,8 +25714,10 @@
     "extra_views": 779084,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Ted_Kaczynski",
@@ -25684,7 +25786,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-04",
@@ -25695,7 +25800,7 @@
   "spike": 15.2,
   "why": "The spike followed reports that Christa Pike survived Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/tennessee-execution-what-to-know-christa-pike-8a834e15b8f2d5397b7620bc33d0ec10",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25708,8 +25813,10 @@
     "extra_views": 436147,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Dakota_Johnson",
@@ -25777,7 +25884,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-05",
@@ -25788,7 +25898,7 @@
   "spike": 10.5,
   "why": "The spike followed reports that Christa Pike survived Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/tennessee-execution-what-to-know-christa-pike-8a834e15b8f2d5397b7620bc33d0ec10",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25801,8 +25911,10 @@
     "extra_views": 304292,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Dakota_Johnson",
@@ -25870,7 +25982,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-06",
@@ -25918,8 +26033,10 @@
     "extra_views": 260336,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Jim_Bakker",
@@ -25973,7 +26090,7 @@
   "spike": 13.5,
   "why": "An attorney said Christa Pike had been taken off life support after surviving Tennessee's attempt to carry out her death sentence.",
   "why_source": "https://apnews.com/article/christa-pike-tennessee-failed-execution-court-bb47b2ff362d989f642d9f498413aed9",
-  "photo": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "description": "American murderer on death row (born 1976)",
   "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
   "top5": [
@@ -25986,8 +26103,10 @@
     "extra_views": 601510,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Eva_Marie_Saint",
@@ -26055,7 +26174,10 @@
   "seed": false,
   "sources": [
    "instinct-backfill"
-  ]
+  ],
+  "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+  "photo_license": "Wikipedia fair-use"
  },
  {
   "date": "2026-10-08",
@@ -26091,8 +26213,10 @@
     "extra_views": 363080,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Anne_Carson",
@@ -26309,8 +26433,10 @@
     "extra_views": 123878,
     "description": "American murderer on death row (born 1976)",
     "extract": "Christa Gail Pike (born March 10, 1976) is an American convicted murderer on death row in Tennessee. In 1995, when she was 18, Pike and her boyfriend lured their 19-year-old classmate Colleen Slemmer into a wooded area in Knoxville where they tortured and killed her. Slemmer was beaten, slashed, and had a pentagram carved in her chest before Pike killed her by crushing her skull.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/1/16/Christa_Pike_Mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Christa_Pike",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Crime & courts",
@@ -27673,8 +27799,10 @@
     "extra_views": 126696,
     "description": "Indian chef (1954–2026)",
     "extract": "Damodharan Kothandaraman (3 September 1954 – 25 October 2026), professionally known as Chef Damu, was an Indian celebrity chef. He was known for hosting numerous cooking shows and serving as a judge on popular Tamil language television programs, most notably Cooku with Comali on Star Vijay. He holds three Guinness World Records including the longest cooking marathon by an individual, the longest dosa, and largest curry.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/3/3d/Cropped_Photo_of_Chef_Damu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/3/3d/Cropped_Photo_of_Chef_Damu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Chef_Damu",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Ainsley_Earhardt",
@@ -29827,8 +29955,10 @@
     "extra_views": 98025,
     "description": "American video director (1983–2026)",
     "extract": "Ray Tintori (October 30, 1983 – November 10, 2026) was an American music video director and screenwriter. He was a founding member of Court 13, the filmmaking collective behind Beasts of the Southern Wild. Tintori directed three short films, as well as several music videos for bands, such as MGMT, Chairlift, The Cool Kids, The Killers, Arcade Fire, and Solange.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/9/99/Cropped_Photo_of_Ray_Tintori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/9/99/Cropped_Photo_of_Ray_Tintori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Ray_Tintori",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Daniel_Craig",
@@ -30680,8 +30810,10 @@
     "extra_views": 97772,
     "description": "American football player (1961–1986)",
     "extract": "John Davis Tuggle (January 13, 1961 – August 30, 1986) was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two years later.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/John_Tuggle",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "category": "Death",
@@ -31165,8 +31297,10 @@
     "extra_views": 216970,
     "description": "British actress (1932–1977)",
     "extract": "Patricia Haines (3 February 1932 – 25 February 1977) was an English actress best known for her television work. She was married to the actor Michael Caine from 1954 to 1958.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Patricia_Haines",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "sources": [
@@ -31245,8 +31379,10 @@
     "extra_views": 243684,
     "description": "American activist (1932–2004)",
     "extract": "Susan Thompson Buffett (June 15, 1932 – July 29, 2004) was an American activist for the causes of civil rights, abortion rights and birth control, as well as the first wife of investor Warren Buffett. She was a director of Berkshire Hathaway, owning 2.2 percent of the company worth about $3 billion at the time of her death, making her the 153rd richest person in the world. Buffett was also president of the Buffett Foundation, which has contributed millions of dollars to educational groups, medical research, family planning groups and other charities.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/9/90/Susan_Buffet_interview_clip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/9/90/Susan_Buffet_interview_clip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Susan_Buffett",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Patricia_Haines",
@@ -31257,8 +31393,10 @@
     "extra_views": 228408,
     "description": "British actress (1932–1977)",
     "extract": "Patricia Haines (3 February 1932 – 25 February 1977) was an English actress best known for her television work. She was married to the actor Michael Caine from 1954 to 1958.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/4/47/Actress_Patricia_Haines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Patricia_Haines",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "sources": [
@@ -31591,8 +31729,10 @@
     "extra_views": 283412,
     "description": "American actress (1978–2026)",
     "extract": "Marlyne Nayokah Barrett (née Afflack; September 13, 1978 – December 5, 2026) was an American actress. She was best known for starring in the NBC medical drama Chicago Med, portraying Charge Nurse Maggie Lockwood from 2015 to 2025. Barrett had a recurring role from 2006 to 2008 as Nerese Campbell on the HBO crime drama The Wire, and, in 2007, she had a recurring role as Felicia Marquand on the FX legal drama Damages.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Amanda_Seyfried",
@@ -31707,8 +31847,10 @@
     "extra_views": 85157,
     "description": "American actress (1978–2026)",
     "extract": "Marlyne Nayokah Barrett (née Afflack; September 13, 1978 – December 5, 2026) was an American actress. She was best known for starring in the NBC medical drama Chicago Med, portraying Charge Nurse Maggie Lockwood from 2015 to 2025. Barrett had a recurring role from 2006 to 2008 as Nerese Campbell on the HBO crime drama The Wire, and, in 2007, she had a recurring role as Felicia Marquand on the FX legal drama Damages.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/e/eb/Marlyne_Barrett.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Marlyne_Barrett",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Gadi_Eisenkot",
@@ -31790,8 +31932,10 @@
     "extra_views": 82045,
     "description": "American model (1999–2026)",
     "extract": "Presley Walker Gerber (July 2, 1999 – September 20, 2026) was an American model. He was the elder child of Cindy Crawford and Rande Gerber and the brother of model and actress Kaia Gerber. \nHe began modeling as a teenager and later appeared in runway shows and advertising campaigns for several major fashion brands.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/b/b7/Presley_Walker_Gerber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/b/b7/Presley_Walker_Gerber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Presley_Gerber",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Ulrich_Siegmund",
@@ -32370,8 +32514,10 @@
     "extra_views": 84766,
     "description": "American beauty pageant winner (1956–2006)",
     "extract": "Patricia Ann Ramsey (née  Paugh; December 29, 1956 – June 24, 2006) was an American beauty-pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on December 26, 1996.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+    "photo_license": "Wikipedia fair-use"
    }
   ],
   "sources": [
@@ -32438,8 +32584,10 @@
     "extra_views": 72617,
     "description": "American beauty pageant winner (1956–2006)",
     "extract": "Patricia Ann Ramsey (née  Paugh; December 29, 1956 – June 24, 2006) was an American beauty-pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on December 26, 1996.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Warren_Buffett",
@@ -32532,8 +32680,10 @@
     "extra_views": 63303,
     "description": "American beauty pageant winner (1956–2006)",
     "extract": "Patricia Ann Ramsey (née  Paugh; December 29, 1956 – June 24, 2006) was an American beauty-pageant winner and the mother of JonBenét Ramsey, a six-year-old child beauty pageant contestant who was found murdered in the Ramsey family home in Boulder, Colorado, on December 26, 1996.",
-    "photo": "",
-    "photo_original": ""
+    "photo": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/en/a/a7/Patsy_Ramsey.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_source": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+    "photo_license": "Wikipedia fair-use"
    },
    {
     "title": "Anna_Anderson",
