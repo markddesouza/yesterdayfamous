@@ -1,0 +1,50 @@
+name: Unpack update (temporary)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  unpack-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update over repo root and commit
+        run: |
+          set -e
+          test -f yesterdayfamous-update.zip
+          cp .github/workflows/daily.yml /tmp/daily.yml.orig
+          unzip -o yesterdayfamous-update.zip
+          cp .github/workflows/daily.yml .github/daily.yml.pending
+          cp /tmp/daily.yml.orig .github/workflows/daily.yml
+          if cmp -s .github/daily.yml.pending .github/workflows/daily.yml; then
+            echo "daily.yml in zip is identical to existing; no pending file needed"
+            rm -f .github/daily.yml.pending
+          else
+            echo "daily.yml in zip differs; staged as .github/daily.yml.pending for web UI move"
+          fi
+          rm -f yesterdayfamous-update.zip
+          git config user.name "yesterday-bot"
+          git config user.email "actions@github.com"
+          git add -A -- ':!.github/workflows'
+          git status --short
+          git diff --cached --quiet || git commit -m "Apply yesterdayfamous update"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
