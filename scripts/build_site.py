@@ -413,8 +413,8 @@ def day_body(day, days, depth, hero=True):
 {f'<div class="desc">{esc(day["description"])}</div>' if day.get("description") else ""}
 {img}
 {views_line(day)}
-<div>{chip(day)}</div>
 {multiplier(day)}
+<div>{chip(day)}</div>
 {why}
 {countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
