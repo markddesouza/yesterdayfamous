@@ -113,9 +113,27 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
 .filters{text-align:center;margin:18px 0}
-.filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
- border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
-.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
+ border-radius:999px;padding:5px 18px;cursor:pointer}
+.filters>button.on{background:var(--ink);color:var(--paper)}
+.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
+ background:#fff;padding:14px 16px;text-align:left}
+.filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
+ color:var(--muted);margin:12px 0 6px}
+.filter-panel h3:first-child{margin-top:0}
+.filter-panel button{font:inherit;font-size:13px;background:none;border:1px solid var(--hair);
+ border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
+.filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+table.cal td.dim{opacity:.15;filter:grayscale(1)}
+.chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
+.initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
+ background:#f4f2ec;display:flex;align-items:center;justify-content:center;
+ font-size:96px;font-weight:bold;color:var(--muted)}
+.initials-hero.person{width:min(360px,100%)}
+table.cal td .cal-initials{width:100%;height:52px;background:#f4f2ec;color:var(--muted);
+ display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:18px}
+@media(max-width:560px){table.cal td .cal-initials{height:38px}}
 table.stats{width:100%;border-collapse:collapse;margin:10px 0 30px}
 table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
 table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
@@ -172,9 +190,10 @@ def compact(n):
     return f"{sign}{a:,.0f}"
 
 
-def chip(day):
+def chip(day, small=False):
     cat=day.get("category") or "Other"; sent=day.get("sentiment") or "neutral"
     cls={"negative":" neg","positive":" pos"}.get(sent,"")
+    if small: cls+=" small"
     return f'<span class="chip{cls}">{esc(cat)} · {esc(sent)}</span>'
 
 
@@ -197,7 +216,55 @@ def views_line(day):
             f'additional Wikipedia views{usual}</p>')
 
 
-FILTER_JS = "<script>\n(function(){var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));\nvar cats=['All'].concat([...new Set(cells.map(function(c){return c.dataset.cat;}))]);\nvar box=document.getElementById('catfilters');\ncats.forEach(function(cat,i){var b=document.createElement('button');b.textContent=cat;\n if(i===0)b.className='on';\n b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.className='';});\n  b.className='on';\n  cells.forEach(function(c){c.style.opacity=(cat==='All'||c.dataset.cat===cat)?'1':'0.18';});};\n box.appendChild(b);});})();\n</script>"
+FILTER_JS = """<script>
+(function(){
+ var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));
+ var box=document.getElementById('catfilters'); if(!box||!cells.length)return;
+ var cats=[...new Set(cells.map(function(c){return c.dataset.cat;}))];
+ var sents=['positive','negative','mixed','unknown','neutral'].filter(function(x){
+   return cells.some(function(c){return c.dataset.sent===x;});});
+ var state={cat:new Set(),sent:new Set(),repeat:false,spike:false,big:false};
+ var btn=document.createElement('button');btn.textContent='Filter';
+ btn.setAttribute('aria-expanded','false');
+ var panel=document.createElement('div');panel.className='filter-panel';panel.hidden=true;
+ function group(title,items,key){
+   var h=document.createElement('h3');h.textContent=title;panel.appendChild(h);
+   items.forEach(function(it){
+     var b=document.createElement('button');b.textContent=it.label;
+     b.setAttribute('aria-pressed','false');
+     b.onclick=function(){
+       var on;
+       if(key){ on=!state[key].has(it.value);
+         if(on)state[key].add(it.value);else state[key].delete(it.value);
+       }else{ state[it.value]=!state[it.value]; on=state[it.value]; }
+       b.className=on?'on':'';b.setAttribute('aria-pressed',on);apply();};
+     panel.appendChild(b);});}
+ group('Genre',cats.map(function(c){return{label:c,value:c};}),'cat');
+ group('Sentiment',sents.map(function(c){return{label:c,value:c};}),'sent');
+ group('Extras',[{label:'Repeat winners',value:'repeat'},
+   {label:'100\u00d7+ spike',value:'spike'},
+   {label:'1M+ additional views',value:'big'}],null);
+ var clear=document.createElement('button');clear.className='clear';clear.textContent='Clear all';
+ clear.onclick=function(){state.cat.clear();state.sent.clear();
+   state.repeat=state.spike=state.big=false;
+   panel.querySelectorAll('button.on').forEach(function(b){b.className='';
+     b.setAttribute('aria-pressed','false');});apply();};
+ var h=document.createElement('h3');panel.appendChild(h);panel.appendChild(clear);
+ function apply(){
+   var n=state.cat.size+state.sent.size+(state.repeat?1:0)+(state.spike?1:0)+(state.big?1:0);
+   btn.textContent=n?'Filter \u00b7 '+n:'Filter';btn.className=n?'on':'';
+   cells.forEach(function(c){
+     var ok=(!state.cat.size||state.cat.has(c.dataset.cat))
+       &&(!state.sent.size||state.sent.has(c.dataset.sent))
+       &&(!state.repeat||c.dataset.repeat==='1')
+       &&(!state.spike||parseFloat(c.dataset.spike||0)>=100)
+       &&(!state.big||parseFloat(c.dataset.extra||0)>=1000000);
+     c.classList.toggle('dim',!ok);});}
+ btn.onclick=function(){panel.hidden=!panel.hidden;
+   btn.setAttribute('aria-expanded',!panel.hidden);};
+ box.appendChild(btn);box.appendChild(panel);
+})();
+</script>"""
 
 COUNTDOWN_JS = r"""
 <script>
@@ -219,7 +286,24 @@ COUNTDOWN_JS = r"""
   var skip=/^(Main_Page|Special:|Wikipedia:|Portal:|File:|Category:|Help:|Template:|Talk:|User:)/;
   var suffix=/(_filmography|_discography|_videography|_bibliography)$/;
   function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}
-  function label(d){return d.toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'});}
+  function label(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});}
+  function ymd(d){return d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,'0')+String(d.getUTCDate()).padStart(2,'0');}
+  function show(name,views,extra){
+    out.innerHTML='On track for '+label(target)+': <b></b>, '
+      +(extra===null?views.toLocaleString()+' views':extra.toLocaleString()+' additional views');
+    out.querySelector('b').textContent=name;}
+  function withBaseline(a,name){
+    var end=new Date(target);end.setUTCDate(end.getUTCDate()-1);
+    var start=new Date(end);start.setUTCDate(start.getUTCDate()-29);
+    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/'
+      +encodeURIComponent(a.article)+'/daily/'+ymd(start)+'/'+ymd(end)+'?origin=*')
+    .then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(j){
+      var vs=j.items.map(function(i){return i.views;}).sort(function(x,y){return x-y;});
+      if(!vs.length)throw 0;
+      var med=vs.length%2?vs[(vs.length-1)/2]:(vs[vs.length/2-1]+vs[vs.length/2])/2;
+      show(name,a.views,Math.max(0,Math.round(a.views-med)));})
+    .catch(function(){show(name,a.views,null);});}
   function attempt(d,tries){
    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
    .then(function(r){if(!r.ok)throw 0;return r.json();})
@@ -227,11 +311,10 @@ COUNTDOWN_JS = r"""
      var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;});
      if(!arts.length)throw 0;
      var a=arts[0],name=a.article.replace(/_/g,' ').replace(/ \(.*\)$/,'');
-     out.innerHTML='Provisional, on track for '+label(target)+': <b></b> · '+a.views.toLocaleString()+' Wikipedia views so far ('+label(d)+' list). Final verdict at the drop.';
-     out.querySelector('b').textContent=name;
+     withBaseline(a,name);
    }).catch(function(){
      if(tries>0){var prev=new Date(d);prev.setUTCDate(prev.getUTCDate()-1);attempt(prev,tries-1);}
-     else out.textContent='On-track check unavailable right now — the verdict still drops on schedule.';
+     else out.textContent='On-track check unavailable right now.';
    });
   }
   attempt(target,3);
@@ -274,8 +357,12 @@ def thumb(person, depth):
     photo = person.get("photo_original") or person.get("photo", "")
     if photo:
         return f'<img class="thumb" src="{esc(photo)}" alt="{esc(person["name"])}" loading="lazy">'
-    initials = "".join(w[0] for w in person["name"].split()[:2]).upper()
+    initials = initials_of(person["name"])
     return f'<span class="thumb initials">{esc(initials)}</span>'
+
+
+def initials_of(name):
+    return "".join(w[0] for w in name.split()[:2]).upper()
 
 
 def also_that_day(day, depth, compact=False):
@@ -295,7 +382,9 @@ def day_body(day, days, depth, hero=True):
     prefix = "../" * depth
     photo = day.get("photo", "")
     img = (f'<img class="hero" src="{esc(photo)}" alt="{esc(day["winner"])}">'
-           if photo else "")
+           if photo else
+           f'<div class="initials-hero" aria-label="No free photo of {esc(day["winner"])}">'
+           f'{esc(initials_of(day["winner"]))}</div>')
     why = ""
     if day.get("why"):
         src = (f' <a href="{esc(day["why_source"])}">source</a>'
@@ -356,9 +445,16 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
             cls = ' class="yest"' if iso == latest else ""
             if day:
                 img = (f'<img src="{esc(day["photo"])}" alt="" loading="lazy">'
-                       if day.get("photo") else "")
+                       if day.get("photo") else
+                       f'<span class="cal-initials">{esc(initials_of(day["winner"]))}</span>')
+                repeat = 1 if sum(1 for x in by_date.values()
+                                   if x["winner"] == day["winner"]) > 1 else 0
+                extra = day["views"] - (day.get("baseline") or 0)
                 cells.append(
-                    f'<td{cls} id="{iso}" data-cat="{esc(day.get("category") or "Other")}"><span class="num">{dnum}</span>'
+                    f'<td{cls} id="{iso}" data-cat="{esc(day.get("category") or "Other")}"'
+                    f' data-sent="{esc(day.get("sentiment") or "neutral")}"'
+                    f' data-repeat="{repeat}" data-spike="{day.get("spike") or 0}"'
+                    f' data-extra="{extra}"><span class="num">{dnum}</span>'
                     f'<a class="cell" href="{prefix}day/{iso}.html">{img}'
                     f'<span class="nm" title="{esc(day["winner"])}">{esc(day["winner"])}</span></a></td>')
             else:
@@ -385,11 +481,19 @@ def person_page(name, days):
     person = next((p for p in ref.get("top5", []) if p["name"] == name), {})
     photo = person.get("photo_original") or person.get("photo") or (ref.get("photo", "") if wins else "")
     img = (f'<img class="person-photo" src="{esc(photo)}" alt="{esc(name)}">'
-           if photo else "")
-    owned = "".join(
-        f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
-        f'{date.fromisoformat(d["date"]).strftime("%B %-d, %Y")}</a></li>'
-        for d in reversed(wins))
+           if photo else
+           f'<div class="initials-hero person" aria-label="No free photo of {esc(name)}">'
+           f'{esc(initials_of(name))}</div>')
+    def owned_row(d):
+        extra = d["views"] - (d.get("baseline") or 0)
+        spike = (f' · {d["spike"]:g}&times; usual' if d.get("spike")
+                 else ' · no usual day yet')
+        return (f'<li><span class="who" style="flex:1">'
+                f'<a class="d" href="{prefix}day/{d["date"]}.html" style="font-size:17px;color:var(--ink)">'
+                f'{date.fromisoformat(d["date"]).strftime("%B %-d, %Y")}</a>'
+                f'<div class="meta"><b>{extra:,}</b> additional views{spike}</div></span>'
+                f'{chip(d, small=True)}</li>')
+    owned = "".join(owned_row(d) for d in reversed(wins))
     top5_html = "".join(
         f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
         f'{date.fromisoformat(d["date"]).strftime("%B %-d, %Y")}</a>'

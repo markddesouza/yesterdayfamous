@@ -100,9 +100,27 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
 .filters{text-align:center;margin:18px 0}
-.filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
- border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
-.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
+ border-radius:999px;padding:5px 18px;cursor:pointer}
+.filters>button.on{background:var(--ink);color:var(--paper)}
+.filter-panel{max-width:560px;margin:12px auto 0;border:1px solid var(--hair);
+ background:#fff;padding:14px 16px;text-align:left}
+.filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
+ color:var(--muted);margin:12px 0 6px}
+.filter-panel h3:first-child{margin-top:0}
+.filter-panel button{font:inherit;font-size:13px;background:none;border:1px solid var(--hair);
+ border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer}
+.filter-panel button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filter-panel .clear{border:none;text-decoration:underline;color:var(--muted);padding:3px 4px}
+table.cal td.dim{opacity:.15;filter:grayscale(1)}
+.chip.small{font-size:10px;padding:1px 8px;margin:0;white-space:nowrap}
+.initials-hero{width:min(440px,100%);aspect-ratio:4/5;margin:18px auto;border:1px solid var(--hair);
+ background:#f4f2ec;display:flex;align-items:center;justify-content:center;
+ font-size:96px;font-weight:bold;color:var(--muted)}
+.initials-hero.person{width:min(360px,100%)}
+table.cal td .cal-initials{width:100%;height:52px;background:#f4f2ec;color:var(--muted);
+ display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:18px}
+@media(max-width:560px){table.cal td .cal-initials{height:38px}}
 table.stats{width:100%;border-collapse:collapse;margin:10px 0 30px}
 table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
 table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
@@ -145,7 +163,24 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
   var skip=/^(Main_Page|Special:|Wikipedia:|Portal:|File:|Category:|Help:|Template:|Talk:|User:)/;
   var suffix=/(_filmography|_discography|_videography|_bibliography)$/;
   function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}
-  function label(d){return d.toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'});}
+  function label(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});}
+  function ymd(d){return d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,'0')+String(d.getUTCDate()).padStart(2,'0');}
+  function show(name,views,extra){
+    out.innerHTML='On track for '+label(target)+': <b></b>, '
+      +(extra===null?views.toLocaleString()+' views':extra.toLocaleString()+' additional views');
+    out.querySelector('b').textContent=name;}
+  function withBaseline(a,name){
+    var end=new Date(target);end.setUTCDate(end.getUTCDate()-1);
+    var start=new Date(end);start.setUTCDate(start.getUTCDate()-29);
+    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/all-agents/'
+      +encodeURIComponent(a.article)+'/daily/'+ymd(start)+'/'+ymd(end)+'?origin=*')
+    .then(function(r){if(!r.ok)throw 0;return r.json();})
+    .then(function(j){
+      var vs=j.items.map(function(i){return i.views;}).sort(function(x,y){return x-y;});
+      if(!vs.length)throw 0;
+      var med=vs.length%2?vs[(vs.length-1)/2]:(vs[vs.length/2-1]+vs[vs.length/2])/2;
+      show(name,a.views,Math.max(0,Math.round(a.views-med)));})
+    .catch(function(){show(name,a.views,null);});}
   function attempt(d,tries){
    fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
    .then(function(r){if(!r.ok)throw 0;return r.json();})
@@ -153,11 +188,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
      var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;});
      if(!arts.length)throw 0;
      var a=arts[0],name=a.article.replace(/_/g,' ').replace(/ \(.*\)$/,'');
-     out.innerHTML='Provisional, on track for '+label(target)+': <b></b> · '+a.views.toLocaleString()+' Wikipedia views so far ('+label(d)+' list). Final verdict at the drop.';
-     out.querySelector('b').textContent=name;
+     withBaseline(a,name);
    }).catch(function(){
      if(tries>0){var prev=new Date(d);prev.setUTCDate(prev.getUTCDate()-1);attempt(prev,tries-1);}
-     else out.textContent='On-track check unavailable right now — the verdict still drops on schedule.';
+     else out.textContent='On-track check unavailable right now.';
    });
   }
   attempt(target,3);
