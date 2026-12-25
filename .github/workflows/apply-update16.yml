@@ -1,0 +1,52 @@
+name: Apply update16 (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply update16 zip over repo root
+        run: |
+          set -euo pipefail
+          test -f yesterdayfamous-update16.zip
+          unzip -Z1 yesterdayfamous-update16.zip > /tmp/update16-files.txt
+          cat /tmp/update16-files.txt
+          if grep -Eq '^(\./)?\.github/' /tmp/update16-files.txt; then
+            echo "Refusing: zip contains .github entries"
+            exit 1
+          fi
+          grep -Eq '^(\./)?README\.md$' /tmp/update16-files.txt
+          grep -Eq '^(\./)?site/' /tmp/update16-files.txt
+          unzip -o yesterdayfamous-update16.zip
+          rm yesterdayfamous-update16.zip .github/workflows/apply-update16.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --name-only | grep -qx '.github/workflows/daily.yml'; then
+            echo "Refusing: daily.yml would change"
+            exit 1
+          fi
+          git commit -m "Apply update16: chip spacing below multiplier + photo fills"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
