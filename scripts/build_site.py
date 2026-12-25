@@ -110,6 +110,7 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
 #ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
 .peak{max-width:560px;margin:26px auto 0;text-align:center}
+.chip-row{margin-top:12px}
 .peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
 .cal-wrap{position:relative}
@@ -446,7 +447,7 @@ def day_body(day, days, depth, hero=True):
 {img}
 {views_line(day)}
 {multiplier(day)}
-<div>{chip(day)}</div>
+<div class="chip-row">{chip(day)}</div>
 {why}
 {countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
