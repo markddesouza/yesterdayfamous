@@ -6,7 +6,6 @@ https://yesterdayfamous.com so the pages.dev -> .com swap needs no rebuild.
 No external fonts, no JS frameworks (one tiny inline script for share/copy).
 """
 import calendar as cal
-import math
 import html
 import json
 import re
@@ -77,7 +76,7 @@ table.cal{width:100%;border-collapse:collapse;table-layout:fixed}
 table.cal th{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);
  padding:6px 0;border-bottom:2px solid var(--rule)}
 table.cal td{border:1px solid var(--hair);vertical-align:top;height:92px;padding:4px}
-table.cal td.empty{background:#f4f2ec}
+table.cal td.empty,table.cal td.nodata{background:#f4f2ec;color:var(--muted)}
 table.cal td .num{font-size:12px;color:var(--muted)}
 table.cal td a.cell{display:block;text-decoration:none}
 table.cal td img{width:100%;height:52px;object-fit:cover;object-position:50% 18%;display:block}
@@ -103,21 +102,9 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .countdown button:hover{color:var(--ink)}
 .countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
 #ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
-.peak{max-width:560px;margin:30px auto 0;text-align:center}
-.peak .mult{font-size:clamp(44px,10vw,64px);font-weight:bold;line-height:1}
+.peak{max-width:560px;margin:26px auto 0;text-align:center}
+.peak .mult{font-size:clamp(38px,9vw,56px);font-weight:bold;line-height:1}
 .peak .mult-lab{text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--muted);margin-top:4px}
-.peak .sentence{font-size:17px;margin:12px 0 20px}
-.peak .row{display:flex;align-items:center;gap:10px;margin:7px 0;text-align:left}
-.peak .lab{width:82px;text-align:right;font-size:13px;color:var(--muted);flex:none}
-.peak .track{flex:1;position:relative;height:18px;background:#f0ede4}
-.peak .bar{height:18px;background:var(--ink);min-width:3px}
-.peak .bar.usual{background:#b9b2a2}
-.peak .val{width:118px;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.peak .axis{position:relative;height:18px;margin:2px 128px 0 92px;font-size:11px;color:var(--muted)}
-.peak .axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.peak .axis span::before{content:"";position:absolute;left:50%;top:-5px;width:1px;height:4px;background:var(--muted)}
-.peak .scale{font-size:12px;color:var(--muted);margin-top:2px}
-@media(max-width:560px){.peak .lab{width:64px}.peak .val{width:96px;font-size:13px}.peak .axis{margin:2px 106px 0 74px}}
 .filters{text-align:center;margin:18px 0}
 .filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
  border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
@@ -160,29 +147,17 @@ def chip(day):
     return f'<span class="chip{cls}">{esc(cat)} · {esc(sent)}</span>'
 
 
-def graph(day):
-    """Peak vs usual: typographic multiplier + log-scale bars.
+def multiplier(day):
+    """Huge spike multiplier only — no graph (log bars were misleading)."""
+    return f"""<div class="peak" aria-label="{day["spike"]:g} times their usual day">
+<div class="mult">{day["spike"]:g}&times;</div>
+<div class="mult-lab">their usual day</div></div>"""
 
-    Linear bars made the usual day invisible (spikes run 26x-3,704x), so
-    bar length is log10(views) with a labeled power-of-ten axis; exact
-    values are printed beside each bar and the multiplier is the headline.
-    """
-    views, base = day["views"], max(day.get("baseline") or 1, 1)
-    top = max(math.ceil(math.log10(max(views, base, 10))), 1)
-    def w(v):
-        return max(math.log10(max(v, 1)) / top * 100, 1.5)
-    ticks = "".join(
-        f'<span style="left:{p/top*100:.1f}%">{compact(10**p)}</span>'
-        for p in range(1, top + 1))
-    spike = day["spike"]
-    return f"""<div class="peak" aria-label="Peak day versus usual day">
-<div class="mult">{spike:g}&times;</div>
-<div class="mult-lab">their usual day</div>
-<p class="sentence">One day of attention worth <b>{spike:g} usual days</b>.</p>
-<div class="row"><span class="lab">That day</span><div class="track"><div class="bar" style="width:{w(views):.1f}%"></div></div><span class="val">{views:,} views</span></div>
-<div class="row"><span class="lab">Usual day</span><div class="track"><div class="bar usual" style="width:{w(base):.1f}%"></div></div><span class="val">{base:,} views</span></div>
-<div class="axis">{ticks}</div>
-<div class="scale">Log scale — each tick is 10&times; the one before. Exact views printed at right.</div></div>"""
+
+def views_line(day):
+    base = day.get("baseline")
+    usual = f' · usually <b>{base:,}</b>' if base else ""
+    return f'<p class="stats"><b>{day["views"]:,}</b> Wikipedia views{usual}</p>'
 
 
 FILTER_JS = "<script>\n(function(){var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));\nvar cats=['All'].concat([...new Set(cells.map(function(c){return c.dataset.cat;}))]);\nvar box=document.getElementById('catfilters');\ncats.forEach(function(cat,i){var b=document.createElement('button');b.textContent=cat;\n if(i===0)b.className='on';\n b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.className='';});\n  b.className='on';\n  cells.forEach(function(c){c.style.opacity=(cat==='All'||c.dataset.cat===cat)?'1':'0.18';});};\n box.appendChild(b);});})();\n</script>"
@@ -248,7 +223,7 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{CANON}{canonical_path}">{og}
 <style>{CSS}</style></head><body><div class="wrap">
-<header class="top"><a class="home" href="{prefix}index.html">&larr; Yesterday</a>
+<header class="top"><a class="home" href="{prefix}index.html">Yesterday</a>
 <a class="home" href="{prefix}archive/index.html">Archive</a></header>
 {body}
 <footer>{BRAND} — {TAGLINE}<br>
@@ -296,7 +271,7 @@ def day_body(day, days, depth, hero=True):
             f'<a class="n" href="{prefix}person/{slug(d["winner"])}.html">{esc(d["winner"])}</a></li>'
             for d in past)
         past_html = (f'<h2 class="section">Past five days</h2><ul class="past">{items}</ul>'
-                     f'<a class="more" href="{prefix}archive/index.html">See more &rarr;</a>')
+                     f'<a class="more" href="{prefix}archive/index.html">See the full archive calendar &rarr;</a>')
     share_text = f'{day["winner"]} was the most famous person on {fmt_date(day["date"])}.'
     return f"""
 <div class="masthead"><div class="brand">{BRAND}</div><div class="tag">{TAGLINE}</div></div>
@@ -305,10 +280,10 @@ def day_body(day, days, depth, hero=True):
 <h1><a href="{prefix}person/{slug(day["winner"])}.html">{esc(day["winner"])}</a></h1>
 {f'<div class="desc">{esc(day["description"])}</div>' if day.get("description") else ""}
 {img}
-<p class="stats"><b>{day["views"]:,}</b> Wikipedia views · <b>{day["spike"]:g}&times;</b> their usual day</p>
-{why}
+{views_line(day)}
 {f"<div>{chip(day)}</div>" if depth else ""}
-{graph(day)}
+{multiplier(day)}
+{why}
 {countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
 </div>
@@ -317,7 +292,7 @@ def day_body(day, days, depth, hero=True):
 """
 
 
-def calendar_page(year, month, by_date, months, latest):
+def calendar_page(year, month, by_date, months, latest, canonical=None, extra_html=""):
     prefix = "../"
     ym = f"{year:04d}-{month:02d}"
     idx = months.index(ym)
@@ -344,17 +319,18 @@ def calendar_page(year, month, by_date, months, latest):
                     f'<a class="cell" href="{prefix}day/{iso}.html">{img}'
                     f'<span class="nm" title="{esc(day["winner"])}">{esc(day["winner"])}</span></a></td>')
             else:
-                cells.append(f'<td{cls}><span class="num">{dnum}</span></td>')
+                cells.append(f'<td class="nodata"><span class="num">{dnum}</span></td>')
         rows.append(f"<tr>{''.join(cells)}</tr>")
     body = f"""
 <div class="calnav">{prev_link}<h1>{cal.month_name[month]} {year}</h1>{next_link}</div>
 <div class="filters" id="catfilters"></div>
 <table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
 {''.join(rows)}</table>
-<p style="color:var(--muted);font-size:14px">Each day's most famous person. Tap a day for the full ranking.</p>
+<p style="color:var(--muted);font-size:14px">Each day's most famous person. Tap a day for the full ranking.{f" {sum(1 for d in by_date if d.startswith(ym))} of {cal.monthrange(year, month)[1]} days on record so far — the archive fills month by month." if sum(1 for d in by_date if d.startswith(ym)) < cal.monthrange(year, month)[1] else ""}</p>
 {FILTER_JS}
+{extra_html}
 """
-    return page(f"{cal.month_name[month]} {year}", f"/archive/{ym}.html", body, depth=1)
+    return page(f"{cal.month_name[month]} {year}", canonical or f"/archive/{ym}.html", body, depth=1)
 
 
 def person_page(name, days):
@@ -364,7 +340,7 @@ def person_page(name, days):
                  for i, p in enumerate(d.get("top5", [])) if p["name"] == name]
     ref = wins[-1] if wins else top5_days[-1][0]
     person = next((p for p in ref.get("top5", []) if p["name"] == name), {})
-    photo = person.get("photo_original") or person.get("photo") or ref.get("photo", "")
+    photo = person.get("photo_original") or person.get("photo") or (ref.get("photo", "") if wins else "")
     img = (f'<img class="person-photo" src="{esc(photo)}" alt="{esc(name)}">'
            if photo else "")
     biggest = max(wins, key=lambda d: d["views"]) if wins else None
@@ -379,16 +355,37 @@ def person_page(name, days):
         f'{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
         f'<span>#{rank} that day</span></li>'
         for d, rank in reversed(top5_days))
+    if wins:
+        # Same structure as front/day pages, featured on their biggest day:
+        # views vs usual, chip, huge multiplier, why, share.
+        why = ""
+        if biggest.get("why"):
+            src = (f' <a href="{esc(biggest["why_source"])}">source</a>'
+                   if biggest.get("why_source") else "")
+            why = f'<p class="why">{esc(biggest["why"])}{src}</p>'
+        share_text = (f'{name} was the most famous person on '
+                      f'{fmt_date(biggest["date"])}.')
+        featured = f"""
+<div class="winner">
+{views_line(biggest)}
+<div>{chip(biggest)}</div>
+{multiplier(biggest)}
+{why}
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/person/' + slug(name) + '.html')});this.textContent='Copied'">Share</button></div>
+</div>
+<p class="stats" style="text-align:center;margin-top:22px">
+<b>{len(wins)}</b> day{"s" if len(wins) != 1 else ""} owned
+· biggest: <b>{biggest["views"]:,}</b> views on {fmt_date(biggest["date"])}
+</p>"""
+    else:
+        # Never won: keep it simple — no multiplier, chip, or category stats.
+        featured = ""
     body = f"""
 <div class="winner"><h1>{esc(name)}</h1>
 {f'<div class="desc">{esc(person.get("description",""))}</div>' if person.get("description") else ""}
 {img}</div>
 {f'<p class="bio">{esc(person["extract"])}</p>' if person.get("extract") else ""}
-<p class="stats" style="text-align:center;margin-top:22px">
-<b>{len(wins)}</b> day{"s" if len(wins) != 1 else ""} owned
-{f' · biggest: <b>{biggest["views"]:,}</b> views on {fmt_date(biggest["date"])}' if biggest else ""}
-</p>
-{graph(biggest) if biggest else ""}
+{featured}
 {f'<h2 class="section">Days they owned</h2><ul class="past">{owned}</ul>' if wins else ""}
 {f'<h2 class="section">Top-five days</h2><ul class="past">{top5_html}</ul>' if top5_days else ""}
 """
@@ -470,11 +467,13 @@ def main():
     month_links = "".join(
         f'<li><a class="n" href="{ym}.html">'
         f'{cal.month_name[int(ym[5:7])]} {ym[:4]}</a></li>' for ym in reversed(months))
-    (SITE / "archive" / "index.html").write_text(page(
-        "Archive", "/archive/",
-        f'<div class="masthead"><div class="brand">Archive</div>'
-        f'<div class="tag">Every day, one name.</div></div>'
-        f'<ul class="past">{month_links}</ul><a class="more" href="../stats/index.html">Stats &rarr;</a> · <a class="more" href="../feed.xml">RSS</a>', depth=1))
+    ly, lm = int(months[-1][:4]), int(months[-1][5:7])
+    archive_extra = (f'<h2 class="section">All months</h2><ul class="past">{month_links}</ul>'
+                     f'<a class="more" href="../stats/index.html">Stats &rarr;</a> · '
+                     f'<a class="more" href="../feed.xml">RSS</a>')
+    (SITE / "archive" / "index.html").write_text(
+        calendar_page(ly, lm, by_date, months, latest["date"],
+                      canonical="/archive/", extra_html=archive_extra))
 
     people = {p["name"] for d in days for p in d.get("top5", [])}
     people |= {d["winner"] for d in days}

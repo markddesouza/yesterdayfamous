@@ -1,5 +1,2887 @@
 [
  {
+  "date": "2026-01-01",
+  "winner": "Zohran Mamdani",
+  "title": "Zohran_Mamdani",
+  "views": 261127,
+  "baseline": 13892,
+  "spike": 18.8,
+  "why": "Zohran Mamdani took office as mayor of New York City and delivered his inaugural address.",
+  "why_source": "https://www.nyc.gov/mayors-office/news/2026/01/mayor-zohran-mamdani-inaugural-address",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/3840px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "description": "Mayor of New York City since 2026",
+  "extract": "Zohran Kwame Mamdani is an American politician who has served as the 112th mayor of New York City since 2026. A member of the Democratic Party and the Democratic Socialists of America, he represented the 36th district in the New York State Assembly from 2021 to 2025. Mamdani is New York City's first Muslim mayor and first Asian American mayor.",
+  "top5": [
+   {
+    "title": "Zohran_Mamdani",
+    "name": "Zohran Mamdani",
+    "views": 261127,
+    "baseline": 13892,
+    "spike": 18.8,
+    "extra_views": 247236,
+    "description": "Mayor of New York City since 2026",
+    "extract": "Zohran Kwame Mamdani is an American politician who has served as the 112th mayor of New York City since 2026. A member of the Democratic Party and the Democratic Socialists of America, he represented the 36th district in the New York State Assembly from 2021 to 2025. Mamdani is New York City's first Muslim mayor and first Asian American mayor.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/330px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/3840px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Diana_Ross",
+    "name": "Diana Ross",
+    "views": 249795,
+    "baseline": 5770,
+    "spike": 43.3,
+    "extra_views": 244025,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/960px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg/960px-DRossLongleat010722_%289_of_43%29_%2852189231585%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Fernando_Mendoza",
+    "name": "Fernando Mendoza",
+    "views": 227164,
+    "baseline": 12098,
+    "spike": 18.8,
+    "extra_views": 215066,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Curt_Cignetti",
+    "name": "Curt Cignetti",
+    "views": 190632,
+    "baseline": 7330,
+    "spike": 26.0,
+    "extra_views": 183302,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Liam_Rosenior",
+    "name": "Liam Rosenior",
+    "views": 183721,
+    "baseline": 462,
+    "spike": 397.7,
+    "extra_views": 183259,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg/960px-Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg/960px-Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "winner_within_5_percent_of_runner_up",
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Stranger_Things_season_5",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/01"
+  },
+  "category": "Politics",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-02",
+  "winner": "Tommy Lee Jones",
+  "title": "Tommy_Lee_Jones",
+  "views": 390295,
+  "baseline": 3750,
+  "spike": 104.1,
+  "why": "News outlets reported that Tommy Lee Jones's daughter Victoria had been found dead in San Francisco.",
+  "why_source": "https://www.nbcbayarea.com/news/local/tommy-lee-jones-daughter-death-san-francisco/4006911/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actor (born 1946)",
+  "extract": "Thomas Lee Jones is an American actor and film director. He has received various accolades including an Academy Award, a Golden Globe Award, a Primetime Emmy Award, and two Screen Actors Guild Awards.",
+  "top5": [
+   {
+    "title": "Tommy_Lee_Jones",
+    "name": "Tommy Lee Jones",
+    "views": 390295,
+    "baseline": 3750,
+    "spike": 104.1,
+    "extra_views": 386544,
+    "description": "American actor (born 1946)",
+    "extract": "Thomas Lee Jones is an American actor and film director. He has received various accolades including an Academy Award, a Golden Globe Award, a Primetime Emmy Award, and two Screen Actors Guild Awards.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg/330px-%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%22Ad_Astra%22_Screening_at_National_Geographic_NHQ201909160025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Curt_Cignetti",
+    "name": "Curt Cignetti",
+    "views": 294750,
+    "baseline": 8134,
+    "spike": 36.2,
+    "extra_views": 286616,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Trinidad_Chambliss",
+    "name": "Trinidad Chambliss",
+    "views": 264854,
+    "baseline": 1192,
+    "spike": 222.2,
+    "extra_views": 263662,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Zohran_Mamdani",
+    "name": "Zohran Mamdani",
+    "views": 241292,
+    "baseline": 13892,
+    "spike": 17.4,
+    "extra_views": 227400,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/960px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Fernando_Mendoza",
+    "name": "Fernando Mendoza",
+    "views": 222444,
+    "baseline": 12890,
+    "spike": 17.3,
+    "extra_views": 209554,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Stranger_Things",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/02"
+  },
+  "category": "Entertainment",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-03",
+  "winner": "Nicolás Maduro",
+  "title": "Nicolás_Maduro",
+  "views": 2517803,
+  "baseline": 6644,
+  "spike": 378.9,
+  "why": "U.S. forces captured Venezuelan President Nicolás Maduro.",
+  "why_source": "https://www.reuters.com/world/us/live-trump-says-us-has-captured-venezuela-president-maduro-2026-01-03/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "President of Venezuela from 2013 to 2026",
+  "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+  "top5": [
+   {
+    "title": "Nicolás_Maduro",
+    "name": "Nicolás Maduro",
+    "views": 2517803,
+    "baseline": 6644,
+    "spike": 378.9,
+    "extra_views": 2511158,
+    "description": "President of Venezuela from 2013 to 2026",
+    "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png/330px-Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Cilia_Flores",
+    "name": "Cilia Flores",
+    "views": 537712,
+    "baseline": 474,
+    "spike": 1133.2,
+    "extra_views": 537238,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Delcy_Rodríguez",
+    "name": "Delcy Rodríguez",
+    "views": 461505,
+    "baseline": 394,
+    "spike": 1172.8,
+    "extra_views": 461112,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Hugo_Chávez",
+    "name": "Hugo Chávez",
+    "views": 455026,
+    "baseline": 3988,
+    "spike": 114.1,
+    "extra_views": 451038,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Manuel_Noriega",
+    "name": "Manuel Noriega",
+    "views": 339575,
+    "baseline": 2044,
+    "spike": 166.1,
+    "extra_views": 337530,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Nicolás_Maduro",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/03"
+  },
+  "category": "Politics",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-04",
+  "winner": "Nicolás Maduro",
+  "title": "Nicolás_Maduro",
+  "views": 1503722,
+  "baseline": 6644,
+  "spike": 226.3,
+  "why": "Coverage continued after U.S. forces captured Nicolás Maduro in Venezuela on January 3.",
+  "why_source": "https://www.reuters.com/world/us/live-trump-says-us-has-captured-venezuela-president-maduro-2026-01-03/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "President of Venezuela from 2013 to 2026",
+  "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+  "top5": [
+   {
+    "title": "Nicolás_Maduro",
+    "name": "Nicolás Maduro",
+    "views": 1503722,
+    "baseline": 6644,
+    "spike": 226.3,
+    "extra_views": 1497078,
+    "description": "President of Venezuela from 2013 to 2026",
+    "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png/330px-Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Delcy_Rodríguez",
+    "name": "Delcy Rodríguez",
+    "views": 375650,
+    "baseline": 394,
+    "spike": 954.6,
+    "extra_views": 375256,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Hugo_Chávez",
+    "name": "Hugo Chávez",
+    "views": 371006,
+    "baseline": 3988,
+    "spike": 93.0,
+    "extra_views": 367018,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Cilia_Flores",
+    "name": "Cilia Flores",
+    "views": 327589,
+    "baseline": 474,
+    "spike": 690.4,
+    "extra_views": 327114,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Manuel_Noriega",
+    "name": "Manuel Noriega",
+    "views": 242657,
+    "baseline": 2044,
+    "spike": 118.7,
+    "extra_views": 240612,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Nicolás_Maduro",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/04"
+  },
+  "category": "Politics",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-05",
+  "winner": "Nicolás Maduro",
+  "title": "Nicolás_Maduro",
+  "views": 711934,
+  "baseline": 6644,
+  "spike": 107.1,
+  "why": "Nicolás Maduro appeared in federal court in New York and pleaded not guilty.",
+  "why_source": "https://www.reuters.com/world/americas/maduro-set-appear-us-court-face-narco-terrorism-charges-2026-01-05/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "President of Venezuela from 2013 to 2026",
+  "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+  "top5": [
+   {
+    "title": "Nicolás_Maduro",
+    "name": "Nicolás Maduro",
+    "views": 711934,
+    "baseline": 6644,
+    "spike": 107.1,
+    "extra_views": 705290,
+    "description": "President of Venezuela from 2013 to 2026",
+    "extract": "Nicolás Maduro Moros is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty. Originally elected democratically following the death of Hugo Chávez, he shifted toward authoritarian rule, with political analysts eventually classifying his g",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png/330px-Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Delcy_Rodríguez",
+    "name": "Delcy Rodríguez",
+    "views": 237627,
+    "baseline": 404,
+    "spike": 587.5,
+    "extra_views": 237222,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Hugo_Chávez",
+    "name": "Hugo Chávez",
+    "views": 214528,
+    "baseline": 3988,
+    "spike": 53.8,
+    "extra_views": 210540,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Cilia_Flores",
+    "name": "Cilia Flores",
+    "views": 186885,
+    "baseline": 474,
+    "spike": 393.9,
+    "extra_views": 186410,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cilia_Flores_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Manuel_Noriega",
+    "name": "Manuel Noriega",
+    "views": 155734,
+    "baseline": 2044,
+    "spike": 76.2,
+    "extra_views": 153690,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/960px-MNoriega_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Nicolás_Maduro",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/05"
+  },
+  "category": "Politics",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-06",
+  "winner": "Liam Rosenior",
+  "title": "Liam_Rosenior",
+  "views": 413395,
+  "baseline": 582,
+  "spike": 710.3,
+  "why": "Chelsea announced Liam Rosenior as its new men's head coach.",
+  "why_source": "https://www.chelseafc.com/en/news/article/liam-rosenior-appointed-chelsea-head-coach",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "English football manager (born 1984)",
+  "extract": "Liam James Rosenior is an English professional football manager and former player who is the head coach of Ligue 1 club Paris FC.",
+  "top5": [
+   {
+    "title": "Liam_Rosenior",
+    "name": "Liam Rosenior",
+    "views": 413395,
+    "baseline": 582,
+    "spike": 710.3,
+    "extra_views": 412813,
+    "description": "English football manager (born 1984)",
+    "extract": "Liam James Rosenior is an English professional football manager and former player who is the head coach of Ligue 1 club Paris FC.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg/330px-Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nicolás_Maduro",
+    "name": "Nicolás Maduro",
+    "views": 377487,
+    "baseline": 7433,
+    "spike": 50.8,
+    "extra_views": 370054,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Delcy_Rodríguez",
+    "name": "Delcy Rodríguez",
+    "views": 144342,
+    "baseline": 406,
+    "spike": 355.5,
+    "extra_views": 143936,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg/960px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped_2%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Doug_LaMalfa",
+    "name": "Doug LaMalfa",
+    "views": 143281,
+    "baseline": 122,
+    "spike": 1174.4,
+    "extra_views": 143159,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Doug_LaMalfa_113th_Congress_official_photo.jpg/960px-Doug_LaMalfa_113th_Congress_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Doug_LaMalfa_113th_Congress_official_photo.jpg/960px-Doug_LaMalfa_113th_Congress_official_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Hugo_Chávez",
+    "name": "Hugo Chávez",
+    "views": 132143,
+    "baseline": 3988,
+    "spike": 33.1,
+    "extra_views": 128155,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg/960px-Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_%283x4_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Liam_Rosenior",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/06"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-07",
+  "winner": "John Harbaugh",
+  "title": "John_Harbaugh",
+  "views": 211748,
+  "baseline": 3118,
+  "spike": 67.9,
+  "why": "The Baltimore Ravens had announced John Harbaugh's dismissal after 18 seasons as head coach.",
+  "why_source": "https://www.baltimoreravens.com/news/ravens-part-ways-with-john-harbaugh",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Harbaugh_%2852093585046%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football coach (born 1962)",
+  "extract": "John William Harbaugh is an American professional football coach who is the head coach for the New York Giants of the National Football League (NFL). He previously coached the defensive backs for the Philadelphia Eagles and served as their special teams coach for nine years. In 2008, Harbaugh was hired as the head coach of the Baltimore Ravens, serving in the role for 18 seasons. Harbaugh and his ",
+  "top5": [
+   {
+    "title": "John_Harbaugh",
+    "name": "John Harbaugh",
+    "views": 211748,
+    "baseline": 3118,
+    "spike": 67.9,
+    "extra_views": 208630,
+    "description": "American football coach (born 1962)",
+    "extract": "John William Harbaugh is an American professional football coach who is the head coach for the New York Giants of the National Football League (NFL). He previously coached the defensive backs for the Philadelphia Eagles and served as their special teams coach for nine years. In 2008, Harbaugh was hired as the head coach of the Baltimore Ravens, serving in the role for 18 seasons. Harbaugh and his ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/John_Harbaugh_%2852093585046%29_%28cropped%29.jpg/330px-John_Harbaugh_%2852093585046%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Harbaugh_%2852093585046%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jacob_Bethell",
+    "name": "Jacob Bethell",
+    "views": 195775,
+    "baseline": 1206,
+    "spike": 162.4,
+    "extra_views": 194570,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Nicolás_Maduro",
+    "name": "Nicolás Maduro",
+    "views": 179081,
+    "baseline": 8042,
+    "spike": 22.3,
+    "extra_views": 171039,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Liam_Rosenior",
+    "name": "Liam Rosenior",
+    "views": 163178,
+    "baseline": 640,
+    "spike": 255.2,
+    "extra_views": 162538,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg/960px-Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg/960px-Liam_Rosenior_Lewes_0_BHA_0_18_July_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Aldrich_Ames",
+    "name": "Aldrich Ames",
+    "views": 125847,
+    "baseline": 1310,
+    "spike": 96.1,
+    "extra_views": 124538,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aldrich_Ames_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Aldrich_Ames_mugshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Greenland",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/07"
+  },
+  "category": "Sports",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-08",
+  "winner": "Jacob Frey",
+  "title": "Jacob_Frey",
+  "views": 203455,
+  "baseline": 1520,
+  "spike": 133.9,
+  "why": "Minneapolis Mayor Jacob Frey publicly condemned ICE after an officer fatally shot Renee Good.",
+  "why_source": "https://www.cbsnews.com/news/minneapolis-mayor-jacob-frey-ice-shooting/",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jacob_Frey._%28October_21%2C_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Mayor of Minneapolis since 2018 (born 1981)",
+  "extract": "Jacob Lawrence Frey is an American politician and attorney who has served since 2018 as the 48th mayor of Minneapolis. A member of the Minnesota Democratic–Farmer–Labor Party, he served on the Minneapolis City Council from 2014 to 2018 and was elected mayor of Minneapolis in 2017. He was reelected in 2021 and 2025.",
+  "top5": [
+   {
+    "title": "Jacob_Frey",
+    "name": "Jacob Frey",
+    "views": 203455,
+    "baseline": 1520,
+    "spike": 133.9,
+    "extra_views": 201936,
+    "description": "Mayor of Minneapolis since 2018 (born 1981)",
+    "extract": "Jacob Lawrence Frey is an American politician and attorney who has served since 2018 as the 48th mayor of Minneapolis. A member of the Minnesota Democratic–Farmer–Labor Party, he served on the Minneapolis City Council from 2014 to 2018 and was elected mayor of Minneapolis in 2017. He was reelected in 2021 and 2025.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jacob_Frey._%28October_21%2C_2025%29.jpg/330px-Jacob_Frey._%28October_21%2C_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jacob_Frey._%28October_21%2C_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Terry_Yorath",
+    "name": "Terry Yorath",
+    "views": 183338,
+    "baseline": 226,
+    "spike": 811.2,
+    "extra_views": 183112,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Terry_Yorath%2C_Wales_Team%2C_1988.jpg/960px-Terry_Yorath%2C_Wales_Team%2C_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Terry_Yorath%2C_Wales_Team%2C_1988.jpg/960px-Terry_Yorath%2C_Wales_Team%2C_1988.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kristi_Noem",
+    "name": "Kristi Noem",
+    "views": 163977,
+    "baseline": 6978,
+    "spike": 23.5,
+    "extra_views": 156999,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Official_Portrait_of_Secretary_Kristi_Noem.jpg/960px-Official_Portrait_of_Secretary_Kristi_Noem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Official_Portrait_of_Secretary_Kristi_Noem.jpg/960px-Official_Portrait_of_Secretary_Kristi_Noem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Geetu_Mohandas",
+    "name": "Geetu Mohandas",
+    "views": 134434,
+    "baseline": 1795,
+    "spike": 74.9,
+    "extra_views": 132639,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Geethu_mohandas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Geethu_mohandas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Trae_Young",
+    "name": "Trae Young",
+    "views": 116026,
+    "baseline": 1339,
+    "spike": 86.7,
+    "extra_views": 114687,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg/960px-Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg/960px-Washington_Wizards_vs._Orlando_Magic_%2855682386647%29_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Killing_of_Renee_Good",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/08"
+  },
+  "category": "Politics",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-09",
+  "winner": "Carson Beck",
+  "title": "Carson_Beck",
+  "views": 354525,
+  "baseline": 1582,
+  "spike": 224.0,
+  "why": "Carson Beck's late touchdown run sent Miami past Ole Miss in the Fiesta Bowl semifinal.",
+  "why_source": "https://miamihurricanes.com/news/2026/01/08/canes-rally-past-rebels-advance-to-cfp-championship-game",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/2026-0117_Carson_Beck.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 2001)",
+  "extract": "Carson Raine Beck is an American professional football quarterback for the Arizona Cardinals of the National Football League (NFL). He played college football for the Georgia Bulldogs, where he was part of two national championships as a backup in 2021 and 2022, before transferring to the Miami Hurricanes, where he led the team to the 2026 College Football Playoff National Championship game. Beck ",
+  "top5": [
+   {
+    "title": "Carson_Beck",
+    "name": "Carson Beck",
+    "views": 354525,
+    "baseline": 1582,
+    "spike": 224.0,
+    "extra_views": 352942,
+    "description": "American football player (born 2001)",
+    "extract": "Carson Raine Beck is an American professional football quarterback for the Arizona Cardinals of the National Football League (NFL). He played college football for the Georgia Bulldogs, where he was part of two national championships as a backup in 2021 and 2022, before transferring to the Miami Hurricanes, where he led the team to the 2026 College Football Playoff National Championship game. Beck ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2026-0117_Carson_Beck.jpeg/330px-2026-0117_Carson_Beck.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/16/2026-0117_Carson_Beck.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jesse_Ventura",
+    "name": "Jesse Ventura",
+    "views": 190339,
+    "baseline": 2826,
+    "spike": 67.4,
+    "extra_views": 187514,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jesse_Ventura_2024_%283x4_cropped_b%29.jpg/960px-Jesse_Ventura_2024_%283x4_cropped_b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jesse_Ventura_2024_%283x4_cropped_b%29.jpg/960px-Jesse_Ventura_2024_%283x4_cropped_b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Mario_Cristobal",
+    "name": "Mario Cristobal",
+    "views": 187703,
+    "baseline": 1396,
+    "spike": 134.4,
+    "extra_views": 186306,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2026-0117_Mario_Cristobal.jpeg/960px-2026-0117_Mario_Cristobal.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2026-0117_Mario_Cristobal.jpeg/960px-2026-0117_Mario_Cristobal.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Trinidad_Chambliss",
+    "name": "Trinidad Chambliss",
+    "views": 145660,
+    "baseline": 1430,
+    "spike": 101.9,
+    "extra_views": 144230,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Reza_Pahlavi",
+    "name": "Reza Pahlavi",
+    "views": 119210,
+    "baseline": 1071,
+    "spike": 111.3,
+    "extra_views": 118139,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg/960px-%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg/960px-%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "top_and_per_article_same_day_views_disagree"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Carson_Beck",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/09"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-10",
+  "winner": "Fernando Mendoza",
+  "title": "Fernando_Mendoza",
+  "views": 480190,
+  "baseline": 13962,
+  "spike": 34.4,
+  "why": "Fernando Mendoza led Indiana past Oregon in the College Football Playoff semifinal the previous evening.",
+  "why_source": "https://iuhoosiers.com/news/2026/1/9/football-postgame-notes-oregon",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 2003)",
+  "extract": "Fernando Gabriel Mendoza V is an American professional football quarterback for the Las Vegas Raiders of the National Football League (NFL). He played college football for the California Golden Bears of the University of California, Berkeley for three seasons before transferring to the Indiana Hoosiers in 2025, where he won the Heisman Trophy and the 2026 national championship. Mendoza was selecte",
+  "top5": [
+   {
+    "title": "Fernando_Mendoza",
+    "name": "Fernando Mendoza",
+    "views": 480190,
+    "baseline": 13962,
+    "spike": 34.4,
+    "extra_views": 466228,
+    "description": "American football player (born 2003)",
+    "extract": "Fernando Gabriel Mendoza V is an American professional football quarterback for the Las Vegas Raiders of the National Football League (NFL). He played college football for the California Golden Bears of the University of California, Berkeley for three seasons before transferring to the Indiana Hoosiers in 2025, where he won the Heisman Trophy and the 2026 national championship. Mendoza was selecte",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/330px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Curt_Cignetti",
+    "name": "Curt Cignetti",
+    "views": 445314,
+    "baseline": 13756,
+    "spike": 32.4,
+    "extra_views": 431558,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "John_Rooney_(footballer)",
+    "name": "John Rooney (footballer)",
+    "views": 209329,
+    "baseline": 282,
+    "spike": 743.6,
+    "extra_views": 209048,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Newcastle_Town_v_Macclesfield_-_15_July_2025_-_John_Rooney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Newcastle_Town_v_Macclesfield_-_15_July_2025_-_John_Rooney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Timothy_Busfield",
+    "name": "Timothy Busfield",
+    "views": 187870,
+    "baseline": 1182,
+    "spike": 159.0,
+    "extra_views": 186688,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "T._K._Carter",
+    "name": "T. K. Carter",
+    "views": 147791,
+    "baseline": 337,
+    "spike": 438.5,
+    "extra_views": 147454,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/T.K._Carter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/T.K._Carter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Fernando_Mendoza",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/10"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-11",
+  "winner": "Bob Weir",
+  "title": "Bob_Weir",
+  "views": 511746,
+  "baseline": 614,
+  "spike": 833.5,
+  "why": "The death of Grateful Dead co-founder Bob Weir was announced.",
+  "why_source": "https://apnews.com/article/bob-weir-grateful-dead-obit-af908fd1bba6cd338bc08024e2d77234",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bob_Weir_1975_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American musician (1947–2026)",
+  "extract": "Robert Hall Weir was an American musician and songwriter best known as a founding member of the Grateful Dead. After the group disbanded in 1995, he performed with the Other Ones, later known as the Dead, together with other former members of the Grateful Dead. Weir also founded and played in several other bands during and after his career with the Grateful Dead, including Kingfish, the Bob Weir B",
+  "top5": [
+   {
+    "title": "Bob_Weir",
+    "name": "Bob Weir",
+    "views": 511746,
+    "baseline": 614,
+    "spike": 833.5,
+    "extra_views": 511132,
+    "description": "American musician (1947–2026)",
+    "extract": "Robert Hall Weir was an American musician and songwriter best known as a founding member of the Grateful Dead. After the group disbanded in 1995, he performed with the Other Ones, later known as the Dead, together with other former members of the Grateful Dead. Weir also founded and played in several other bands during and after his career with the Grateful Dead, including Kingfish, the Bob Weir B",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bob_Weir_1975_%28Cropped%29.jpg/330px-Bob_Weir_1975_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bob_Weir_1975_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Caleb_Williams",
+    "name": "Caleb Williams",
+    "views": 167063,
+    "baseline": 4344,
+    "spike": 38.5,
+    "extra_views": 162719,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg/960px-Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg/960px-Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Timothy_Busfield",
+    "name": "Timothy Busfield",
+    "views": 143964,
+    "baseline": 1184,
+    "spike": 121.6,
+    "extra_views": 142780,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "T._K._Carter",
+    "name": "T. K. Carter",
+    "views": 140468,
+    "baseline": 355,
+    "spike": 395.7,
+    "extra_views": 140113,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/T.K._Carter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/T.K._Carter.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Reza_Pahlavi",
+    "name": "Reza Pahlavi",
+    "views": 135528,
+    "baseline": 1162,
+    "spike": 116.6,
+    "extra_views": 134366,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg/960px-%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg/960px-%D8%B1%D8%B6%D8%A7_%D9%BE%D9%87%D9%84%D9%88%DB%8C_%D8%AF%D8%B1_%DA%AF%D9%81%D8%AA%DA%AF%D9%88_%D8%A8%D8%A7_%D8%B3%DB%8C%D8%A7%D9%85%DA%A9_%D8%AF%D9%87%D9%82%D8%A7%D9%86%D9%BE%D9%88%D8%B1_%D8%A7%D8%B2_%D8%B5%D8%AF%D8%A7%DB%8C_%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%D8%8C_%D8%AA%DB%8C%D8%B1_%DB%B1%DB%B4%DB%B0%DB%B3_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Bob_Weir",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/11"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-12",
+  "winner": "Donald Trump",
+  "title": "Donald_Trump",
+  "views": 739258,
+  "baseline": 46040,
+  "spike": 16.1,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "President of the United States (2017–2021; since 2025)",
+  "extract": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
+  "top5": [
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 739258,
+    "baseline": 46040,
+    "spike": 16.1,
+    "extra_views": 693218,
+    "description": "President of the United States (2017–2021; since 2025)",
+    "extract": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Álvaro_Arbeloa",
+    "name": "Álvaro Arbeloa",
+    "views": 299812,
+    "baseline": 296,
+    "spike": 1011.2,
+    "extra_views": 299516,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%C3%81lvaro_Arbeloa_%2850121545757%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%C3%81lvaro_Arbeloa_%2850121545757%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Teyana_Taylor",
+    "name": "Teyana Taylor",
+    "views": 262069,
+    "baseline": 17476,
+    "spike": 15.0,
+    "extra_views": 244593,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Teyana_Taylor_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Teyana_Taylor_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jessie_Buckley",
+    "name": "Jessie Buckley",
+    "views": 265031,
+    "baseline": 21374,
+    "spike": 12.4,
+    "extra_views": 243657,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_%28Cropped_%26_Centered%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jessie_Buckley_at_the_Toronto_International_Film_Festival_01.jpg_%28Cropped_%26_Centered%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Rose_Byrne",
+    "name": "Rose Byrne",
+    "views": 228923,
+    "baseline": 8742,
+    "spike": 26.2,
+    "extra_views": 220181,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rose_Byrne_2025_Berlin_International_Film_Festival.jpg/960px-Rose_Byrne_2025_Berlin_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rose_Byrne_2025_Berlin_International_Film_Festival.jpg/960px-Rose_Byrne_2025_Berlin_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "top_and_per_article_same_day_views_disagree",
+   "winner_news_reason_not_verified"
+  ],
+  "notes": {
+   "why_status": "not_verified",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Donald_Trump",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/12"
+  },
+  "category": "Politics",
+  "sentiment": "neutral"
+ },
+ {
+  "date": "2026-01-13",
+  "winner": "Scott Adams",
+  "title": "Scott_Adams",
+  "views": 405784,
+  "baseline": 3711,
+  "spike": 109.3,
+  "why": "Scott Adams, the creator of Dilbert, died at 68.",
+  "why_source": "https://apnews.com/article/scott-adams-dies-dilbert-cartoonist-ccddff117f962854cb70d973c3075544",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American cartoonist and author (1957–2026)",
+  "extract": "Scott Raymond Adams was an American cartoonist, author, and commentator. He was famous as the creator of the Dilbert comic strip and nonfiction works of business, self-improvement, commentary, and satire.",
+  "top5": [
+   {
+    "title": "Scott_Adams",
+    "name": "Scott Adams",
+    "views": 405784,
+    "baseline": 3711,
+    "spike": 109.3,
+    "extra_views": 402073,
+    "description": "American cartoonist and author (1957–2026)",
+    "extract": "Scott Raymond Adams was an American cartoonist, author, and commentator. He was famous as the creator of the Dilbert comic strip and nonfiction works of business, self-improvement, commentary, and satire.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Scott_Adams_2017.png/330px-Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 344020,
+    "baseline": 46942,
+    "spike": 7.3,
+    "extra_views": 297078,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Mike_Tomlin",
+    "name": "Mike Tomlin",
+    "views": 255906,
+    "baseline": 5248,
+    "spike": 48.8,
+    "extra_views": 250658,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mike_Tomlin_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mike_Tomlin_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Timothy_Busfield",
+    "name": "Timothy Busfield",
+    "views": 229230,
+    "baseline": 1279,
+    "spike": 179.2,
+    "extra_views": 227951,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Aaron_Rodgers",
+    "name": "Aaron Rodgers",
+    "views": 231671,
+    "baseline": 10120,
+    "spike": 22.9,
+    "extra_views": 221552,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg/960px-Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg/960px-Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Scott_Adams",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/13"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-14",
+  "winner": "Scott Adams",
+  "title": "Scott_Adams",
+  "views": 408433,
+  "baseline": 3711,
+  "spike": 110.1,
+  "why": "Coverage continued after Dilbert creator Scott Adams died on January 13.",
+  "why_source": "https://apnews.com/article/scott-adams-dies-dilbert-cartoonist-ccddff117f962854cb70d973c3075544",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American cartoonist and author (1957–2026)",
+  "extract": "Scott Raymond Adams was an American cartoonist, author, and commentator. He was famous as the creator of the Dilbert comic strip and nonfiction works of business, self-improvement, commentary, and satire.",
+  "top5": [
+   {
+    "title": "Scott_Adams",
+    "name": "Scott Adams",
+    "views": 408433,
+    "baseline": 3711,
+    "spike": 110.1,
+    "extra_views": 404722,
+    "description": "American cartoonist and author (1957–2026)",
+    "extract": "Scott Raymond Adams was an American cartoonist, author, and commentator. He was famous as the creator of the Dilbert comic strip and nonfiction works of business, self-improvement, commentary, and satire.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Scott_Adams_2017.png/330px-Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Timothy_Busfield",
+    "name": "Timothy Busfield",
+    "views": 204104,
+    "baseline": 1279,
+    "spike": 159.6,
+    "extra_views": 202825,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Mike_Tomlin",
+    "name": "Mike Tomlin",
+    "views": 161817,
+    "baseline": 5698,
+    "spike": 28.4,
+    "extra_views": 156119,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mike_Tomlin_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mike_Tomlin_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 195691,
+    "baseline": 47598,
+    "spike": 4.1,
+    "extra_views": 148093,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Melissa_Gilbert",
+    "name": "Melissa Gilbert",
+    "views": 123247,
+    "baseline": 3576,
+    "spike": 34.5,
+    "extra_views": 119672,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/057-MP-Portraits-high-res.jpg/960px-057-MP-Portraits-high-res.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/057-MP-Portraits-high-res.jpg/960px-057-MP-Portraits-high-res.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Scott_Adams",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/14"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-15",
+  "winner": "Charlie Kirk",
+  "title": "Charlie_Kirk",
+  "views": 223263,
+  "baseline": 28471,
+  "spike": 7.8,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Charlie_Kirk_%2853952923573%29_%28headshot_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American political activist (1993–2025)",
+  "extract": "Charles James Kirk was an American right-wing political activist and media personality. He founded the conservative student organization Turning Point USA (TPUSA) with Bill Montgomery in 2012 and served as its executive director until his assassination in 2025. A key ally of Donald Trump, Kirk became one of the most prominent voices in the Make America Great Again (MAGA) movement, publishing sever",
+  "top5": [
+   {
+    "title": "Charlie_Kirk",
+    "name": "Charlie Kirk",
+    "views": 223263,
+    "baseline": 28471,
+    "spike": 7.8,
+    "extra_views": 194792,
+    "description": "American political activist (1993–2025)",
+    "extract": "Charles James Kirk was an American right-wing political activist and media personality. He founded the conservative student organization Turning Point USA (TPUSA) with Bill Montgomery in 2012 and served as its executive director until his assassination in 2025. A key ally of Donald Trump, Kirk became one of the most prominent voices in the Make America Great Again (MAGA) movement, publishing sever",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Charlie_Kirk_%2853952923573%29_%28headshot_cropped%29.jpg/330px-Charlie_Kirk_%2853952923573%29_%28headshot_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Charlie_Kirk_%2853952923573%29_%28headshot_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Robert_Jenrick",
+    "name": "Robert Jenrick",
+    "views": 148616,
+    "baseline": 428,
+    "spike": 346.8,
+    "extra_views": 148188,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Official_portrait_of_Robert_Jenrick_MP_crop_2%2C_2024.jpg/960px-Official_portrait_of_Robert_Jenrick_MP_crop_2%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Official_portrait_of_Robert_Jenrick_MP_crop_2%2C_2024.jpg/960px-Official_portrait_of_Robert_Jenrick_MP_crop_2%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Timothy_Busfield",
+    "name": "Timothy Busfield",
+    "views": 137276,
+    "baseline": 1279,
+    "spike": 107.3,
+    "extra_views": 135997,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Timothy_Busfield_2016.jpg/960px-Timothy_Busfield_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 157839,
+    "baseline": 48792,
+    "spike": 3.2,
+    "extra_views": 109047,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Scott_Adams",
+    "name": "Scott Adams",
+    "views": 109270,
+    "baseline": 3740,
+    "spike": 29.2,
+    "extra_views": 105530,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Scott_Adams_2017.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "winner_news_reason_not_verified"
+  ],
+  "notes": {
+   "why_status": "not_verified",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Charlie_Kirk",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/15"
+  },
+  "category": "Other",
+  "sentiment": "neutral"
+ },
+ {
+  "date": "2026-01-16",
+  "winner": "Kyle Tucker",
+  "title": "Kyle_Tucker",
+  "views": 131906,
+  "baseline": 777,
+  "spike": 169.8,
+  "why": "News broke that Kyle Tucker had agreed to a four-year contract with the Los Angeles Dodgers.",
+  "why_source": "https://www.espn.com/mlb/story/_/id/47625742/sources-dodgers-land-prized-free-agent-kyle-tucker",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kyle_Tucker_%2848784910186%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American baseball player (born 1997)",
+  "extract": "Kyle Daniel Tucker, nicknamed \"King Tuck\", is an American professional baseball right fielder for the Los Angeles Dodgers of Major League Baseball (MLB). He has previously played in MLB for the Houston Astros and Chicago Cubs. Internationally, Tucker represents the United States.",
+  "top5": [
+   {
+    "title": "Kyle_Tucker",
+    "name": "Kyle Tucker",
+    "views": 131906,
+    "baseline": 777,
+    "spike": 169.8,
+    "extra_views": 131129,
+    "description": "American baseball player (born 1997)",
+    "extract": "Kyle Daniel Tucker, nicknamed \"King Tuck\", is an American professional baseball right fielder for the Los Angeles Dodgers of Major League Baseball (MLB). He has previously played in MLB for the Houston Astros and Chicago Cubs. Internationally, Tucker represents the United States.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kyle_Tucker_%2848784910186%29_%28cropped%29.jpg/330px-Kyle_Tucker_%2848784910186%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kyle_Tucker_%2848784910186%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "María_Corina_Machado",
+    "name": "María Corina Machado",
+    "views": 105697,
+    "baseline": 4438,
+    "spike": 23.8,
+    "extra_views": 101259,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg/960px-Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg/960px-Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 136588,
+    "baseline": 48792,
+    "spike": 2.8,
+    "extra_views": 87796,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kyrsten_Sinema",
+    "name": "Kyrsten Sinema",
+    "views": 81115,
+    "baseline": 662,
+    "spike": 122.5,
+    "extra_views": 80453,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kyrsten_Sinema_in_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kyrsten_Sinema_in_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Lucius_Quinctius_Cincinnatus",
+    "name": "Lucius Quinctius Cincinnatus",
+    "views": 79680,
+    "baseline": 624,
+    "spike": 127.7,
+    "extra_views": 79056,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/K39_Cincinnaticus.jpg/960px-K39_Cincinnaticus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/K39_Cincinnaticus.jpg/960px-K39_Cincinnaticus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "2026_Brihanmumbai_Municipal_Corporation_election",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/16"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-17",
+  "winner": "Michael Carrick",
+  "title": "Michael_Carrick",
+  "views": 198045,
+  "baseline": 1817,
+  "spike": 109.0,
+  "why": "Manchester United beat Manchester City in Michael Carrick's first match back in charge.",
+  "why_source": "https://www.premierleague.com/en/news/4536807/man-utd-beat-man-city-in-carricks-first-match-in-charge",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Michael_Carrick_12042025_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "English footballer and manager (born 1981)",
+  "extract": "Michael Carrick is an English professional football coach and former player who was most recently head coach of Premier League club Manchester United. He is best known for his 12-year playing career with Manchester United, which he also captained in his final season there. Carrick was a midfielder who primarily played in a deep-lying role, but he was also used as an emergency centre-back under Ale",
+  "top5": [
+   {
+    "title": "Michael_Carrick",
+    "name": "Michael Carrick",
+    "views": 198045,
+    "baseline": 1817,
+    "spike": 109.0,
+    "extra_views": 196228,
+    "description": "English footballer and manager (born 1981)",
+    "extract": "Michael Carrick is an English professional football coach and former player who was most recently head coach of Premier League club Manchester United. He is best known for his 12-year playing career with Manchester United, which he also captained in his final season there. Carrick was a midfielder who primarily played in a deep-lying role, but he was also used as an emergency centre-back under Ale",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Michael_Carrick_12042025_%285%29_%28cropped%29.jpg/330px-Michael_Carrick_12042025_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Michael_Carrick_12042025_%285%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bo_Nix",
+    "name": "Bo Nix",
+    "views": 118910,
+    "baseline": 4815,
+    "spike": 24.7,
+    "extra_views": 114095,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bo_Nix_scramble.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bo_Nix_scramble.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Melanie_McGuire",
+    "name": "Melanie McGuire",
+    "views": 109205,
+    "baseline": 644,
+    "spike": 169.7,
+    "extra_views": 108562,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mel_McGuire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mel_McGuire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Mia_McKenna-Bruce",
+    "name": "Mia McKenna-Bruce",
+    "views": 88071,
+    "baseline": 2220,
+    "spike": 39.7,
+    "extra_views": 85851,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mia_mckenna_bruce_2022_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Mia_mckenna_bruce_2022_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Donald_Trump",
+    "name": "Donald Trump",
+    "views": 124744,
+    "baseline": 53236,
+    "spike": 2.3,
+    "extra_views": 71508,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": ".xxx",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/17"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-18",
+  "winner": "Jarrett Stidham",
+  "title": "Jarrett_Stidham",
+  "views": 422921,
+  "baseline": 318,
+  "spike": 1327.9,
+  "why": "Denver named Jarrett Stidham its next starter after Bo Nix suffered a season-ending ankle injury.",
+  "why_source": "https://www.denverbroncos.com/news/qb-bo-nix-suffers-season-ending-ankle-injury-qb-jarrett-stidham-to-start-afc-championship-game",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 1996)",
+  "extract": "Jarrett Ryan Stidham is an American professional football quarterback for the Denver Broncos of the National Football League (NFL). He played college football for the Auburn Tigers following a stint with the Baylor Bears. Stidham was selected by the New England Patriots in the fourth round of the 2019 NFL draft, where he spent his first three seasons as a backup. He played his next season for the ",
+  "top5": [
+   {
+    "title": "Jarrett_Stidham",
+    "name": "Jarrett Stidham",
+    "views": 422921,
+    "baseline": 318,
+    "spike": 1327.9,
+    "extra_views": 422602,
+    "description": "American football player (born 1996)",
+    "extract": "Jarrett Ryan Stidham is an American professional football quarterback for the Denver Broncos of the National Football League (NFL). He played college football for the Auburn Tigers following a stint with the Baylor Bears. Stidham was selected by the New England Patriots in the fourth round of the 2019 NFL draft, where he spent his first three seasons as a backup. He played his next season for the ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg/330px-Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Bo_Nix",
+    "name": "Bo Nix",
+    "views": 272919,
+    "baseline": 5195,
+    "spike": 52.5,
+    "extra_views": 267724,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bo_Nix_scramble.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bo_Nix_scramble.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Drake_Maye",
+    "name": "Drake Maye",
+    "views": 252295,
+    "baseline": 12332,
+    "spike": 20.5,
+    "extra_views": 239962,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drake_Maye_Patriots_vs_Titans_NOV2024.png_%28section%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drake_Maye_Patriots_vs_Titans_NOV2024.png_%28section%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "C._J._Stroud",
+    "name": "C. J. Stroud",
+    "views": 168266,
+    "baseline": 2817,
+    "spike": 59.7,
+    "extra_views": 165449,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CJ_Stroud_NFL_Combine_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CJ_Stroud_NFL_Combine_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Sam_Darnold",
+    "name": "Sam Darnold",
+    "views": 164695,
+    "baseline": 6671,
+    "spike": 24.7,
+    "extra_views": 158024,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg/960px-Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg/960px-Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Jarrett_Stidham",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/18"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-19",
+  "winner": "Caleb Williams",
+  "title": "Caleb_Williams",
+  "views": 214994,
+  "baseline": 6882,
+  "spike": 31.2,
+  "why": "Caleb Williams forced overtime with a late touchdown pass in Chicago's playoff loss to the Rams.",
+  "why_source": "https://www.chicagobears.com/news/game-recap-bears-battle-back-to-force-overtime-but-fall-to-rams-in-divisional-round",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/8/87/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 2001)",
+  "extract": "Caleb Williams is an American professional football quarterback for the Chicago Bears of the National Football League (NFL). Following one season of college football with the Oklahoma Sooners, he played for the USC Trojans, winning the Heisman Trophy in 2022 and setting single season school records in passing yards and touchdowns.",
+  "top5": [
+   {
+    "title": "Caleb_Williams",
+    "name": "Caleb Williams",
+    "views": 214994,
+    "baseline": 6882,
+    "spike": 31.2,
+    "extra_views": 208112,
+    "description": "American football player (born 2001)",
+    "extract": "Caleb Williams is an American professional football quarterback for the Chicago Bears of the National Football League (NFL). Following one season of college football with the Oklahoma Sooners, he played for the USC Trojans, winning the Heisman Trophy in 2022 and setting single season school records in passing yards and touchdowns.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg/330px-Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Martin_Luther_King_Jr.",
+    "name": "Martin Luther King Jr.",
+    "views": 206214,
+    "baseline": 6736,
+    "spike": 30.6,
+    "extra_views": 199478,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg/960px-Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg/960px-Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Sean_McDermott",
+    "name": "Sean McDermott",
+    "views": 191307,
+    "baseline": 2035,
+    "spike": 94.0,
+    "extra_views": 189272,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sean_McDermott_2019_%2849019633667%29_%28cropped%29.jpg/960px-Sean_McDermott_2019_%2849019633667%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sean_McDermott_2019_%2849019633667%29_%28cropped%29.jpg/960px-Sean_McDermott_2019_%2849019633667%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Valentino_(fashion_designer)",
+    "name": "Valentino (fashion designer)",
+    "views": 172909,
+    "baseline": 308,
+    "spike": 561.4,
+    "extra_views": 172601,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Valentino_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Valentino_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jarrett_Stidham",
+    "name": "Jarrett Stidham",
+    "views": 167797,
+    "baseline": 332,
+    "spike": 506.2,
+    "extra_views": 167466,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg/960px-Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg/960px-Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "winner_within_5_percent_of_runner_up",
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/19"
+  },
+  "category": "Sports",
+  "sentiment": "neutral"
+ },
+ {
+  "date": "2026-01-20",
+  "winner": "Fernando Mendoza",
+  "title": "Fernando_Mendoza",
+  "views": 879834,
+  "baseline": 17117,
+  "spike": 51.4,
+  "why": "Fernando Mendoza led Indiana to its first national football title with a win over Miami.",
+  "why_source": "https://apnews.com/article/cfp-miami-heisman-indiana-mendoza-afddf516c11c07d143e5989f675b4da0",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 2003)",
+  "extract": "Fernando Gabriel Mendoza V is an American professional football quarterback for the Las Vegas Raiders of the National Football League (NFL). He played college football for the California Golden Bears of the University of California, Berkeley for three seasons before transferring to the Indiana Hoosiers in 2025, where he won the Heisman Trophy and the 2026 national championship. Mendoza was selecte",
+  "top5": [
+   {
+    "title": "Fernando_Mendoza",
+    "name": "Fernando Mendoza",
+    "views": 879834,
+    "baseline": 17117,
+    "spike": 51.4,
+    "extra_views": 862717,
+    "description": "American football player (born 2003)",
+    "extract": "Fernando Gabriel Mendoza V is an American professional football quarterback for the Las Vegas Raiders of the National Football League (NFL). He played college football for the California Golden Bears of the University of California, Berkeley for three seasons before transferring to the Indiana Hoosiers in 2025, where he won the Heisman Trophy and the 2026 national championship. Mendoza was selecte",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/330px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nicola_Peltz",
+    "name": "Nicola Peltz",
+    "views": 528565,
+    "baseline": 8816,
+    "spike": 60.0,
+    "extra_views": 519750,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nicola-Peltz-3.jpg/960px-Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nicola-Peltz-3.jpg/960px-Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Curt_Cignetti",
+    "name": "Curt Cignetti",
+    "views": 516567,
+    "baseline": 19006,
+    "spike": 27.2,
+    "extra_views": 497562,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg/960px-2026-0730_Big_Ten_MD_Curt_Cignetti.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Nelson_Peltz",
+    "name": "Nelson Peltz",
+    "views": 324420,
+    "baseline": 5685,
+    "spike": 57.1,
+    "extra_views": 318735,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Carson_Beck",
+    "name": "Carson Beck",
+    "views": 310244,
+    "baseline": 5192,
+    "spike": 59.8,
+    "extra_views": 305052,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2026-0117_Carson_Beck.jpeg/960px-2026-0117_Carson_Beck.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2026-0117_Carson_Beck.jpeg/960px-2026-0117_Carson_Beck.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Fernando_Mendoza",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/20"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-21",
+  "winner": "Nicola Peltz",
+  "title": "Nicola_Peltz",
+  "views": 292333,
+  "baseline": 8816,
+  "spike": 33.2,
+  "why": "Brooklyn Beckham's public statement about a family rift drew attention to his wife, Nicola Peltz.",
+  "why_source": "https://apnews.com/article/brooklyn-beckham-david-victoria-feud-fb386d4ef5cde9fa55b97604482e8ff0",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actress (born 1995)",
+  "extract": "Nicola Anne Peltz Beckham is an American actress. She is known for her roles as Katara in the film The Last Airbender (2010), Bradley Martin in the A&E drama series Bates Motel (2013–2015) and Tessa Yeager in the film Transformers: Age of Extinction (2014).",
+  "top5": [
+   {
+    "title": "Nicola_Peltz",
+    "name": "Nicola Peltz",
+    "views": 292333,
+    "baseline": 8816,
+    "spike": 33.2,
+    "extra_views": 283518,
+    "description": "American actress (born 1995)",
+    "extract": "Nicola Anne Peltz Beckham is an American actress. She is known for her roles as Katara in the film The Last Airbender (2010), Bradley Martin in the A&E drama series Bates Motel (2013–2015) and Tessa Yeager in the film Transformers: Age of Extinction (2014).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nicola-Peltz-3.jpg/330px-Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nelson_Peltz",
+    "name": "Nelson Peltz",
+    "views": 190952,
+    "baseline": 5685,
+    "spike": 33.6,
+    "extra_views": 185267,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Fernando_Mendoza",
+    "name": "Fernando Mendoza",
+    "views": 196401,
+    "baseline": 17221,
+    "spike": 11.4,
+    "extra_views": 179180,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-0117_Fernando_Mendoza.jpeg/960px-2026-0117_Fernando_Mendoza.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Usha_Vance",
+    "name": "Usha Vance",
+    "views": 154332,
+    "baseline": 4368,
+    "spike": 35.3,
+    "extra_views": 149964,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Usha_Vance%2C_official_portrait_%282025%29_%28cropped_reasonable%29.jpg/960px-Usha_Vance%2C_official_portrait_%282025%29_%28cropped_reasonable%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Usha_Vance%2C_official_portrait_%282025%29_%28cropped_reasonable%29.jpg/960px-Usha_Vance%2C_official_portrait_%282025%29_%28cropped_reasonable%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Elizabeth_Smart",
+    "name": "Elizabeth Smart",
+    "views": 134203,
+    "baseline": 2166,
+    "spike": 62.0,
+    "extra_views": 132037,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Nicola_Peltz",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/21"
+  },
+  "category": "Entertainment",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-22",
+  "winner": "Elizabeth Smart",
+  "title": "Elizabeth_Smart",
+  "views": 195270,
+  "baseline": 2370,
+  "spike": 82.4,
+  "why": "Netflix premiered its documentary about Elizabeth Smart's kidnapping on January 21.",
+  "why_source": "https://www.netflix.com/tudum/articles/kidnapped-elizabeth-smart-documentary-release-date-news",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American activist and kidnap survivor (born 1987)",
+  "extract": "Elizabeth Ann Gilmour is an American child safety activist and commentator for ABC News. She was put into the national spotlight in 2002 at age 14 when she was abducted from her home in Salt Lake City by Brian David Mitchell. Mitchell and his wife, Wanda Barzee, held Smart captive for nine months and repeatedly raped and assaulted her until she was rescued by police officers on a street in Sandy, ",
+  "top5": [
+   {
+    "title": "Elizabeth_Smart",
+    "name": "Elizabeth Smart",
+    "views": 195270,
+    "baseline": 2370,
+    "spike": 82.4,
+    "extra_views": 192900,
+    "description": "American activist and kidnap survivor (born 1987)",
+    "extract": "Elizabeth Ann Gilmour is an American child safety activist and commentator for ABC News. She was put into the national spotlight in 2002 at age 14 when she was abducted from her home in Salt Lake City by Brian David Mitchell. Mitchell and his wife, Wanda Barzee, held Smart captive for nine months and repeatedly raped and assaulted her until she was rescued by police officers on a street in Sandy, ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/330px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nicola_Peltz",
+    "name": "Nicola Peltz",
+    "views": 156218,
+    "baseline": 8816,
+    "spike": 17.7,
+    "extra_views": 147402,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nicola-Peltz-3.jpg/960px-Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nicola-Peltz-3.jpg/960px-Nicola-Peltz-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jesse_Minter",
+    "name": "Jesse Minter",
+    "views": 115847,
+    "baseline": 2248,
+    "spike": 51.5,
+    "extra_views": 113599,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2024-0106-Jesse_Minter.jpg/960px-2024-0106-Jesse_Minter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2024-0106-Jesse_Minter.jpg/960px-2024-0106-Jesse_Minter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Nelson_Peltz",
+    "name": "Nelson Peltz",
+    "views": 103262,
+    "baseline": 5685,
+    "spike": 18.2,
+    "extra_views": 97577,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Mark_Carney",
+    "name": "Mark Carney",
+    "views": 84912,
+    "baseline": 5643,
+    "spike": 15.0,
+    "extra_views": 79269,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/960px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/960px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Board_of_Peace",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/22"
+  },
+  "category": "Entertainment",
+  "sentiment": "neutral"
+ },
+ {
+  "date": "2026-01-23",
+  "winner": "Ryan Wedding",
+  "title": "Ryan_Wedding",
+  "views": 283450,
+  "baseline": 5638,
+  "spike": 50.3,
+  "why": "Authorities announced former Olympic snowboarder Ryan Wedding's arrest in Mexico.",
+  "why_source": "https://apnews.com/article/ryan-wedding-olympic-snowboarder-drug-ring-1ba939875022738f89e0822cb32f0176",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Canadian snowboarder and alleged drug trafficker (born 1981)",
+  "extract": "Ryan James Wedding is a Canadian former Olympic snowboarder and alleged drug lord. He represented Canada at the 2002 Winter Olympics in the men's parallel giant slalom event. After retiring from snowboarding, he allegedly became an international drug trafficker. On March 6, 2025, he was added to the FBI Ten Most Wanted Fugitives list. He was arrested on January 22, 2026, in Mexico City, Mexico, an",
+  "top5": [
+   {
+    "title": "Ryan_Wedding",
+    "name": "Ryan Wedding",
+    "views": 283450,
+    "baseline": 5638,
+    "spike": 50.3,
+    "extra_views": 277812,
+    "description": "Canadian snowboarder and alleged drug trafficker (born 1981)",
+    "extract": "Ryan James Wedding is a Canadian former Olympic snowboarder and alleged drug lord. He represented Canada at the 2002 Winter Olympics in the men's parallel giant slalom event. After retiring from snowboarding, he allegedly became an international drug trafficker. On March 6, 2025, he was added to the FBI Ten Most Wanted Fugitives list. He was arrested on January 22, 2026, in Mexico City, Mexico, an",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg/330px-Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jesse_Minter",
+    "name": "Jesse Minter",
+    "views": 155103,
+    "baseline": 2807,
+    "spike": 55.3,
+    "extra_views": 152296,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2024-0106-Jesse_Minter.jpg/960px-2024-0106-Jesse_Minter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2024-0106-Jesse_Minter.jpg/960px-2024-0106-Jesse_Minter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Elizabeth_Smart",
+    "name": "Elizabeth Smart",
+    "views": 154743,
+    "baseline": 2596,
+    "spike": 59.6,
+    "extra_views": 152147,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ivan_Raiklin",
+    "name": "Ivan Raiklin",
+    "views": 150320,
+    "baseline": 60,
+    "spike": 2526.4,
+    "extra_views": 150260,
+    "description": "",
+    "extract": "",
+    "photo": "",
+    "photo_original": ""
+   },
+   {
+    "title": "Sabrina_Harman",
+    "name": "Sabrina Harman",
+    "views": 112382,
+    "baseline": 1256,
+    "spike": 89.5,
+    "extra_views": 111126,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/65/Sabrina-Harman_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Sabrina-Harman_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Board_of_Peace",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/23"
+  },
+  "category": "Crime & courts",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-24",
+  "winner": "Ryan Wedding",
+  "title": "Ryan_Wedding",
+  "views": 365915,
+  "baseline": 5638,
+  "spike": 64.9,
+  "why": "Coverage continued after authorities announced Ryan Wedding's arrest in Mexico.",
+  "why_source": "https://apnews.com/article/ryan-wedding-olympic-snowboarder-drug-ring-1ba939875022738f89e0822cb32f0176",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Canadian snowboarder and alleged drug trafficker (born 1981)",
+  "extract": "Ryan James Wedding is a Canadian former Olympic snowboarder and alleged drug lord. He represented Canada at the 2002 Winter Olympics in the men's parallel giant slalom event. After retiring from snowboarding, he allegedly became an international drug trafficker. On March 6, 2025, he was added to the FBI Ten Most Wanted Fugitives list. He was arrested on January 22, 2026, in Mexico City, Mexico, an",
+  "top5": [
+   {
+    "title": "Ryan_Wedding",
+    "name": "Ryan Wedding",
+    "views": 365915,
+    "baseline": 5638,
+    "spike": 64.9,
+    "extra_views": 360277,
+    "description": "Canadian snowboarder and alleged drug trafficker (born 1981)",
+    "extract": "Ryan James Wedding is a Canadian former Olympic snowboarder and alleged drug lord. He represented Canada at the 2002 Winter Olympics in the men's parallel giant slalom event. After retiring from snowboarding, he allegedly became an international drug trafficker. On March 6, 2025, he was added to the FBI Ten Most Wanted Fugitives list. He was arrested on January 22, 2026, in Mexico City, Mexico, an",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg/330px-Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ryan_James_Wedding_photo_released_by_US_Embassy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Mike_McCarthy",
+    "name": "Mike McCarthy",
+    "views": 189466,
+    "baseline": 4362,
+    "spike": 43.4,
+    "extra_views": 185104,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mike_McCarthy_%28cropped%29.jpg/960px-Mike_McCarthy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mike_McCarthy_%28cropped%29.jpg/960px-Mike_McCarthy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Elizabeth_Smart",
+    "name": "Elizabeth Smart",
+    "views": 175619,
+    "baseline": 2688,
+    "spike": 65.3,
+    "extra_views": 172931,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg/960px-COD_Presents_An_Evening_with_Elizabeth_Smart_%2853280517841%29_%283x4a%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Eliot_Spizzirri",
+    "name": "Eliot Spizzirri",
+    "views": 138406,
+    "baseline": 62,
+    "spike": 2232.4,
+    "extra_views": 138344,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Eliot_Spizzirri_%282023_Cary%29_04_%28cropped%29.jpg/960px-Eliot_Spizzirri_%282023_Cary%29_04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Eliot_Spizzirri_%282023_Cary%29_04_%28cropped%29.jpg/960px-Eliot_Spizzirri_%282023_Cary%29_04_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Stan_Wawrinka",
+    "name": "Stan Wawrinka",
+    "views": 93368,
+    "baseline": 1977,
+    "spike": 47.2,
+    "extra_views": 91391,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stan_Wawrinka_at_the_media_conference_ahead_of_the_Swiss_Indoors_Basel_2026_%28his_final_tournament%29_DSC01852_%28cropped%29.jpg/960px-Stan_Wawrinka_at_the_media_conference_ahead_of_the_Swiss_Indoors_Basel_2026_%28his_final_tournament%29_DSC01852_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stan_Wawrinka_at_the_media_conference_ahead_of_the_Swiss_Indoors_Basel_2026_%28his_final_tournament%29_DSC01852_%28cropped%29.jpg/960px-Stan_Wawrinka_at_the_media_conference_ahead_of_the_Swiss_Indoors_Basel_2026_%28his_final_tournament%29_DSC01852_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Ryan_Wedding",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/24"
+  },
+  "category": "Crime & courts",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-25",
+  "winner": "Jarrett Stidham",
+  "title": "Jarrett_Stidham",
+  "views": 477803,
+  "baseline": 388,
+  "spike": 1233.0,
+  "why": "Jarrett Stidham started for Denver in its AFC Championship Game loss to New England.",
+  "why_source": "https://www.espn.com/nfl/game/_/gameId/401772986/patriots-broncos",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 1996)",
+  "extract": "Jarrett Ryan Stidham is an American professional football quarterback for the Denver Broncos of the National Football League (NFL). He played college football for the Auburn Tigers following a stint with the Baylor Bears. Stidham was selected by the New England Patriots in the fourth round of the 2019 NFL draft, where he spent his first three seasons as a backup. He played his next season for the ",
+  "top5": [
+   {
+    "title": "Jarrett_Stidham",
+    "name": "Jarrett Stidham",
+    "views": 477803,
+    "baseline": 388,
+    "spike": 1233.0,
+    "extra_views": 477416,
+    "description": "American football player (born 1996)",
+    "extract": "Jarrett Ryan Stidham is an American professional football quarterback for the Denver Broncos of the National Football League (NFL). He played college football for the Auburn Tigers following a stint with the Baylor Bears. Stidham was selected by the New England Patriots in the fourth round of the 2019 NFL draft, where he spent his first three seasons as a backup. He played his next season for the ",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg/330px-Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tom_Brady_and_Jarrett_Stidham_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Alex_Honnold",
+    "name": "Alex Honnold",
+    "views": 481082,
+    "baseline": 6845,
+    "spike": 70.3,
+    "extra_views": 474237,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg/960px-Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg/960px-Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Justin_Gaethje",
+    "name": "Justin Gaethje",
+    "views": 274643,
+    "baseline": 2977,
+    "spike": 92.3,
+    "extra_views": 271666,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_67%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/UFC_Freedom_250%2C_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship%2C_Sunday%2C_June_14%2C_2026%2C_in_the_Grand_Foyer_of_the_White_House_-_67%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Paddy_Pimblett",
+    "name": "Paddy Pimblett",
+    "views": 276638,
+    "baseline": 5737,
+    "spike": 48.2,
+    "extra_views": 270901,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_%28cropped%29.jpg/960px-UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_%28cropped%29.jpg/960px-UFC_Star_Paddy_The_Baddy_Pimblett_tells_his_story_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Drake_Maye",
+    "name": "Drake Maye",
+    "views": 228295,
+    "baseline": 13883,
+    "spike": 16.4,
+    "extra_views": 214412,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drake_Maye_Patriots_vs_Titans_NOV2024.png_%28section%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drake_Maye_Patriots_vs_Titans_NOV2024.png_%28section%29_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [
+   "winner_within_5_percent_of_runner_up",
+   "highest_viewed_content_is_non_person"
+  ],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Killing_of_Alex_Pretti",
+   "highest_viewed_content_is_person": false,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/25"
+  },
+  "category": "Sports",
+  "sentiment": "neutral"
+ },
+ {
+  "date": "2026-01-26",
+  "winner": "Sam Darnold",
+  "title": "Sam_Darnold",
+  "views": 598462,
+  "baseline": 9078,
+  "spike": 65.9,
+  "why": "Sam Darnold threw three touchdowns as Seattle beat the Rams to reach the Super Bowl.",
+  "why_source": "https://www.seahawks.com/news/sam-darnold-shut-up-a-lot-of-people-while-leading-seahawks-to-nfc-championship-game-victory",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American football player (born 1997)",
+  "extract": "Samuel Richard Darnold is an American professional football quarterback for the Seattle Seahawks of the National Football League (NFL). He played college football for the USC Trojans and was selected third overall in the 2018 NFL draft by the New York Jets, where he spent his first three seasons. After injuries and inconsistent play, Darnold was traded to the Carolina Panthers, alternating as a st",
+  "top5": [
+   {
+    "title": "Sam_Darnold",
+    "name": "Sam Darnold",
+    "views": 598462,
+    "baseline": 9078,
+    "spike": 65.9,
+    "extra_views": 589384,
+    "description": "American football player (born 1997)",
+    "extract": "Samuel Richard Darnold is an American professional football quarterback for the Seattle Seahawks of the National Football League (NFL). He played college football for the USC Trojans and was selected third overall in the 2018 NFL draft by the New York Jets, where he spent his first three seasons. After injuries and inconsistent play, Darnold was traded to the Carolina Panthers, alternating as a st",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg/330px-Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Seattle_Seahawks_Super_Bowl_LX_parade_-_16_%28Sam_Darnold_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jaxon_Smith-Njigba",
+    "name": "Jaxon Smith-Njigba",
+    "views": 306590,
+    "baseline": 2756,
+    "spike": 111.2,
+    "extra_views": 303834,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Jaxon_Smith-Njigba_FanDuel_Interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Jaxon_Smith-Njigba_FanDuel_Interview_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Gregory_Bovino",
+    "name": "Gregory Bovino",
+    "views": 255709,
+    "baseline": 16955,
+    "spike": 15.1,
+    "extra_views": 238754,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg/960px-2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg/960px-2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Mike_Macdonald",
+    "name": "Mike Macdonald",
+    "views": 206754,
+    "baseline": 6308,
+    "spike": 32.8,
+    "extra_views": 200446,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mike_Macdonald_2_11_2026.jpg/960px-Mike_Macdonald_2_11_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mike_Macdonald_2_11_2026.jpg/960px-Mike_Macdonald_2_11_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Alex_Honnold",
+    "name": "Alex Honnold",
+    "views": 204686,
+    "baseline": 7282,
+    "spike": 28.1,
+    "extra_views": 197404,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg/960px-Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg/960px-Alex_Honnold_in_2023_in_Antarctica_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Sam_Darnold",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/26"
+  },
+  "category": "Sports",
+  "sentiment": "positive"
+ },
+ {
+  "date": "2026-01-27",
+  "winner": "Gregory Bovino",
+  "title": "Gregory_Bovino",
+  "views": 517121,
+  "baseline": 19056,
+  "spike": 27.1,
+  "why": "Gregory Bovino was leaving Minneapolis as the Trump administration changed who led the immigration operation there.",
+  "why_source": "https://apnews.com/article/gregory-bovino-immigration-minneapolis-d90e0f478f1119d773989196b3db393e",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/2/20/2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "US Border Patrol officer (born 1970)",
+  "extract": "Gregory Kent Bovino is a United States Border Patrol officer who served as the commander-at-large of the Border Patrol from October 2025 to January 2026.",
+  "top5": [
+   {
+    "title": "Gregory_Bovino",
+    "name": "Gregory Bovino",
+    "views": 517121,
+    "baseline": 19056,
+    "spike": 27.1,
+    "extra_views": 498066,
+    "description": "US Border Patrol officer (born 1970)",
+    "extract": "Gregory Kent Bovino is a United States Border Patrol officer who served as the commander-at-large of the Border Patrol from October 2025 to January 2026.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg/330px-2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/2/20/2026_Border_Patrol_Chief_Greg_Bovino_in_Minneapolis%2C_Minnesota_in_January_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Kristi_Noem",
+    "name": "Kristi Noem",
+    "views": 188946,
+    "baseline": 27600,
+    "spike": 6.8,
+    "extra_views": 161346,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Official_Portrait_of_Secretary_Kristi_Noem.jpg/960px-Official_Portrait_of_Secretary_Kristi_Noem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Official_Portrait_of_Secretary_Kristi_Noem.jpg/960px-Official_Portrait_of_Secretary_Kristi_Noem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Learner_Tien",
+    "name": "Learner Tien",
+    "views": 158523,
+    "baseline": 892,
+    "spike": 177.6,
+    "extra_views": 157630,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Learner_Tien_%282024_US_Open%29_04.jpg/960px-Learner_Tien_%282024_US_Open%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Learner_Tien_%282024_US_Open%29_04.jpg/960px-Learner_Tien_%282024_US_Open%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Tom_Homan",
+    "name": "Tom Homan",
+    "views": 130889,
+    "baseline": 3543,
+    "spike": 36.9,
+    "extra_views": 127346,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Thomas_Homan_-_55022648283_%28cropped%29.jpg/960px-Thomas_Homan_-_55022648283_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Thomas_Homan_-_55022648283_%28cropped%29.jpg/960px-Thomas_Homan_-_55022648283_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Joe_Brady",
+    "name": "Joe Brady",
+    "views": 119373,
+    "baseline": 1436,
+    "spike": 83.1,
+    "extra_views": 117937,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Joe_Brady_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Joe_Brady_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Gregory_Bovino",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/27"
+  },
+  "category": "Politics",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-28",
+  "winner": "Ajit Pawar",
+  "title": "Ajit_Pawar",
+  "views": 2792687,
+  "baseline": 804,
+  "spike": 3473.5,
+  "why": "Ajit Pawar, deputy chief minister of Maharashtra, died in a plane crash.",
+  "why_source": "https://apnews.com/article/india-plane-crash-ajit-pawar-modi-c9c3e127107bb606b24b6ae77e9fe939",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Indian politician (1959–2026)",
+  "extract": "Ajit Anantrao Pawar, also known as Ajit Dada was an Indian politician who served as Maharashtra's longest-serving deputy chief minister for more than eight years, between 2010 and his death in 2026, for six terms. He held the office under various governments, including the cabinets of Prithviraj Chavan, Devendra Fadnavis, Uddhav Thackeray, and Eknath Shinde.",
+  "top5": [
+   {
+    "title": "Ajit_Pawar",
+    "name": "Ajit Pawar",
+    "views": 2792687,
+    "baseline": 804,
+    "spike": 3473.5,
+    "extra_views": 2791883,
+    "description": "Indian politician (1959–2026)",
+    "extract": "Ajit Anantrao Pawar, also known as Ajit Dada was an Indian politician who served as Maharashtra's longest-serving deputy chief minister for more than eight years, between 2010 and his death in 2026, for six terms. He held the office under various governments, including the cabinets of Prithviraj Chavan, Devendra Fadnavis, Uddhav Thackeray, and Eknath Shinde.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Sharad_Pawar",
+    "name": "Sharad Pawar",
+    "views": 217539,
+    "baseline": 1104,
+    "spike": 197.1,
+    "extra_views": 216436,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Union_Minister_for_Agriculture_and_Food_Processing_Industries%2C_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D%2C_in_Mumbai_on_April_27%2C_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Union_Minister_for_Agriculture_and_Food_Processing_Industries%2C_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D%2C_in_Mumbai_on_April_27%2C_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Ilhan_Omar",
+    "name": "Ilhan Omar",
+    "views": 191469,
+    "baseline": 17978,
+    "spike": 10.7,
+    "extra_views": 173492,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg/960px-Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg/960px-Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Sunetra_Pawar",
+    "name": "Sunetra Pawar",
+    "views": 167299,
+    "baseline": 130,
+    "spike": 1291.9,
+    "extra_views": 167170,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/President_of_India%2C_Pratibha_Patil_%28left%29_with_Sunetra_Ajitdada_Pawar_%28right%29_at_Rashtrapati_Bhavan_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/President_of_India%2C_Pratibha_Patil_%28left%29_with_Sunetra_Ajitdada_Pawar_%28right%29_at_Rashtrapati_Bhavan_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Todd_Monken",
+    "name": "Todd Monken",
+    "views": 164713,
+    "baseline": 2810,
+    "spike": 58.6,
+    "extra_views": 161903,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Todd_Monken_%28cropped%29.jpg/960px-Todd_Monken_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Todd_Monken_%28cropped%29.jpg/960px-Todd_Monken_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Ajit_Pawar",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/28"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-29",
+  "winner": "Ajit Pawar",
+  "title": "Ajit_Pawar",
+  "views": 649912,
+  "baseline": 804,
+  "spike": 808.3,
+  "why": "Coverage continued after Ajit Pawar and four others died in a January 28 plane crash.",
+  "why_source": "https://apnews.com/article/india-plane-crash-ajit-pawar-modi-c9c3e127107bb606b24b6ae77e9fe939",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Indian politician (1959–2026)",
+  "extract": "Ajit Anantrao Pawar, also known as Ajit Dada was an Indian politician who served as Maharashtra's longest-serving deputy chief minister for more than eight years, between 2010 and his death in 2026, for six terms. He held the office under various governments, including the cabinets of Prithviraj Chavan, Devendra Fadnavis, Uddhav Thackeray, and Eknath Shinde.",
+  "top5": [
+   {
+    "title": "Ajit_Pawar",
+    "name": "Ajit Pawar",
+    "views": 649912,
+    "baseline": 804,
+    "spike": 808.3,
+    "extra_views": 649108,
+    "description": "Indian politician (1959–2026)",
+    "extract": "Ajit Anantrao Pawar, also known as Ajit Dada was an Indian politician who served as Maharashtra's longest-serving deputy chief minister for more than eight years, between 2010 and his death in 2026, for six terms. He held the office under various governments, including the cabinets of Prithviraj Chavan, Devendra Fadnavis, Uddhav Thackeray, and Eknath Shinde.",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shri_Ajit_Anantrao_Pawar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Nicki_Minaj",
+    "name": "Nicki Minaj",
+    "views": 227248,
+    "baseline": 9452,
+    "spike": 24.0,
+    "extra_views": 217796,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nicki_Minaj_2025_%283x4_cropped%29.jpg/960px-Nicki_Minaj_2025_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nicki_Minaj_2025_%283x4_cropped%29.jpg/960px-Nicki_Minaj_2025_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Elena_Rybakina",
+    "name": "Elena Rybakina",
+    "views": 167441,
+    "baseline": 1484,
+    "spike": 112.8,
+    "extra_views": 165956,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg/960px-Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg/960px-Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Aryna_Sabalenka",
+    "name": "Aryna Sabalenka",
+    "views": 159118,
+    "baseline": 7869,
+    "spike": 20.2,
+    "extra_views": 151249,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg/960px-Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg/960px-Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Sharad_Pawar",
+    "name": "Sharad Pawar",
+    "views": 81540,
+    "baseline": 1104,
+    "spike": 73.9,
+    "extra_views": 80436,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Union_Minister_for_Agriculture_and_Food_Processing_Industries%2C_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D%2C_in_Mumbai_on_April_27%2C_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/0/04/The_Union_Minister_for_Agriculture_and_Food_Processing_Industries%2C_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D%2C_in_Mumbai_on_April_27%2C_2013_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Ajit_Pawar",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/29"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-30",
+  "winner": "Catherine O'Hara",
+  "title": "Catherine_O'Hara",
+  "views": 3527317,
+  "baseline": 3348,
+  "spike": 1053.6,
+  "why": "The death of actor Catherine O'Hara was announced.",
+  "why_source": "https://apnews.com/article/catherine-ohara-dies-9fdc89411b4961c1d599f836503a6203",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Canadian and American actress (1954–2026)",
+  "extract": "Catherine Anne O'Hara was a Canadian and American actress and comedian whose career spanned 50 years. O'Hara started in sketch and improvisational comedy in film and television before taking dramatic roles to expand her career. She received various accolades including two Primetime Emmy Awards, a Golden Globe Award, and four Screen Actors Guild Awards. Her films have grossed more than US$4.3 billi",
+  "top5": [
+   {
+    "title": "Catherine_O'Hara",
+    "name": "Catherine O'Hara",
+    "views": 3527317,
+    "baseline": 3348,
+    "spike": 1053.6,
+    "extra_views": 3523969,
+    "description": "Canadian and American actress (1954–2026)",
+    "extract": "Catherine Anne O'Hara was a Canadian and American actress and comedian whose career spanned 50 years. O'Hara started in sketch and improvisational comedy in film and television before taking dramatic roles to expand her career. She received various accolades including two Primetime Emmy Awards, a Golden Globe Award, and four Screen Actors Guild Awards. Her films have grossed more than US$4.3 billi",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Kevin_Warsh",
+    "name": "Kevin Warsh",
+    "views": 667956,
+    "baseline": 1066,
+    "spike": 626.3,
+    "extra_views": 666890,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Official_portrait_of_Kevin_M._Warsh_%28cropped%292.jpg/960px-Official_portrait_of_Kevin_M._Warsh_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Official_portrait_of_Kevin_M._Warsh_%28cropped%292.jpg/960px-Official_portrait_of_Kevin_M._Warsh_%28cropped%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bo_Welch",
+    "name": "Bo Welch",
+    "views": 379788,
+    "baseline": 420,
+    "spike": 903.2,
+    "extra_views": 379368,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bo_Welch-63924.jpg/960px-Bo_Welch-63924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bo_Welch-63924.jpg/960px-Bo_Welch-63924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Novak_Djokovic",
+    "name": "Novak Djokovic",
+    "views": 226372,
+    "baseline": 6402,
+    "spike": 35.4,
+    "extra_views": 219970,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/960px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/960px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Carlos_Alcaraz",
+    "name": "Carlos Alcaraz",
+    "views": 213407,
+    "baseline": 6604,
+    "spike": 32.3,
+    "extra_views": 206802,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Catherine_O'Hara",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/30"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
+  "date": "2026-01-31",
+  "winner": "Catherine O'Hara",
+  "title": "Catherine_O'Hara",
+  "views": 2375121,
+  "baseline": 3348,
+  "spike": 709.4,
+  "why": "Coverage continued after Catherine O'Hara's death was announced on January 30.",
+  "why_source": "https://apnews.com/article/catherine-ohara-dies-9fdc89411b4961c1d599f836503a6203",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "Canadian and American actress (1954–2026)",
+  "extract": "Catherine Anne O'Hara was a Canadian and American actress and comedian whose career spanned 50 years. O'Hara started in sketch and improvisational comedy in film and television before taking dramatic roles to expand her career. She received various accolades including two Primetime Emmy Awards, a Golden Globe Award, and four Screen Actors Guild Awards. Her films have grossed more than US$4.3 billi",
+  "top5": [
+   {
+    "title": "Catherine_O'Hara",
+    "name": "Catherine O'Hara",
+    "views": 2375121,
+    "baseline": 3348,
+    "spike": 709.4,
+    "extra_views": 2371773,
+    "description": "Canadian and American actress (1954–2026)",
+    "extract": "Catherine Anne O'Hara was a Canadian and American actress and comedian whose career spanned 50 years. O'Hara started in sketch and improvisational comedy in film and television before taking dramatic roles to expand her career. She received various accolades including two Primetime Emmy Awards, a Golden Globe Award, and four Screen Actors Guild Awards. Her films have grossed more than US$4.3 billi",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Elena_Rybakina",
+    "name": "Elena Rybakina",
+    "views": 935276,
+    "baseline": 1896,
+    "spike": 493.2,
+    "extra_views": 933380,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg/960px-Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg/960px-Elena_Rybakina_%282025_DC_Open%29_11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bo_Welch",
+    "name": "Bo Welch",
+    "views": 436150,
+    "baseline": 420,
+    "spike": 1037.2,
+    "extra_views": 435730,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bo_Welch-63924.jpg/960px-Bo_Welch-63924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bo_Welch-63924.jpg/960px-Bo_Welch-63924.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Aryna_Sabalenka",
+    "name": "Aryna Sabalenka",
+    "views": 436771,
+    "baseline": 8908,
+    "spike": 49.0,
+    "extra_views": 427862,
+    "description": "",
+    "extract": "",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg/960px-Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg/960px-Aryna_Sabalenka_Miami_Open_Final.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jeffrey_Epstein",
+    "name": "Jeffrey Epstein",
+    "views": 311951,
+    "baseline": 33490,
+    "spike": 9.3,
+    "extra_views": 278462,
+    "description": "",
+    "extract": "",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/31/Jeffrey_Epstein_2013_Sex_Offender_Registry_Photograph_%283x4_crop%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Jeffrey_Epstein_2013_Sex_Offender_Registry_Photograph_%283x4_crop%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "instinct-backfill"
+  ],
+  "seed": false,
+  "flags": [],
+  "notes": {
+   "why_status": "verified_public_event_context",
+   "why_event_date": null,
+   "why_cited_news_url": null,
+   "highest_viewed_content_title": "Catherine_O'Hara",
+   "highest_viewed_content_is_person": true,
+   "unresolved_candidates": [],
+   "daily_pageviews_source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/2026/01/31"
+  },
+  "category": "Death",
+  "sentiment": "negative"
+ },
+ {
   "date": "2026-12-18",
   "winner": "Luigi Mangione",
   "title": "Luigi_Mangione",
