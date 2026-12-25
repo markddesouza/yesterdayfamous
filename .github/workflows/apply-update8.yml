@@ -1,0 +1,49 @@
+name: Apply update8 (temporary)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-update8.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  apply-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update8 over repo root and commit
+        run: |
+          set -euo pipefail
+          test -f yesterdayfamous-update8.zip
+          rm -rf /tmp/update8
+          mkdir -p /tmp/update8
+          unzip -q -o yesterdayfamous-update8.zip -d /tmp/update8
+          rm -rf /tmp/update8/.github /tmp/update8/__MACOSX
+          test -f /tmp/update8/site/index.html
+          cp -a /tmp/update8/. .
+          rm -f yesterdayfamous-update8.zip
+          rm -f .github/workflows/apply-update8.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet -- .github/workflows/daily.yml; then
+            echo "daily.yml must not change" >&2
+            exit 1
+          fi
+          git status --short
+          git commit -m "Apply update8: past-five alignment + additional views"
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
