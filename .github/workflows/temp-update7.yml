@@ -1,0 +1,45 @@
+name: Temp update7
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  apply-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply update7 zip over repo root
+        run: |
+          set -euo pipefail
+          unzip -l yesterdayfamous-update7.zip
+          if unzip -Z1 yesterdayfamous-update7.zip | grep -Eq '(^|/)\.github(/|$)|^/|(^|/)\.\.(/|$)'; then
+            echo "::error::Zip contains .github or unsafe paths; aborting without changes."
+            exit 1
+          fi
+          unzip -Z1 yesterdayfamous-update7.zip | grep -q '^site/'
+          unzip -o yesterdayfamous-update7.zip
+          rm -f yesterdayfamous-update7.zip .github/workflows/temp-update7.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Apply yesterdayfamous-update7.zip (temp workflow)"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
