@@ -115,6 +115,41 @@ def gdelt_mentions(name, d):
         return None
 
 
+# Category/sentiment: transparent heuristic, editable in data/days.json.
+# Why-line keywords first, then winner description/extract. Unsure -> Other/neutral.
+CATEGORY_RULES = [
+    ("Death", "negative", r"\b(died|dies|death|dead|obituary|passed away)\b"),
+    ("Crime & courts", "negative", r"\b(arrested|charged|convicted|sentenced|trial|court|murder|killed|shooting|indicted|guilty|prison)\b"),
+    ("Sports", "neutral", r"\b(football|quarterback|player|athlete|olympic|champion|coach|golfer|tennis|boxer|racing driver|ice hockey|basketball|baseball|soccer)\b"),
+    ("Politics", "neutral", r"\b(politician|president|senator|governor|minister|mayor|congress|election)\b"),
+    ("Business", "neutral", r"\b(businessman|businesswoman|entrepreneur|ceo|founder|investor|billionaire)\b"),
+    ("Science", "neutral", r"\b(scientist|physicist|chemist|biologist|astronaut|mathematician|inventor)\b"),
+    ("Entertainment", "neutral", r"\b(actor|actress|singer|musician|comedian|rapper|filmmaker|songwriter|television|presenter)\b"),
+]
+POSITIVE = r"\b(won|wins|award|champion|elected|released|launched|record|honou?red)\b"
+NEGATIVE = r"\b(scandal|controversy|fired|resigned|injured|hospital|accused|alleged)\b"
+
+
+def classify(record):
+    import re
+    text = " ".join([record.get("why",""), record.get("description",""),
+                     record.get("extract","")]).lower()
+    # Death only when the person themselves recently died: description year
+    # range ending in the record year, or why-line says died.
+    desc = record.get("description","")
+    if record.get("why") and re.search(r"\b(died|passed away)\b", record["why"].lower()):
+        return "Death", "negative"
+    if desc.rstrip(")").endswith(record["date"][:4]) and "–" in desc:
+        return "Death", "negative"
+    for cat, sent, pat in CATEGORY_RULES[1:]:
+        if re.search(pat, text):
+            if sent == "neutral":
+                if re.search(POSITIVE, record.get("why","").lower()): sent = "positive"
+                elif re.search(NEGATIVE, record.get("why","").lower()): sent = "negative"
+            return cat, sent
+    return "Other", "neutral"
+
+
 def compute(d):
     articles = top_articles(d)
     humans = people_filter([a["article"] for a in articles])
@@ -147,7 +182,7 @@ def compute(d):
             c["gdelt_mentions"] = mentions
         time.sleep(0.3)
     winner = top5[0]
-    return {
+    record = {
         "date": d.isoformat(),
         "winner": winner["name"],
         "title": winner["title"],
@@ -163,6 +198,8 @@ def compute(d):
         "sources": ["wikipedia-pageviews"] + (["gdelt"] if "gdelt_mentions" in winner else []),
         "seed": False,
     }
+    record["category"], record["sentiment"] = classify(record)
+    return record
 
 
 def main():
@@ -173,7 +210,7 @@ def main():
     record = compute(d)
     existing = {x["date"]: x for x in days}
     if d.isoformat() in existing:  # keep any hand-written why
-        for k in ("why", "why_source"):
+        for k in ("why", "why_source", "category", "sentiment"):
             record[k] = existing[d.isoformat()].get(k, "") or record[k]
     existing[d.isoformat()] = record
     DATA.write_text(json.dumps(sorted(existing.values(), key=lambda x: x["date"]),

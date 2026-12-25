@@ -63,3 +63,16 @@ python3 scripts/compute_day.py 2026-12-23   # or no arg for yesterday
 python3 scripts/build_site.py
 python3 -m http.server -d site 8000         # preview at localhost:8000
 ```
+
+## Categories, stats, RSS
+
+Each day in `data/days.json` has `category` (Death, Sports, Politics,
+Entertainment, Crime & courts, Event, Business, Science, Other) and
+`sentiment` (positive/negative/neutral/mixed). `compute_day.py` fills them
+with a transparent keyword/description heuristic (Other/neutral when unsure);
+edit them by hand in days.json any time — recomputing a day preserves
+hand-edited category/sentiment/why. The site shows category chips, an archive
+category filter, a /stats/ page (category + sentiment breakdowns, repeat
+winners, streaks, records), and an RSS feed at feed.xml. The front page has a
+countdown to the next 14:30 UTC verdict; tapping it shows the provisional
+on-track leader from Wikimedia pageviews (never the final verdict).

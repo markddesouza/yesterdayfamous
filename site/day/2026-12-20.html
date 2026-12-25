@@ -79,6 +79,31 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .share button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  padding:6px 16px;cursor:pointer;border-radius:999px}
 .share button:hover{background:var(--ink);color:var(--paper)}
+.chip{display:inline-block;border:1px solid var(--ink);border-radius:999px;
+ padding:2px 12px;font-size:13px;text-transform:uppercase;letter-spacing:.12em;margin:8px 4px 0}
+.chip.neg{color:var(--accent);border-color:var(--accent)}
+.chip.pos{color:#1a6b2f;border-color:#1a6b2f}
+.countdown{text-align:center;margin:14px 0 0;font-size:15px;color:var(--muted)}
+.countdown button{font:inherit;background:none;border:none;border-bottom:1px dotted var(--muted);
+ cursor:pointer;color:inherit;padding:0}
+.countdown button:hover{color:var(--ink)}
+.countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
+#ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
+.graph{max-width:560px;margin:26px auto 0;text-align:left}
+.graph .row{display:flex;align-items:center;gap:10px;margin:6px 0}
+.graph .lab{width:92px;text-align:right;font-size:13px;color:var(--muted);flex:none}
+.graph .bar{height:20px;background:var(--ink);min-width:2px}
+.graph .bar.usual{background:#c9c4b8}
+.graph .val{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.graph .scale{font-size:12px;color:var(--muted);margin-left:102px}
+.filters{text-align:center;margin:18px 0}
+.filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
+ border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+table.stats{width:100%;border-collapse:collapse;margin:10px 0 30px}
+table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
+table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
+.sbar{height:14px;background:var(--ink);min-width:2px}
 @media(max-width:560px){table.cal td{height:72px}table.cal td img{height:38px}
  table.cal td .nm{font-size:10px}}
 </style></head><body><div class="wrap">
@@ -93,11 +118,18 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 <img class="hero" src="https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Antti Niemi">
 <p class="stats"><b>159,268</b> Wikipedia views · <b>3703.9&times;</b> their usual day</p>
 
+<div><span class="chip neg">Death · negative</span></div>
+<div class="graph" aria-label="Peak day versus usual day">
+<div class="row"><span class="lab">That day</span><div class="bar" style="width:100.0%"></div><span class="val">159,268 views</span></div>
+<div class="row"><span class="lab">Usual day</span><div class="bar usual" style="width:0.40%"></div><span class="val">43 views</span></div>
+<div class="scale">Bar length ∝ views · 0 — 159.3k · 3703.9&times; usual</div></div>
+
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Antti Niemi was the most famous person on Sunday, December 20, 2026. https://yesterdayfamous.com/day/2026-12-20.html");this.textContent='Copied'">Share</button></div>
 </div>
-<h2 class="section">Also that day</h2><ol class="also"><li><span class="rank">1</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Antti Niemi" loading="lazy"><span class="who"><a href="../person/antti-niemi.html">Antti Niemi</a><div class="meta">159,268 views · 3703.9&times; usual</div></span></li><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Nick Cannon" loading="lazy"><span class="who"><a href="../person/nick-cannon.html">Nick Cannon</a><div class="meta">109,456 views · 14.3&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Beau Greaves" loading="lazy"><span class="who"><a href="../person/beau-greaves.html">Beau Greaves</a><div class="meta">89,076 views · 131.8&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="John Tuggle" loading="lazy"><span class="who"><a href="../person/john-tuggle.html">John Tuggle</a><div class="meta">106,385 views · 5.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Timothée Chalamet" loading="lazy"><span class="who"><a href="../person/timothee-chalamet.html">Timothée Chalamet</a><div class="meta">91,047 views · 5.4&times; usual</div></span></li></ol>
+<h2 class="section">Also that day</h2><ol class="also"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Nick Cannon" loading="lazy"><span class="who"><a href="../person/nick-cannon.html">Nick Cannon</a><div class="meta">109,456 views · 14.3&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Beau_Greaves_in_2026.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Beau Greaves" loading="lazy"><span class="who"><a href="../person/beau-greaves.html">Beau Greaves</a><div class="meta">89,076 views · 131.8&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="John Tuggle" loading="lazy"><span class="who"><a href="../person/john-tuggle.html">John Tuggle</a><div class="meta">106,385 views · 5.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Timothée Chalamet" loading="lazy"><span class="who"><a href="../person/timothee-chalamet.html">Timothée Chalamet</a><div class="meta">91,047 views · 5.4&times; usual</div></span></li></ol>
 <h2 class="section">Past five days</h2><ul class="past"><li><a class="d" href="../archive/2026-12.html#2026-12-19">Dec 19</a><a class="n" href="../person/luigi-mangione.html">Luigi Mangione</a></li><li><a class="d" href="../archive/2026-12.html#2026-12-18">Dec 18</a><a class="n" href="../person/luigi-mangione.html">Luigi Mangione</a></li></ul><a class="more" href="../archive/index.html">See more &rarr;</a>
 
 <footer>Yesterday — The most famous person of the day before.<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.</footer>
+Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
+<a href="../stats/index.html">Stats</a> · <a href="../feed.xml">RSS</a></footer>
 </div></body></html>

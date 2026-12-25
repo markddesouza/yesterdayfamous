@@ -92,6 +92,31 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .share button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  padding:6px 16px;cursor:pointer;border-radius:999px}
 .share button:hover{background:var(--ink);color:var(--paper)}
+.chip{display:inline-block;border:1px solid var(--ink);border-radius:999px;
+ padding:2px 12px;font-size:13px;text-transform:uppercase;letter-spacing:.12em;margin:8px 4px 0}
+.chip.neg{color:var(--accent);border-color:var(--accent)}
+.chip.pos{color:#1a6b2f;border-color:#1a6b2f}
+.countdown{text-align:center;margin:14px 0 0;font-size:15px;color:var(--muted)}
+.countdown button{font:inherit;background:none;border:none;border-bottom:1px dotted var(--muted);
+ cursor:pointer;color:inherit;padding:0}
+.countdown button:hover{color:var(--ink)}
+.countdown b{font-variant-numeric:tabular-nums;color:var(--ink)}
+#ontrack{margin-top:8px;font-size:16px;color:var(--ink)}
+.graph{max-width:560px;margin:26px auto 0;text-align:left}
+.graph .row{display:flex;align-items:center;gap:10px;margin:6px 0}
+.graph .lab{width:92px;text-align:right;font-size:13px;color:var(--muted);flex:none}
+.graph .bar{height:20px;background:var(--ink);min-width:2px}
+.graph .bar.usual{background:#c9c4b8}
+.graph .val{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.graph .scale{font-size:12px;color:var(--muted);margin-left:102px}
+.filters{text-align:center;margin:18px 0}
+.filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--hair);
+ border-radius:999px;padding:4px 14px;margin:3px;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+table.stats{width:100%;border-collapse:collapse;margin:10px 0 30px}
+table.stats td{padding:8px 0;border-bottom:1px solid var(--hair);font-size:17px}
+table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:bold}
+.sbar{height:14px;background:var(--ink);min-width:2px}
 @media(max-width:560px){table.cal td{height:72px}table.cal td img{height:38px}
  table.cal td .nm{font-size:10px}}
 """
@@ -111,6 +136,80 @@ def fmt_date(iso):
     return date.fromisoformat(iso).strftime("%A, %B %-d, %Y")
 
 
+def compact(n):
+    n=float(n)
+    for div,suf in ((1e9,"B"),(1e6,"M"),(1e3,"k")):
+        if abs(n)>=div:
+            v=n/div
+            return (f"{v:.1f}".rstrip("0").rstrip(".")+suf)
+    return f"{n:,.0f}"
+
+
+def chip(day):
+    cat=day.get("category") or "Other"; sent=day.get("sentiment") or "neutral"
+    cls={"negative":" neg","positive":" pos"}.get(sent,"")
+    return f'<span class="chip{cls}">{esc(cat)} · {esc(sent)}</span>'
+
+
+def graph(day):
+    views,base=day["views"],max(day.get("baseline") or 1,1)
+    peak_w=100.0; usual_w=max(base/views*100,0.4)
+    return f"""<div class="graph" aria-label="Peak day versus usual day">
+<div class="row"><span class="lab">That day</span><div class="bar" style="width:{peak_w:.1f}%"></div><span class="val">{views:,} views</span></div>
+<div class="row"><span class="lab">Usual day</span><div class="bar usual" style="width:{usual_w:.2f}%"></div><span class="val">{base:,} views</span></div>
+<div class="scale">Bar length ∝ views · 0 — {compact(views)} · {day["spike"]:g}&times; usual</div></div>"""
+
+
+FILTER_JS = "<script>\n(function(){var cells=[].slice.call(document.querySelectorAll('td[data-cat]'));\nvar cats=['All'].concat([...new Set(cells.map(function(c){return c.dataset.cat;}))]);\nvar box=document.getElementById('catfilters');\ncats.forEach(function(cat,i){var b=document.createElement('button');b.textContent=cat;\n if(i===0)b.className='on';\n b.onclick=function(){box.querySelectorAll('button').forEach(function(x){x.className='';});\n  b.className='on';\n  cells.forEach(function(c){c.style.opacity=(cat==='All'||c.dataset.cat===cat)?'1':'0.18';});};\n box.appendChild(b);});})();\n</script>"
+
+COUNTDOWN_JS = r"""
+<script>
+(function(){
+ var el=document.getElementById('cd'); if(!el) return;
+ function nextDrop(){var n=new Date(),d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate(),14,30,0));
+  if(d<=n)d.setUTCDate(d.getUTCDate()+1); return d;}
+ function tick(){var ms=nextDrop()-new Date(); if(ms<0)ms=0;
+  var s=Math.floor(ms/1000),h=String(Math.floor(s/3600)).padStart(2,'0'),
+  m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');
+  el.textContent=h+':'+m+':'+x;}
+ tick(); setInterval(tick,1000);
+ var btn=document.getElementById('ontrack-btn'),out=document.getElementById('ontrack'),loaded=false;
+ if(!btn)return;
+ btn.addEventListener('click',function(){
+  if(loaded){out.style.display=out.style.display==='none'?'block':'none';return;}
+  loaded=true; out.textContent='Checking who is on track…';
+  var drop=nextDrop(),target=new Date(drop); target.setUTCDate(target.getUTCDate()-1);
+  var skip=/^(Main_Page|Special:|Wikipedia:|Portal:|File:|Category:|Help:|Template:|Talk:|User:)/;
+  var suffix=/(_filmography|_discography|_videography|_bibliography)$/;
+  function fmt(d){return d.getUTCFullYear()+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+String(d.getUTCDate()).padStart(2,'0');}
+  function label(d){return d.toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'});}
+  function attempt(d,tries){
+   fetch('https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/'+fmt(d)+'?origin=*')
+   .then(function(r){if(!r.ok)throw 0;return r.json();})
+   .then(function(j){
+     var arts=j.items[0].articles.filter(function(a){return !skip.test(a.article)&&!suffix.test(a.article)&&a.article.indexOf(':')<0;});
+     if(!arts.length)throw 0;
+     var a=arts[0],name=a.article.replace(/_/g,' ').replace(/ \(.*\)$/,'');
+     out.innerHTML='Provisional, on track for '+label(target)+': <b></b> · '+a.views.toLocaleString()+' Wikipedia views so far ('+label(d)+' list). Final verdict at the drop.';
+     out.querySelector('b').textContent=name;
+   }).catch(function(){
+     if(tries>0){var prev=new Date(d);prev.setUTCDate(prev.getUTCDate()-1);attempt(prev,tries-1);}
+     else out.textContent='On-track check unavailable right now — the verdict still drops on schedule.';
+   });
+  }
+  attempt(target,3);
+ });
+})();
+</script>
+"""
+
+
+def countdown_html():
+    return ('<div class="countdown"><button id="ontrack-btn" title="Who is on track?">'
+            'Next verdict in <b id="cd">--:--:--</b></button>'
+            '<div id="ontrack"></div></div>' + COUNTDOWN_JS)
+
+
 def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image=""):
     prefix = "../" * depth
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
@@ -128,7 +227,8 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <a class="home" href="{prefix}archive/index.html">Archive</a></header>
 {body}
 <footer>{BRAND} — {TAGLINE}<br>
-Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.</footer>
+Ranked by Wikipedia attention above each person's usual day, cross-checked with news volume.<br>
+<a href="{prefix}stats/index.html">Stats</a> · <a href="{prefix}feed.xml">RSS</a></footer>
 </div></body></html>
 """
 
@@ -144,7 +244,7 @@ def thumb(person, depth):
 def also_that_day(day, depth):
     prefix = "../" * depth
     rows = []
-    for i, p in enumerate(day.get("top5", []), 1):
+    for i, p in enumerate(day.get("top5", [])[1:5], 2):
         rows.append(
             f'<li><span class="rank">{i}</span>{thumb(p, depth)}'
             f'<span class="who"><a href="{prefix}person/{slug(p["name"])}.html">{esc(p["name"])}</a>'
@@ -182,6 +282,9 @@ def day_body(day, days, depth, hero=True):
 {img}
 <p class="stats"><b>{day["views"]:,}</b> Wikipedia views · <b>{day["spike"]:g}&times;</b> their usual day</p>
 {why}
+<div>{chip(day)}</div>
+{graph(day)}
+{countdown_html() if depth==0 else ""}
 <div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
 </div>
 {also_that_day(day, depth)}
@@ -212,7 +315,7 @@ def calendar_page(year, month, by_date, months, latest):
                 img = (f'<img src="{esc(day["photo"])}" alt="" loading="lazy">'
                        if day.get("photo") else "")
                 cells.append(
-                    f'<td{cls} id="{iso}"><span class="num">{dnum}</span>'
+                    f'<td{cls} id="{iso}" data-cat="{esc(day.get("category") or "Other")}"><span class="num">{dnum}</span>'
                     f'<a class="cell" href="{prefix}day/{iso}.html">{img}'
                     f'<span class="nm" title="{esc(day["winner"])}">{esc(day["winner"])}</span></a></td>')
             else:
@@ -220,9 +323,11 @@ def calendar_page(year, month, by_date, months, latest):
         rows.append(f"<tr>{''.join(cells)}</tr>")
     body = f"""
 <div class="calnav">{prev_link}<h1>{cal.month_name[month]} {year}</h1>{next_link}</div>
+<div class="filters" id="catfilters"></div>
 <table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
 {''.join(rows)}</table>
 <p style="color:var(--muted);font-size:14px">Each day's most famous person. Tap a day for the full ranking.</p>
+{FILTER_JS}
 """
     return page(f"{cal.month_name[month]} {year}", f"/archive/{ym}.html", body, depth=1)
 
@@ -242,7 +347,7 @@ def person_page(name, days):
         f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
         f'{date.fromisoformat(d["date"]).strftime("%b %-d, %Y")}</a>'
         f'<span>{d["views"]:,} views · {d["spike"]:g}&times; usual'
-        f'{" — " + esc(d["why"]) if d.get("why") else ""}</span></li>'
+        f'{" — " + esc(d["why"]) if d.get("why") else ""} {chip(d)}</span></li>'
         for d in reversed(wins))
     top5_html = "".join(
         f'<li><a class="d" href="{prefix}day/{d["date"]}.html">'
@@ -258,6 +363,7 @@ def person_page(name, days):
 <b>{len(wins)}</b> day{"s" if len(wins) != 1 else ""} owned
 {f' · biggest: <b>{biggest["views"]:,}</b> views on {fmt_date(biggest["date"])}' if biggest else ""}
 </p>
+{graph(biggest) if biggest else ""}
 {f'<h2 class="section">Days they owned</h2><ul class="past">{owned}</ul>' if wins else ""}
 {f'<h2 class="section">Top-five days</h2><ul class="past">{top5_html}</ul>' if top5_days else ""}
 """
@@ -277,9 +383,11 @@ def main():
     (SITE / "day").mkdir()
     (SITE / "person").mkdir()
 
+    otd=[d for d in days if d["date"][5:]==latest["date"][5:] and d["date"]<latest["date"]]
+    otd_html=(f'<p style="text-align:center"><a href="day/{otd[-1]["date"]}.html">On this day in {otd[-1]["date"][:4]}: {esc(otd[-1]["winner"])}</a></p>' if otd else "")
     (SITE / "index.html").write_text(page(
         f'{latest["winner"]}, {fmt_date(latest["date"])}', "/",
-        day_body(latest, days, depth=0),
+        day_body(latest, days, depth=0)+otd_html,
         description=f'{latest["winner"]} was the most famous person on {fmt_date(latest["date"])}.',
         og_image=latest.get("photo", "")))
 
@@ -295,6 +403,44 @@ def main():
         y, m = int(ym[:4]), int(ym[5:7])
         (SITE / "archive" / f"{ym}.html").write_text(
             calendar_page(y, m, by_date, months, latest["date"]))
+    # stats page
+    from collections import Counter
+    cat_counts=Counter(d.get("category") or "Other" for d in days)
+    sent_counts=Counter(d.get("sentiment") or "neutral" for d in days)
+    win_counts=Counter(d["winner"] for d in days)
+    repeat=[(n,c) for n,c in win_counts.most_common() if c>1]
+    # longest streak
+    streak=best_streak=1; streak_name=best_name=days[0]["winner"]
+    for a,b in zip(days,days[1:]):
+        from datetime import date as _d
+        if b["winner"]==a["winner"] and (_d.fromisoformat(b["date"])-_d.fromisoformat(a["date"])).days==1:
+            streak+=1
+        else:
+            streak=1; streak_name=b["winner"]
+        if streak>best_streak: best_streak,streak_name=streak,b["winner"]
+    biggest_spike=max(days,key=lambda d:d["spike"]); most_views=max(days,key=lambda d:d["views"])
+    def stat_rows(counter):
+        mx=max(counter.values()) if counter else 1
+        return "".join(f'<tr><td>{esc(k)}<div class="sbar" style="width:{v/mx*100:.0f}%"></div></td><td class="n">{v}</td></tr>'
+                       for k,v in counter.most_common())
+    repeat_html="".join(f'<tr><td><a href="../person/{slug(n)}.html">{esc(n)}</a></td><td class="n">{c} days</td></tr>' for n,c in repeat) or '<tr><td>No repeat winners yet</td><td class="n">—</td></tr>'
+    stats_body=f"""<div class="masthead"><div class="brand">Stats</div><div class="tag">{len(days)} days on record.</div></div>
+<h2 class="section">Why they were famous</h2><table class="stats">{stat_rows(cat_counts)}</table>
+<h2 class="section">Positive vs negative</h2><table class="stats">{stat_rows(sent_counts)}</table>
+<h2 class="section">Repeat winners</h2><table class="stats">{repeat_html}</table>
+<h2 class="section">Records</h2><table class="stats">
+<tr><td>Longest streak — {esc(streak_name)}</td><td class="n">{best_streak} days</td></tr>
+<tr><td>Biggest spike — <a href="../day/{biggest_spike['date']}.html">{esc(biggest_spike['winner'])}</a></td><td class="n">{biggest_spike['spike']:g}&times;</td></tr>
+<tr><td>Most views — <a href="../day/{most_views['date']}.html">{esc(most_views['winner'])}</a></td><td class="n">{most_views['views']:,}</td></tr>
+</table>
+<p style="color:var(--muted);font-size:14px">Categories are a transparent heuristic, editable in data/days.json.</p>"""
+    (SITE / "stats").mkdir(exist_ok=True)
+    (SITE / "stats" / "index.html").write_text(page("Stats","/stats/",stats_body,depth=1))
+    # RSS
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    items="".join(f"""<item><title>{esc(d['winner'])} — {fmt_date(d['date'])}</title><link>{CANON}/day/{d['date']}.html</link><guid>{CANON}/day/{d['date']}.html</guid><pubDate>{format_datetime(datetime.fromisoformat(d['date']).replace(hour=14,minute=30,tzinfo=timezone.utc))}</pubDate><description>{esc(d.get('why') or d['winner']+' was the most famous person that day.')} ({esc(d.get('category') or 'Other')}, {esc(d.get('sentiment') or 'neutral')})</description></item>""" for d in reversed(days))
+    (SITE / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Yesterday</title><link>'+CANON+'</link><description>'+TAGLINE+'</description>'+items+'</channel></rss>\n')
     month_links = "".join(
         f'<li><a class="n" href="{ym}.html">'
         f'{cal.month_name[int(ym[5:7])]} {ym[:4]}</a></li>' for ym in reversed(months))
@@ -302,7 +448,7 @@ def main():
         "Archive", "/archive/",
         f'<div class="masthead"><div class="brand">Archive</div>'
         f'<div class="tag">Every day, one name.</div></div>'
-        f'<ul class="past">{month_links}</ul>', depth=1))
+        f'<ul class="past">{month_links}</ul><a class="more" href="../stats/index.html">Stats &rarr;</a> · <a class="more" href="../feed.xml">RSS</a>', depth=1))
 
     people = {p["name"] for d in days for p in d.get("top5", [])}
     people |= {d["winner"] for d in days}
@@ -310,7 +456,7 @@ def main():
         (SITE / "person" / f"{slug(name)}.html").write_text(person_page(name, days))
 
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CANON}/sitemap.xml\n")
-    urls = ["/", "/archive/"] + [f"/archive/{ym}.html" for ym in months] \
+    urls = ["/", "/archive/", "/stats/"] + [f"/archive/{ym}.html" for ym in months] \
         + [f'/day/{d["date"]}.html' for d in days] \
         + [f"/person/{slug(n)}.html" for n in sorted(people)]
     (SITE / "sitemap.xml").write_text(
