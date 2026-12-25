@@ -1,0 +1,35 @@
+name: Temp update6 deploy
+on: workflow_dispatch
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update6 over root and commit
+        run: |
+          unzip -o yesterdayfamous-update6.zip -x '.github/*'
+          rm -f yesterdayfamous-update6.zip .github/workflows/temp-update6.yml
+          test -f site/index.html
+          ls -la
+          ls site | head -50
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Update6: full-year archive + consistency redesign" || echo "nothing to commit"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
