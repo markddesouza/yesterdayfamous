@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,9 +190,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="winner"><h1>Charlize Theron</h1>
 <div class="desc">South African-American actress (born 1975)</div>
 <img class="person-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/960px-CharlizeTheron-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Charlize Theron"></div>
-<p class="bio">Charlize Theron (born 7 August 1975) is a South African and American actress and producer. One of the world&#x27;s highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to nominations for three BAFTAs and two Emmy Awards. Time named her one of the 100 most influential people in the world in 2016.</p>
-
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-04-25.html">April 25, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-04-19.html">April 19, 2026</a><span>#4 that day</span></li></ul>
+<p class="bio">Charlize Theron (born 7 August 1975) is a South African and American actress and producer. One of the world&#x27;s highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to nominations for three BAFTAs and two Emmy Awards. Time named her one of the 100 most influential people in the world in 2016. Theron rose to international prominence in the late 1990s with starring roles in the films The Devil&#x27;s Advocate (1997), Mighty Joe Young (1998), and The Cider House Rules (1999). She became the first South African to win the Academy Award for Best Actress with her portrayal of serial killer Aileen Wuornos in Monster (2003). She received further Academy Award nominations for portraying a justice-seeking sexual abuse victim in the drama North Country (2005) and Megyn Kelly in the biographical drama Bombshell (2019). She also earned praise for her performances in Jason Reitman&#x27;s films Young Adult (2011) and Tully (2018). Theron has starred in several commercially successful action films, including The Italian Job (2003), Hancock (2008), Prometheus (2012), Mad Max: Fury Road (2015), Atomic Blonde (2017), The Old Guard (2020), and The Old Guard 2 (2025) as well as three Fast &amp; Furious installments: The Fate of the Furious (2017), F9 (2021), and Fast X (2023). On television, she earned a nomination for the Primetime Emmy Award for her portrayal of Britt Ekland in the biographical film The Life and Death of Peter Sellers (2004). Since the early 2000s, Theron has produced various films with her production company Denver and Delilah Productions, many of which she also starred, including The Burning Plain (2008), Dark Places (2015), and Long Shot (2019). Theron became an American citizen in 2007, while retaining her South African citizenship.</p>
+<h2 class="section">Days they owned</h2><ul class="past"><li><span class="who" style="flex:1"><a class="d" href="../day/2020-03-07.html" style="font-size:17px;color:var(--ink)">March 7, 2020</a><div class="meta"><b>195,925</b> additional views · 17.9&times; usual</div></span><span class="chip small">Entertainment · mixed</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-04-25.html">April 25, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-04-19.html">April 19, 2026</a><span>#4 that day</span></li><li><a class="d" href="../day/2025-03-05.html">March 5, 2025</a><span>#3 that day</span></li><li><a class="d" href="../day/2020-03-07.html">March 7, 2020</a><span>#1 that day</span></li><li><a class="d" href="../day/2019-12-17.html">December 17, 2019</a><span>#4 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

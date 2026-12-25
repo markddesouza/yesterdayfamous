@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -185,8 +191,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="desc">American football player (born 1983)</div>
 <img class="person-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Rodgers_OCT2022_%28cropped%29.jpg/960px-Aaron_Rodgers_OCT2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Aaron Rodgers"></div>
 <p class="bio">Aaron Charles Rodgers (born December 2, 1983) is an American professional football quarterback. He played college football for the California Golden Bears, setting the school&#x27;s record for lowest single-season and career interception rates before being selected by the Green Bay Packers in the first round of the 2005 NFL draft. After backing up Brett Favre for the first three years of his NFL career, Rodgers became the Packers&#x27; starting quarterback in 2008.</p>
-
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-11-27.html">November 27, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-11-26.html">November 26, 2026</a><span>#2 that day</span></li><li><a class="d" href="../day/2026-11-25.html">November 25, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2026-01-13.html">January 13, 2026</a><span>#5 that day</span></li></ul>
+<h2 class="section">Days they owned</h2><ul class="past"><li><span class="who" style="flex:1"><a class="d" href="../day/2023-09-12.html" style="font-size:17px;color:var(--ink)">September 12, 2023</a><div class="meta"><b>345,482</b> additional views · 25.1&times; usual</div></span><span class="chip neg small">Sports · negative</span></li><li><span class="who" style="flex:1"><a class="d" href="../day/2015-09-29.html" style="font-size:17px;color:var(--ink)">September 29, 2015</a><div class="meta"><b>120,037</b> additional views · 17.4&times; usual</div></span><span class="chip pos small">Sports · positive</span></li><li><span class="who" style="flex:1"><a class="d" href="../day/2015-09-21.html" style="font-size:17px;color:var(--ink)">September 21, 2015</a><div class="meta"><b>173,990</b> additional views · 26.9&times; usual</div></span><span class="chip pos small">Sports · positive</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-11-27.html">November 27, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-11-26.html">November 26, 2026</a><span>#2 that day</span></li><li><a class="d" href="../day/2026-11-25.html">November 25, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2026-01-13.html">January 13, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2023-09-12.html">September 12, 2023</a><span>#1 that day</span></li><li><a class="d" href="../day/2023-01-09.html">January 9, 2023</a><span>#5 that day</span></li><li><a class="d" href="../day/2022-01-23.html">January 23, 2022</a><span>#3 that day</span></li><li><a class="d" href="../day/2021-09-27.html">September 27, 2021</a><span>#4 that day</span></li><li><a class="d" href="../day/2020-01-13.html">January 13, 2020</a><span>#2 that day</span></li><li><a class="d" href="../day/2019-09-06.html">September 6, 2019</a><span>#5 that day</span></li><li><a class="d" href="../day/2018-09-10.html">September 10, 2018</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-01-16.html">January 16, 2017</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-01-15.html">January 15, 2017</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-01-02.html">January 2, 2017</a><span>#5 that day</span></li><li><a class="d" href="../day/2016-08-02.html">August 2, 2016</a><span>#4 that day</span></li><li><a class="d" href="../day/2016-01-17.html">January 17, 2016</a><span>#2 that day</span></li><li><a class="d" href="../day/2016-01-04.html">January 4, 2016</a><span>#5 that day</span></li><li><a class="d" href="../day/2015-12-04.html">December 4, 2015</a><span>#3 that day</span></li><li><a class="d" href="../day/2015-11-27.html">November 27, 2015</a><span>#4 that day</span></li><li><a class="d" href="../day/2015-11-02.html">November 2, 2015</a><span>#5 that day</span></li><li><a class="d" href="../day/2015-09-29.html">September 29, 2015</a><span>#1 that day</span></li><li><a class="d" href="../day/2015-09-21.html">September 21, 2015</a><span>#1 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

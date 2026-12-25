@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -186,7 +192,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <img class="person-photo" src="https://upload.wikimedia.org/wikipedia/commons/5/51/Shailene_Woodley_at_82nd_Venice_International_Film_Festival-2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Shailene Woodley"></div>
 <p class="bio">Shailene Diann Woodley (born November 15, 1991) is an American actress. Known for her work on screen and stage, her accolades include a Emmy Award and a Trophée Chopard as well as nominations for two Actor Awards, a BAFTA Award, and two Golden Globes. Woodley gained acclaim for playing a rebellious daughter in the Alexander Payne dramedy The Descendants (2011), which earned her a Golden Globe Award nomination.</p>
 
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-11.html">September 11, 2026</a><span>#2 that day</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-11.html">September 11, 2026</a><span>#2 that day</span></li><li><a class="d" href="../day/2021-02-24.html">February 24, 2021</a><span>#3 that day</span></li><li><a class="d" href="../day/2021-02-23.html">February 23, 2021</a><span>#2 that day</span></li><li><a class="d" href="../day/2021-02-07.html">February 7, 2021</a><span>#3 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

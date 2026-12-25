@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -185,8 +191,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="desc">American baseball player (born 1983)</div>
 <img class="person-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Justin_Verlander_in_2016.jpg/960px-Justin_Verlander_in_2016.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Justin Verlander"></div>
 <p class="bio">Justin Brooks Verlander ( VUR-land-ər; born February 20, 1983) is an American former professional baseball pitcher. He played 21 seasons in Major League Baseball (MLB) for the Detroit Tigers, Houston Astros, New York Mets, and San Francisco Giants from 2005 to 2026. A three-time Cy Young Award winner, an American League Most Valuable Player Award recipient, and a two-time World Series champion, Verlander is considered one of the greatest pitchers in baseball history.</p>
-
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-28.html">September 28, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2026-09-27.html">September 27, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-09-26.html">September 26, 2026</a><span>#3 that day</span></li></ul>
+<h2 class="section">Days they owned</h2><ul class="past"><li><span class="who" style="flex:1"><a class="d" href="../day/2022-11-04.html" style="font-size:17px;color:var(--ink)">November 4, 2022</a><div class="meta"><b>168,557</b> additional views · 25&times; usual</div></span><span class="chip pos small">Sports · positive</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-28.html">September 28, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2026-09-27.html">September 27, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2026-09-26.html">September 26, 2026</a><span>#3 that day</span></li><li><a class="d" href="../day/2022-11-04.html">November 4, 2022</a><span>#1 that day</span></li><li><a class="d" href="../day/2022-10-29.html">October 29, 2022</a><span>#5 that day</span></li><li><a class="d" href="../day/2019-10-30.html">October 30, 2019</a><span>#4 that day</span></li><li><a class="d" href="../day/2019-10-24.html">October 24, 2019</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-11-02.html">November 2, 2017</a><span>#5 that day</span></li><li><a class="d" href="../day/2017-11-01.html">November 1, 2017</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-10-26.html">October 26, 2017</a><span>#4 that day</span></li><li><a class="d" href="../day/2017-10-21.html">October 21, 2017</a><span>#2 that day</span></li><li><a class="d" href="../day/2017-10-14.html">October 14, 2017</a><span>#3 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

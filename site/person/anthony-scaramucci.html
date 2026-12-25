@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -185,8 +191,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="desc">American financier &amp; political figure</div>
 <img class="person-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Anthony_Scaramucci_Tribeca_2026_%28cropped%29.jpg/960px-Anthony_Scaramucci_Tribeca_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anthony Scaramucci"></div>
 <p class="bio">Anthony Scaramucci ( SKARR-ə-MOO-chee; born 6 January 1964) is an American financier and broadcaster who served as the White House communications director from July 21–31, 2017. Scaramucci had worked at Goldman Sachs&#x27; investment banking, equities, and private wealth management divisions between 1989 and 1996. After leaving Goldman Sachs, he founded Oscar Capital Management, and in 2005, the investment firm SkyBridge Capital.</p>
-
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-10-16.html">October 16, 2026</a><span>#4 that day</span></li></ul>
+<h2 class="section">Days they owned</h2><ul class="past"><li><span class="who" style="flex:1"><a class="d" href="../day/2017-07-29.html" style="font-size:17px;color:var(--ink)">July 29, 2017</a><div class="meta"><b>177,843</b> additional views · 280&times; usual</div></span><span class="chip neg small">Politics · negative</span></li><li><span class="who" style="flex:1"><a class="d" href="../day/2017-07-28.html" style="font-size:17px;color:var(--ink)">July 28, 2017</a><div class="meta"><b>292,020</b> additional views · 459.1&times; usual</div></span><span class="chip neg small">Politics · negative</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-10-16.html">October 16, 2026</a><span>#4 that day</span></li><li><a class="d" href="../day/2017-08-02.html">August 2, 2017</a><span>#5 that day</span></li><li><a class="d" href="../day/2017-08-01.html">August 1, 2017</a><span>#2 that day</span></li><li><a class="d" href="../day/2017-07-31.html">July 31, 2017</a><span>#2 that day</span></li><li><a class="d" href="../day/2017-07-29.html">July 29, 2017</a><span>#1 that day</span></li><li><a class="d" href="../day/2017-07-28.html">July 28, 2017</a><span>#1 that day</span></li><li><a class="d" href="../day/2017-07-27.html">July 27, 2017</a><span>#3 that day</span></li><li><a class="d" href="../day/2017-07-24.html">July 24, 2017</a><span>#5 that day</span></li><li><a class="d" href="../day/2017-07-23.html">July 23, 2017</a><span>#5 that day</span></li><li><a class="d" href="../day/2017-07-22.html">July 22, 2017</a><span>#4 that day</span></li><li><a class="d" href="../day/2017-07-21.html">July 21, 2017</a><span>#4 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

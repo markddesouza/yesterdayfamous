@@ -62,7 +62,12 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav .prev{justify-self:start}.calnav .next{justify-self:end}
+.calnav h1{text-align:center}
+.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table.cal td .nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -159,8 +164,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  .also .who a,ul.past .n{overflow-wrap:break-word}
  .also .meta,.past .meta{overflow-wrap:break-word}
  ul.past li>.chip{margin:2px 0 2px 66px;max-width:calc(100% - 66px)}
- .calnav{flex-wrap:wrap;gap:2px 8px}
- .calnav h1{font-size:24px;flex:1;text-align:center}
+ .calnav h1{font-size:24px}
  .calnav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
  .filters>button{min-height:40px;padding:8px 20px}
  .filter-panel{padding:16px 14px;max-width:100%}
@@ -170,7 +174,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal th{font-size:9px;letter-spacing:.05em;padding:6px 0}
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
- table.cal td .nm{font-size:9px}
+ table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
+ table.cal td .nm-full{display:none}
+ table.cal td .nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,9 +190,9 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="winner"><h1>Sarvepalli Radhakrishnan</h1>
 <div class="desc">President of India from 1962 to 1967</div>
 <img class="person-photo" src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Photograph_of_Sarvepalli_Radhakrishnan_presented_to_First_Lady_Jacqueline_Kennedy_in_1962.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Sarvepalli Radhakrishnan"></div>
-<p class="bio">Sarvepalli Radhakrishnan (Telugu: [sɐɾʋeːpɐlːi ɾaːd̪ʰaːkɾuʂɳɐn] ; 5 September 1888 – 17 April 1975) was an Indian academic, philosopher and statesman who served as the Vice President of India from 1952 to 1962 and President of India from 1962 to 1967. He was the ambassador of India to the Soviet Union from 1949 to 1952. He was also the vice-chancellor of Banaras Hindu University from 1939 to 1948 and the vice-chancellor of Andhra University from 1931 to 1936.</p>
-
-<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-05.html">September 5, 2026</a><span>#5 that day</span></li></ul>
+<p class="bio">Sarvepalli Radhakrishnan (Telugu: [sɐɾʋeːpɐlːi ɾaːd̪ʰaːkɾuʂɳɐn] ; 5 September 1888 – 17 April 1975) was an Indian academic, philosopher and statesman who served as the Vice President of India from 1952 to 1962 and President of India from 1962 to 1967. He was the ambassador of India to the Soviet Union from 1949 to 1952. He was also the vice-chancellor of Banaras Hindu University from 1939 to 1948 and the vice-chancellor of Andhra University from 1931 to 1936. Radhakrishnan is considered one of the most influential and distinguished 20th century scholars of comparative religion and philosophy, he held the King George V Chair of Mental and Moral Science at the University of Calcutta from 1921 to 1932 and Spalding Chair of Eastern Religion and Ethics at University of Oxford from 1936 to 1952. Radhakrishnan&#x27;s philosophy was grounded in Advaita Vedanta, reinterpreting this tradition for a contemporary understanding. He defended Hinduism against what he called &quot;uninformed Western criticism&quot;, contributing to the formation of contemporary Hindu identity. He has been influential in shaping the understanding of Hinduism, in both India and the west, and earned a reputation as a bridge-builder between India and the West. Radhakrishnan received several high awards during his life, including a knighthood in 1931, the Bharat Ratna, India&#x27;s highest civilian award, in 1954, and honorary membership of the British Royal Order of Merit in 1963. He was also a founder of HelpAge India, a non-profit organisation for elderly underprivileged in India. Radhakrishnan believed that &quot;teachers should be the best minds in the country.&quot;</p>
+<h2 class="section">Days they owned</h2><ul class="past"><li><span class="who" style="flex:1"><a class="d" href="../day/2020-09-05.html" style="font-size:17px;color:var(--ink)">September 5, 2020</a><div class="meta"><b>190,889</b> additional views · 94.6&times; usual</div></span><span class="chip pos small">Other · positive</span></li><li><span class="who" style="flex:1"><a class="d" href="../day/2019-09-05.html" style="font-size:17px;color:var(--ink)">September 5, 2019</a><div class="meta"><b>269,315</b> additional views · 72.5&times; usual</div></span><span class="chip pos small">Other · positive</span></li></ul>
+<h2 class="section">Top-five days</h2><ul class="past"><li><a class="d" href="../day/2026-09-05.html">September 5, 2026</a><span>#5 that day</span></li><li><a class="d" href="../day/2024-09-05.html">September 5, 2024</a><span>#3 that day</span></li><li><a class="d" href="../day/2024-09-04.html">September 4, 2024</a><span>#5 that day</span></li><li><a class="d" href="../day/2023-09-05.html">September 5, 2023</a><span>#2 that day</span></li><li><a class="d" href="../day/2021-09-05.html">September 5, 2021</a><span>#2 that day</span></li><li><a class="d" href="../day/2020-09-05.html">September 5, 2020</a><span>#1 that day</span></li><li><a class="d" href="../day/2020-09-04.html">September 4, 2020</a><span>#3 that day</span></li><li><a class="d" href="../day/2019-09-05.html">September 5, 2019</a><span>#1 that day</span></li><li><a class="d" href="../day/2019-09-04.html">September 4, 2019</a><span>#2 that day</span></li><li><a class="d" href="../day/2018-09-05.html">September 5, 2018</a><span>#2 that day</span></li><li><a class="d" href="../day/2018-09-04.html">September 4, 2018</a><span>#5 that day</span></li><li><a class="d" href="../day/2017-09-05.html">September 5, 2017</a><span>#2 that day</span></li><li><a class="d" href="../day/2017-09-04.html">September 4, 2017</a><span>#3 that day</span></li><li><a class="d" href="../day/2016-09-05.html">September 5, 2016</a><span>#5 that day</span></li><li><a class="d" href="../day/2015-09-05.html">September 5, 2015</a><span>#3 that day</span></li><li><a class="d" href="../day/2015-09-04.html">September 4, 2015</a><span>#4 that day</span></li><li><a class="d" href="../day/2015-09-03.html">September 3, 2015</a><span>#5 that day</span></li></ul>
 
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>
