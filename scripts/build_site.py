@@ -120,8 +120,8 @@ footer{margin-top:56px;border-top:3px double var(--rule);padding-top:14px;
 .filters>button{font:inherit;font-size:14px;background:none;border:1px solid var(--ink);
  border-radius:999px;padding:5px 18px;cursor:pointer}
 .filters>button.on{background:var(--ink);color:var(--paper)}
-.filter-panel{position:absolute;inset:0;z-index:20;border:1px solid var(--hair);
- background:rgba(253,252,249,.98);padding:22px 24px;text-align:left;overflow:auto}
+.filter-panel{position:absolute;top:0;left:0;right:0;z-index:20;border:1px solid var(--hair);
+ background:rgba(253,252,249,.98);padding:22px 24px;text-align:left}
 .filter-panel h3{font-size:11px;text-transform:uppercase;letter-spacing:.18em;
  color:var(--muted);margin:12px 0 6px}
 .filter-panel h3:first-child{margin-top:0}
@@ -263,7 +263,8 @@ FILTER_JS = """<script>
    state.repeat=state.spike=state.big=false;
    panel.querySelectorAll('button.on').forEach(function(b){b.className='';
      b.setAttribute('aria-pressed','false');});apply();};
- var stats=document.createElement('a');stats.href='../stats/index.html';stats.textContent='Stats \u2192';
+ var stats=document.createElement('a');stats.href='../stats/index.html';
+ stats.textContent='Stats';stats.title='Stats';stats.setAttribute('aria-label','Stats');
  foot.appendChild(clear);foot.appendChild(stats);panel.appendChild(foot);
  function save(){try{sessionStorage.setItem(KEY,JSON.stringify({
    cat:[...state.cat],sent:[...state.sent],repeat:state.repeat,
@@ -493,19 +494,11 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
             else:
                 cells.append(f'<td class="nodata"><span class="num">{dnum}</span></td>')
         rows.append(f"<tr>{''.join(cells)}</tr>")
-    biggest = max(by_date.values(),
-                  key=lambda d: d["views"] - (d.get("baseline") or 0))
-    teaser = (f'<p class="stats-teaser">{len(by_date)} days judged · most additional '
-              f'views {biggest["views"] - (biggest.get("baseline") or 0):,} '
-              f'{esc(biggest["winner"])} · '
-              f'<a href="{prefix}stats/index.html">Stats &rarr;</a></p>')
     body = f"""
 <div class="calnav">{prev_link}<h1>{cal.month_name[month]} {year}</h1>{next_link}</div>
-{teaser}
 <div class="filters" id="catfilters"></div>
 <div class="cal-wrap"><table class="cal"><tr>{''.join(f'<th>{d}</th>' for d in ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])}</tr>
 {''.join(rows)}</table></div>
-<p style="color:var(--muted);font-size:14px">Each day's most famous person. Tap a day for the full ranking.{f" {sum(1 for d in by_date if d.startswith(ym))} of {cal.monthrange(year, month)[1]} days on record so far — the archive fills month by month." if sum(1 for d in by_date if d.startswith(ym)) < cal.monthrange(year, month)[1] else ""}</p>
 {FILTER_JS}
 {extra_html}
 """
