@@ -1,0 +1,41 @@
+name: Apply update12 (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip update12 over repo root
+        run: |
+          set -e
+          test -f yesterdayfamous-update12.zip
+          unzip -o yesterdayfamous-update12.zip
+          rm -f yesterdayfamous-update12.zip .github/workflows/apply-update12.yml
+          git checkout HEAD -- .github/workflows/daily.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Apply yesterdayfamous-update12.zip"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
