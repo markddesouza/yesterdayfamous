@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ray Liotta, Saturday, May 28, 2022 — Yesterday</title>
+<title>Ray Liotta, Saturday, May 28, 2022 — Fame Archive</title>
 <meta name="description" content="Ray Liotta was the most famous person on Saturday, May 28, 2022.">
-<link rel="canonical" href="https://yesterdayfamous.com/day/2022-05-28.html">
-<meta property="og:title" content="Ray Liotta, Saturday, May 28, 2022 — Yesterday">
+<link rel="canonical" href="https://markddesouza.github.io/famearchive/day/2022-05-28.html">
+<meta property="og:title" content="Ray Liotta, Saturday, May 28, 2022 — Fame Archive">
 <meta property="og:description" content="Ray Liotta was the most famous person on Saturday, May 28, 2022.">
-<meta property="og:url" content="https://yesterdayfamous.com/day/2022-05-28.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/23/Ray_Liotta_Deauville_2014_3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
+<meta property="og:url" content="https://markddesouza.github.io/famearchive/day/2022-05-28.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/23/Ray_Liotta_Deauville_2014_3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
 *{box-sizing:border-box}
@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none!important}
+ table.cal td span.nm-short{display:block!important}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,10 +191,25 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  img{max-width:100%}
 }
 </style></head><body><div class="wrap">
-<header class="top"><a class="home" href="../index.html">Yesterday</a>
-<a class="home" href="../archive/index.html">Archive</a></header>
+<header class="top"><a class="home" href="../index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
+<a class="home" href="../archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="../person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
 
-<div class="masthead"><div class="brand">Yesterday</div><div class="tag">The most famous person of the day before.</div></div>
 <div class="dateline">Saturday, May 28, 2022</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="../person/ray-liotta.html">Ray Liotta</a></h1>
@@ -200,10 +222,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="chip-row"><span class="chip neg">Death · negative</span></div>
 <p class="why">Ray Liotta, the actor known for Goodfellas and Field of Dreams, died at 67. <a href="https://apnews.com/article/ray-liotta-dead-46f9582dce224a3e51d3bba1663b3c05">source</a></p>
 
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Ray Liotta was the most famous person on Saturday, May 28, 2022. https://yesterdayfamous.com/day/2022-05-28.html");this.textContent='Copied'">Share</button></div>
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Ray Liotta was the most famous person on Saturday, May 28, 2022. https://markddesouza.github.io/famearchive/day/2022-05-28.html");this.textContent='Copied'">Share</button></div>
 </div>
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/23/Ray_Liotta_Deauville_2014_3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Ray Liotta" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ray-liotta.html">Ray Liotta</a><div class="meta"><a class="d" href="../day/2022-05-27.html">May 27, 2022</a> · <b>1,229,110</b> additional views · 519&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/23/Ray_Liotta_Deauville_2014_3.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Ray Liotta" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ray-liotta.html">Ray Liotta</a><div class="meta"><a class="d" href="../day/2022-05-26.html">May 26, 2022</a> · <b>1,975,853</b> additional views · 857.8&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Karan_Johar_at_2025_Cannes_Homebound_Photocall_2_%28cropped%29.jpg/960px-Karan_Johar_at_2025_Cannes_Homebound_Photocall_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Karan Johar" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/karan-johar.html">Karan Johar</a><div class="meta"><a class="d" href="../day/2022-05-25.html">May 25, 2022</a> · <b>1,699,336</b> additional views · 580.3&times; usual</div></span><span class="chip pos">Entertainment · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Travis_Barker_2019_by_Glenn_Francis_%28tighter_portrait_crop%29.jpg/960px-Travis_Barker_2019_by_Glenn_Francis_%28tighter_portrait_crop%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Travis Barker" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/travis-barker.html">Travis Barker</a><div class="meta"><a class="d" href="../day/2022-05-24.html">May 24, 2022</a> · <b>93,444</b> additional views · 5.3&times; usual</div></span><span class="chip pos">Entertainment · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Anthony_Albanese_portrait_%28re-crop%29.jpg/960px-Anthony_Albanese_portrait_%28re-crop%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anthony Albanese" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/anthony-albanese.html">Anthony Albanese</a><div class="meta"><a class="d" href="../day/2022-05-23.html">May 23, 2022</a> · <b>171,430</b> additional views · 30&times; usual</div></span><span class="chip pos">Politics · positive</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Carlo_Ancelotti_Brazil_V_Morocco_13_June_2026-47.jpg/960px-Carlo_Ancelotti_Brazil_V_Morocco_13_June_2026-47.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Carlo Ancelotti" loading="lazy"><span class="who"><a href="../person/carlo-ancelotti.html">Carlo Ancelotti</a><div class="meta">281,581 views · 26.6&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/74/Darvin_Ham_White_House_2021.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Darvin Ham" loading="lazy"><span class="who"><a href="../person/darvin-ham.html">Darvin Ham</a><div class="meta">202,115 views · 205.6&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg/960px-Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Thibaut Courtois" loading="lazy"><span class="who"><a href="../person/thibaut-courtois.html">Thibaut Courtois</a><div class="meta">176,827 views · 71.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/2/22/Val_Kilmer_Cannes.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Val Kilmer" loading="lazy"><span class="who"><a href="../person/val-kilmer.html">Val Kilmer</a><div class="meta">195,788 views · 8.4&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
+<footer>Fame Archive</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

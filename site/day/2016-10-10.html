@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Billy Bush, Monday, October 10, 2016 — Yesterday</title>
+<title>Billy Bush, Monday, October 10, 2016 — Fame Archive</title>
 <meta name="description" content="Billy Bush was the most famous person on Monday, October 10, 2016.">
-<link rel="canonical" href="https://yesterdayfamous.com/day/2016-10-10.html">
-<meta property="og:title" content="Billy Bush, Monday, October 10, 2016 — Yesterday">
+<link rel="canonical" href="https://markddesouza.github.io/famearchive/day/2016-10-10.html">
+<meta property="og:title" content="Billy Bush, Monday, October 10, 2016 — Fame Archive">
 <meta property="og:description" content="Billy Bush was the most famous person on Monday, October 10, 2016.">
-<meta property="og:url" content="https://yesterdayfamous.com/day/2016-10-10.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/ac/William_hall_bush_2006.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
+<meta property="og:url" content="https://markddesouza.github.io/famearchive/day/2016-10-10.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/ac/William_hall_bush_2006.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
 *{box-sizing:border-box}
@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none!important}
+ table.cal td span.nm-short{display:block!important}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,10 +191,25 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  img{max-width:100%}
 }
 </style></head><body><div class="wrap">
-<header class="top"><a class="home" href="../index.html">Yesterday</a>
-<a class="home" href="../archive/index.html">Archive</a></header>
+<header class="top"><a class="home" href="../index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
+<a class="home" href="../archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="../person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
 
-<div class="masthead"><div class="brand">Yesterday</div><div class="tag">The most famous person of the day before.</div></div>
 <div class="dateline">Monday, October 10, 2016</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="../person/billy-bush.html">Billy Bush</a></h1>
@@ -200,10 +222,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="chip-row"><span class="chip neg">Politics · negative</span></div>
 <p class="why">A published recording of Donald Trump making lewd remarks in a conversation with Billy Bush drew wide coverage. <a href="https://apnews.com/arts-and-entertainment-events-united-states-presidential-election-television-5906910b70224c62b8013100d8749d3e">source</a></p>
 
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Billy Bush was the most famous person on Monday, October 10, 2016. https://yesterdayfamous.com/day/2016-10-10.html");this.textContent='Copied'">Share</button></div>
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Billy Bush was the most famous person on Monday, October 10, 2016. https://markddesouza.github.io/famearchive/day/2016-10-10.html");this.textContent='Copied'">Share</button></div>
 </div>
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/William_hall_bush_2006.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Billy Bush" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/billy-bush.html">Billy Bush</a><div class="meta"><a class="d" href="../day/2016-10-09.html">Oct 9, 2016</a> · <b>253,958</b> additional views · 117&times; usual</div></span><span class="chip neg">Politics · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/William_hall_bush_2006.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Billy Bush" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/billy-bush.html">Billy Bush</a><div class="meta"><a class="d" href="../day/2016-10-08.html">Oct 8, 2016</a> · <b>486,996</b> additional views · 223.4&times; usual</div></span><span class="chip neg">Politics · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/William_hall_bush_2006.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Billy Bush" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/billy-bush.html">Billy Bush</a><div class="meta"><a class="d" href="../day/2016-10-07.html">Oct 7, 2016</a> · <b>88,406</b> additional views · 41.4&times; usual</div></span><span class="chip neg">Politics · negative</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Madison_Bumgarner_on_September_3%2C_2013.jpg/960px-Madison_Bumgarner_on_September_3%2C_2013.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Madison Bumgarner" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/madison-bumgarner.html">Madison Bumgarner</a><div class="meta"><a class="d" href="../day/2016-10-06.html">Oct 6, 2016</a> · <b>132,051</b> additional views · 192.4&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mike_Pence_official_Vice_Presidential_portrait_%283x4_cropped%29.jpg/960px-Mike_Pence_official_Vice_Presidential_portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Mike Pence" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/mike-pence.html">Mike Pence</a><div class="meta"><a class="d" href="../day/2016-10-05.html">Oct 5, 2016</a> · <b>335,668</b> additional views · 55.6&times; usual</div></span><span class="chip">Politics · mixed</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Donald Trump" loading="lazy"><span class="who"><a href="../person/donald-trump.html">Donald Trump</a><div class="meta">483,248 views · 4.9&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg/960px-Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Anderson Cooper" loading="lazy"><span class="who"><a href="../person/anderson-cooper.html">Anderson Cooper</a><div class="meta">280,660 views · 58.6&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26%2C_2023_in_Washington%2C_D.C._14_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Hillary Clinton" loading="lazy"><span class="who"><a href="../person/hillary-clinton.html">Hillary Clinton</a><div class="meta">331,364 views · 5.8&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/960px-Bill_Clinton.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Bill Clinton" loading="lazy"><span class="who"><a href="../person/bill-clinton.html">Bill Clinton</a><div class="meta">202,600 views · 8.1&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
+<footer>Fame Archive</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

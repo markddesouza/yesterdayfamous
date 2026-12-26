@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scott Mills, Monday, March 30, 2026 — Yesterday</title>
+<title>Scott Mills, Monday, March 30, 2026 — Fame Archive</title>
 <meta name="description" content="Scott Mills was the most famous person on Monday, March 30, 2026.">
-<link rel="canonical" href="https://yesterdayfamous.com/day/2026-03-30.html">
-<meta property="og:title" content="Scott Mills, Monday, March 30, 2026 — Yesterday">
+<link rel="canonical" href="https://markddesouza.github.io/famearchive/day/2026-03-30.html">
+<meta property="og:title" content="Scott Mills, Monday, March 30, 2026 — Fame Archive">
 <meta property="og:description" content="Scott Mills was the most famous person on Monday, March 30, 2026.">
-<meta property="og:url" content="https://yesterdayfamous.com/day/2026-03-30.html"><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Scott_Mills_2024_%28cropped%29.jpg/960px-Scott_Mills_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail">
+<meta property="og:url" content="https://markddesouza.github.io/famearchive/day/2026-03-30.html"><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Scott_Mills_2024_%28cropped%29.jpg/960px-Scott_Mills_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
 *{box-sizing:border-box}
@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none!important}
+ table.cal td span.nm-short{display:block!important}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,10 +191,25 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  img{max-width:100%}
 }
 </style></head><body><div class="wrap">
-<header class="top"><a class="home" href="../index.html">Yesterday</a>
-<a class="home" href="../archive/index.html">Archive</a></header>
+<header class="top"><a class="home" href="../index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
+<a class="home" href="../archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="../person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
 
-<div class="masthead"><div class="brand">Yesterday</div><div class="tag">The most famous person of the day before.</div></div>
 <div class="dateline">Monday, March 30, 2026</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="../person/scott-mills.html">Scott Mills</a></h1>
@@ -200,10 +222,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="chip-row"><span class="chip neg">Entertainment · negative</span></div>
 <p class="why">The BBC said it had dismissed Radio 2 presenter Scott Mills following allegations about a past relationship. <a href="https://www.bbc.com/news/articles/ckge1yn50y8o">source</a></p>
 
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Scott Mills was the most famous person on Monday, March 30, 2026. https://yesterdayfamous.com/day/2026-03-30.html");this.textContent='Copied'">Share</button></div>
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Scott Mills was the most famous person on Monday, March 30, 2026. https://markddesouza.github.io/famearchive/day/2026-03-30.html");this.textContent='Copied'">Share</button></div>
 </div>
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/4/42/Avi_Lewis_September_2025_Ottawa.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Avi Lewis" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/avi-lewis.html">Avi Lewis</a><div class="meta"><a class="d" href="../day/2026-03-29.html">Mar 29, 2026</a> · <b>140,621</b> additional views · 97.9&times; usual</div></span><span class="chip pos">Politics · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Tiger Woods" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/tiger-woods.html">Tiger Woods</a><div class="meta"><a class="d" href="../day/2026-03-28.html">Mar 28, 2026</a> · <b>211,053</b> additional views · 36.7&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Tiger Woods" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/tiger-woods.html">Tiger Woods</a><div class="meta"><a class="d" href="../day/2026-03-27.html">Mar 27, 2026</a> · <b>134,234</b> additional views · 23.7&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/b4/GV_Prakash_Kumar_at_Komban_Success_Meet.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="G. V. Prakash Kumar" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/g-v-prakash-kumar.html">G. V. Prakash Kumar</a><div class="meta"><a class="d" href="../day/2026-03-26.html">Mar 26, 2026</a> · <b>74,680</b> additional views · 56.6&times; usual</div></span><span class="chip pos">Entertainment · positive</span></li><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Huw_Edwards_%28James_Tamim_crop%29.jpg/960px-Huw_Edwards_%28James_Tamim_crop%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Huw Edwards" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/huw-edwards.html">Huw Edwards</a><div class="meta"><a class="d" href="../day/2026-03-25.html">Mar 25, 2026</a> · <b>105,847</b> additional views · 30.8&times; usual</div></span><span class="chip neg">Entertainment · negative</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/72/HurleyWH2024.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Dan Hurley" loading="lazy"><span class="who"><a href="../person/dan-hurley.html">Dan Hurley</a><div class="meta">120,032 views · 31&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/03/Vanessa_Trump_%281%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Vanessa Trump" loading="lazy"><span class="who"><a href="../person/vanessa-trump.html">Vanessa Trump</a><div class="meta">120,957 views · 22.9&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Braylon_Mullins.jpg/960px-Braylon_Mullins.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Braylon Mullins" loading="lazy"><span class="who"><a href="../person/braylon-mullins.html">Braylon Mullins</a><div class="meta">114,388 views · 409.3&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/4/42/Avi_Lewis_September_2025_Ottawa.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Avi Lewis" loading="lazy"><span class="who"><a href="../person/avi-lewis.html">Avi Lewis</a><div class="meta">96,110 views · 64.8&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
+<footer>Fame Archive</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

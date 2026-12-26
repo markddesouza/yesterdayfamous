@@ -395257,5 +395257,88 @@
   "seed": false,
   "category": "Death",
   "sentiment": "negative"
+ },
+ {
+  "date": "2026-12-25",
+  "winner": "Clint Eastwood",
+  "title": "Clint_Eastwood",
+  "views": 386300,
+  "baseline": 12548,
+  "spike": 30.8,
+  "why": "",
+  "why_source": "",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": "American actor and filmmaker (1930–2026)",
+  "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero police officer Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. Th",
+  "top5": [
+   {
+    "title": "Clint_Eastwood",
+    "name": "Clint Eastwood",
+    "views": 386300,
+    "baseline": 12548,
+    "spike": 30.8,
+    "extra_views": 373752,
+    "description": "American actor and filmmaker (1930–2026)",
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s, and as antihero police officer Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. Th",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gdelt_mentions": 8
+   },
+   {
+    "title": "Cédric_Doumbé",
+    "name": "Cédric Doumbé",
+    "views": 308034,
+    "baseline": 1699,
+    "spike": 181.3,
+    "extra_views": 306335,
+    "description": "French mixed martial artist and kickboxer (born 1992)",
+    "extract": "Cédric Doumbé is a Cameroonian-French professional mixed martial artist, boxer, and former kickboxer, currently fighting in the Welterweight division of the Professional Fighters League (PFL).",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cedric-Doumbe-2017.jpg/330px-Cedric-Doumbe-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Cedric-Doumbe-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Jake_Paul",
+    "name": "Jake Paul",
+    "views": 152434,
+    "baseline": 3796,
+    "spike": 40.2,
+    "extra_views": 148638,
+    "description": "American influencer and professional boxer (born 1997)",
+    "extract": "Jake Joseph Paul is an American professional boxer, influencer, and former actor. He began his career posting videos on Vine in September 2013 and had amassed 5.3 million followers and 2 billion views before the app was discontinued. He launched his YouTube channel, Jake Paul, in May 2014, dedicated to vlogs and was ranked by Forbes as one of the highest-paid YouTube creators of the 2010s and 2020",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg/330px-Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jake_Paul_March_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "George_Michael",
+    "name": "George Michael",
+    "views": 160512,
+    "baseline": 24034,
+    "spike": 6.7,
+    "extra_views": 136478,
+    "description": "English singer-songwriter (1963–2016)",
+    "extract": "Georgios Kyriacos Panayiotou, known professionally as George Michael, was an English singer, songwriter, and record producer. Regarded as a pop culture icon, he is one of the best-selling recording artists of all time. Michael has been widely recognised as a creative force in songwriting, vocal performance, and visual presentation. He was inducted into the Rock and Roll Hall of Fame in 2023. The R",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/330px-George_Michael.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/George_Michael.jpeg/3840px-George_Michael.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Macaulay_Culkin",
+    "name": "Macaulay Culkin",
+    "views": 145412,
+    "baseline": 34936,
+    "spike": 4.2,
+    "extra_views": 110476,
+    "description": "American actor and musician (born 1980)",
+    "extract": "Macaulay Macaulay Culkin Culkin is an American actor and musician. Considered one of the most successful child actors of the 1990s, Culkin has received several accolades including a Golden Globe Award nomination. In 2005, he was ranked second on VH1's list of the \"100 Greatest Kid-Stars\". In 2023, he received a star on the Hollywood Walk of Fame.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg/330px-Macaulay_Culkin_-_Home_Alone_35th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   }
+  ],
+  "sources": [
+   "wikipedia-pageviews",
+   "gdelt"
+  ],
+  "seed": false,
+  "category": "Death",
+  "sentiment": "negative"
  }
 ]

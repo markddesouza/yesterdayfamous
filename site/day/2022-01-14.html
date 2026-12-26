@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andrew Mountbatten-Windsor, Friday, January 14, 2022 — Yesterday</title>
+<title>Andrew Mountbatten-Windsor, Friday, January 14, 2022 — Fame Archive</title>
 <meta name="description" content="Andrew Mountbatten-Windsor was the most famous person on Friday, January 14, 2022.">
-<link rel="canonical" href="https://yesterdayfamous.com/day/2022-01-14.html">
-<meta property="og:title" content="Andrew Mountbatten-Windsor, Friday, January 14, 2022 — Yesterday">
+<link rel="canonical" href="https://markddesouza.github.io/famearchive/day/2022-01-14.html">
+<meta property="og:title" content="Andrew Mountbatten-Windsor, Friday, January 14, 2022 — Fame Archive">
 <meta property="og:description" content="Andrew Mountbatten-Windsor was the most famous person on Friday, January 14, 2022.">
-<meta property="og:url" content="https://yesterdayfamous.com/day/2022-01-14.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/24/The_Duke_of_York_in_Belfast_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
+<meta property="og:url" content="https://markddesouza.github.io/famearchive/day/2022-01-14.html"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/2/24/The_Duke_of_York_in_Belfast_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
 *{box-sizing:border-box}
@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none!important}
+ table.cal td span.nm-short{display:block!important}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -184,10 +191,25 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  img{max-width:100%}
 }
 </style></head><body><div class="wrap">
-<header class="top"><a class="home" href="../index.html">Yesterday</a>
-<a class="home" href="../archive/index.html">Archive</a></header>
+<header class="top"><a class="home" href="../index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
+<a class="home" href="../archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="../person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
 
-<div class="masthead"><div class="brand">Yesterday</div><div class="tag">The most famous person of the day before.</div></div>
 <div class="dateline">Friday, January 14, 2022</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="../person/andrew-mountbatten-windsor.html">Andrew Mountbatten-Windsor</a></h1>
@@ -200,10 +222,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 <div class="chip-row"><span class="chip neg">Other · negative</span></div>
 <p class="why">Buckingham Palace announced that Prince Andrew&#x27;s military affiliations and royal patronages had been returned to the Queen. <a href="https://www.royal.uk/statement-buckingham-palace-regarding-duke-york">source</a></p>
 
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Andrew Mountbatten-Windsor was the most famous person on Friday, January 14, 2022. https://yesterdayfamous.com/day/2022-01-14.html");this.textContent='Copied'">Share</button></div>
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Andrew Mountbatten-Windsor was the most famous person on Friday, January 14, 2022. https://markddesouza.github.io/famearchive/day/2022-01-14.html");this.textContent='Copied'">Share</button></div>
 </div>
 <h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ronnie_Spector_1971_BW.jpg/960px-Ronnie_Spector_1971_BW.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ronnie Spector" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/ronnie-spector.html">Ronnie Spector</a><div class="meta"><a class="d" href="../day/2022-01-13.html">Jan 13, 2022</a> · <b>464,144</b> additional views · 319.1&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bob_Saget_cropped.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Bob Saget" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/bob-saget.html">Bob Saget</a><div class="meta"><a class="d" href="../day/2022-01-12.html">Jan 12, 2022</a> · <b>304,884</b> additional views · 223.5&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bob_Saget_cropped.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Bob Saget" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/bob-saget.html">Bob Saget</a><div class="meta"><a class="d" href="../day/2022-01-11.html">Jan 11, 2022</a> · <b>717,571</b> additional views · 526.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bob_Saget_cropped.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Bob Saget" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/bob-saget.html">Bob Saget</a><div class="meta"><a class="d" href="../day/2022-01-10.html">Jan 10, 2022</a> · <b>4,105,302</b> additional views · 3046.5&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/02/Savitribai_Phule_with_Fatima_Sheikh.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Fatima Sheikh" loading="lazy"><span class="who" style="flex:1"><a class="n" href="../person/fatima-sheikh.html">Fatima Sheikh</a><div class="meta"><a class="d" href="../day/2022-01-09.html">Jan 9, 2022</a> · <b>278,035</b> additional views · 3454.8&times; usual</div></span><span class="chip pos">Other · positive</span></li></ul><a class="more" href="../archive/index.html">See the full archive calendar &rarr;</a>
 <h2 class="section">Also that day</h2><ol class="also compact"><li><span class="rank">2</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Bob_Saget_cropped.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Bob Saget" loading="lazy"><span class="who"><a href="../person/bob-saget.html">Bob Saget</a><div class="meta">169,920 views · 123&times; usual</div></span></li><li><span class="rank">3</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ronnie_Spector_1971_BW.jpg/960px-Ronnie_Spector_1971_BW.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Ronnie Spector" loading="lazy"><span class="who"><a href="../person/ronnie-spector.html">Ronnie Spector</a><div class="meta">140,000 views · 96&times; usual</div></span></li><li><span class="rank">4</span><img class="thumb" src="https://upload.wikimedia.org/wikipedia/en/0/03/Rosalino_Chalino_S%C3%A1nchez_F%C3%A9lix.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Chalino Sánchez" loading="lazy"><span class="who"><a href="../person/chalino-sanchez.html">Chalino Sánchez</a><div class="meta">123,536 views · 70&times; usual</div></span></li><li><span class="rank">5</span><img class="thumb" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Julia_Fox_at_the_2026_New_York_Film_Festival_01_%28cropped%29.jpg/960px-Julia_Fox_at_the_2026_New_York_Film_Festival_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Julia Fox" loading="lazy"><span class="who"><a href="../person/julia-fox.html">Julia Fox</a><div class="meta">107,958 views · 57.2&times; usual</div></span></li></ol>
 
-<footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
+<footer>Fame Archive</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://yesterdayfamous.com/sitemap.xml
+Sitemap: https://markddesouza.github.io/famearchive/sitemap.xml
