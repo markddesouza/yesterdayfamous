@@ -220,7 +220,13 @@ def clean_extract(text):
     for part in parts:
         if re.search(r'[.!?]["”)]?$',part.strip()): out.append(part.strip())
         else: break
-    return " ".join(out) if out else text
+    full=" ".join(out) if out else text
+    if len(full)<=600: return full
+    kept=[]
+    for part in out:
+        if kept and len(" ".join(kept+[part]))>600: break
+        kept.append(part)
+    return " ".join(kept) if kept else full
 
 
 def slug(name):
@@ -311,7 +317,7 @@ FILTER_JS = """<script>
        }else{ state[it.value]=!state[it.value]; now=state[it.value]; }
        b.className=now?'on':'';b.setAttribute('aria-pressed',now);apply();};
      panel.appendChild(b);});}
- group('Genre',cats.map(function(c){return{label:c,value:c};}),'cat');
+ group('Genre',cats.filter(function(c){return c!=='Other'}).map(function(c){return{label:c,value:c};}),'cat');
  group('Sentiment',sents.map(function(c){return{label:c.charAt(0).toUpperCase()+c.slice(1),value:c};}),'sent');
  group('Extras',[{label:'Repeat winners',value:'repeat'},
    {label:'100\u00d7+ spike',value:'spike'},
