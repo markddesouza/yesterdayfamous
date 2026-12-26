@@ -17,27 +17,6 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
 SITE = ROOT / "site"
 CANON = "https://yesterdayfamous.com"
-# Bootstrap: if archive data arrived as base64 parts, decode it first.
-import base64 as _b64, gzip as _gz, glob as _glob
-_parts=sorted(_glob.glob(str(ROOT/"data"/"days.json.gz.b64.part*")))
-if _parts:
-    # Only decode when days.json is not already the full archive. The daily
-    # workflow commits data/days.json + site/ but not the part deletions, so
-    # the parts stay in the repo; without this guard the next run would
-    # re-decode them and overwrite days added since the archive was pushed.
-    _need=True
-    try:
-        import json as _json
-        _existing=_json.loads((ROOT/"data"/"days.json").read_text())
-        if isinstance(_existing,list) and len(_existing)>=4000:
-            _need=False
-    except Exception:
-        pass
-    if _need:
-        _raw=b"".join(open(x,"rb").read() for x in _parts)
-        (ROOT/"data"/"days.json").write_bytes(_gz.decompress(_b64.b64decode(_raw)))
-        for x in _parts: __import__("os").remove(x)
-
 BRAND = "Yesterday"
 TAGLINE = "The most famous person of the day before."
 
@@ -101,7 +80,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -209,8 +188,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none}
+ table.cal td span.nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
