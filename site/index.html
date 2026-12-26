@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clint Eastwood, Thursday, December 24, 2026 — Yesterday</title>
-<meta name="description" content="Clint Eastwood was the most famous person on Thursday, December 24, 2026.">
+<title>Clint Eastwood, Wednesday, December 23, 2026 — Yesterday</title>
+<meta name="description" content="Clint Eastwood was the most famous person on Wednesday, December 23, 2026.">
 <link rel="canonical" href="https://yesterdayfamous.com/">
-<meta property="og:title" content="Clint Eastwood, Thursday, December 24, 2026 — Yesterday">
-<meta property="og:description" content="Clint Eastwood was the most famous person on Thursday, December 24, 2026.">
+<meta property="og:title" content="Clint Eastwood, Wednesday, December 23, 2026 — Yesterday">
+<meta property="og:description" content="Clint Eastwood was the most famous person on Wednesday, December 23, 2026.">
 <meta property="og:url" content="https://yesterdayfamous.com/"><meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none}
+ table.cal td span.nm-short{display:block}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -185,20 +192,36 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 }
 </style></head><body><div class="wrap">
 <header class="top"><a class="home" href="index.html">Yesterday</a>
-<a class="home" href="archive/index.html">Archive</a></header>
+<a class="home" href="archive/index.html">Archive</a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
 
 <div class="masthead"><div class="brand">Yesterday</div><div class="tag">The most famous person of the day before.</div></div>
-<div class="dateline">Thursday, December 24, 2026</div>
+<div class="dateline">Wednesday, December 23, 2026</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="person/clint-eastwood.html">Clint Eastwood</a></h1>
 <div class="desc">American actor and filmmaker (1930–2026)</div>
 <img class="hero" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Clint Eastwood">
-<p class="stats"><b>879,862</b> additional Wikipedia views · usually <b>12,358</b></p>
-<div class="peak" aria-label="72.2 times their usual day">
-<div class="mult">72.2&times;</div>
+<p class="stats"><b>4,132,540</b> additional Wikipedia views · usually <b>12,358</b></p>
+<div class="peak" aria-label="335.4 times their usual day">
+<div class="mult">335.4&times;</div>
 <div class="mult-lab">their usual day</div></div>
 <div class="chip-row"><span class="chip neg">Death · negative</span></div>
-
+<p class="why">Clint Eastwood died on December 22 at age 96. <a href="https://en.wikipedia.org/wiki/Clint_Eastwood">source</a></p>
 <div class="countdown"><button id="ontrack-btn" title="Who is on track?">Next verdict in <b id="cd">--:--:--</b></button><div id="ontrack"></div></div>
 <script>
 (function(){
@@ -255,10 +278,10 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 })();
 </script>
 
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Clint Eastwood was the most famous person on Thursday, December 24, 2026. https://yesterdayfamous.com/day/2026-12-24.html");this.textContent='Copied'">Share</button></div>
+<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText("Clint Eastwood was the most famous person on Wednesday, December 23, 2026. https://yesterdayfamous.com/day/2026-12-23.html");this.textContent='Copied'">Share</button></div>
 </div>
-<h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Clint Eastwood" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/clint-eastwood.html">Clint Eastwood</a><div class="meta"><a class="d" href="day/2026-12-23.html">Dec 23, 2026</a> · <b>4,132,540</b> additional views · 335.4&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Tommy DeVito" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/tommy-devito.html">Tommy DeVito</a><div class="meta"><a class="d" href="day/2026-12-22.html">Dec 22, 2026</a> · <b>238,633</b> additional views · 92.1&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Frankie Valli" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/frankie-valli.html">Frankie Valli</a><div class="meta"><a class="d" href="day/2026-12-21.html">Dec 21, 2026</a> · <b>631,394</b> additional views · 260&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Antti Niemi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/antti-niemi.html">Antti Niemi</a><div class="meta"><a class="d" href="day/2026-12-20.html">Dec 20, 2026</a> · <b>159,225</b> additional views · 3703.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Luigi Mangione" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/luigi-mangione.html">Luigi Mangione</a><div class="meta"><a class="d" href="day/2026-12-19.html">Dec 19, 2026</a> · <b>142,554</b> additional views · 33.4&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li></ul><a class="more" href="archive/index.html">See the full archive calendar &rarr;</a>
+<h2 class="section">Past five days</h2><ul class="past"><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Tommy DeVito" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/tommy-devito.html">Tommy DeVito</a><div class="meta"><a class="d" href="day/2026-12-22.html">Dec 22, 2026</a> · <b>238,633</b> additional views · 92.1&times; usual</div></span><span class="chip pos">Sports · positive</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29_%28fxd%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Frankie Valli" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/frankie-valli.html">Frankie Valli</a><div class="meta"><a class="d" href="day/2026-12-21.html">Dec 21, 2026</a> · <b>631,394</b> additional views · 260&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/6/63/Antti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Antti Niemi" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/antti-niemi.html">Antti Niemi</a><div class="meta"><a class="d" href="day/2026-12-20.html">Dec 20, 2026</a> · <b>159,225</b> additional views · 3703.9&times; usual</div></span><span class="chip neg">Death · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Luigi Mangione" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/luigi-mangione.html">Luigi Mangione</a><div class="meta"><a class="d" href="day/2026-12-19.html">Dec 19, 2026</a> · <b>142,554</b> additional views · 33.4&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li><li><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled" alt="Luigi Mangione" loading="lazy"><span class="who" style="flex:1"><a class="n" href="person/luigi-mangione.html">Luigi Mangione</a><div class="meta"><a class="d" href="day/2026-12-18.html">Dec 18, 2026</a> · <b>111,522</b> additional views · 26.4&times; usual</div></span><span class="chip neg">Crime &amp; courts · negative</span></li></ul><a class="more" href="archive/index.html">See the full archive calendar &rarr;</a>
 
-<p style="text-align:center"><a href="day/2025-12-24.html">On this day in 2025: Tylor Chase</a></p>
+<p style="text-align:center"><a href="day/2025-12-23.html">On this day in 2025: Philip Rivers</a></p>
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

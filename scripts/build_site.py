@@ -31,6 +31,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -431,7 +438,23 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <meta property="og:url" content="{CANON}{canonical_path}">{og}
 <style>{CSS}</style></head><body><div class="wrap">
 <header class="top"><a class="home" href="{prefix}index.html">Yesterday</a>
-<a class="home" href="{prefix}archive/index.html">Archive</a></header>
+<a class="home" href="{prefix}archive/index.html">Archive</a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){{var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){{return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}}
+function load(){{if(idx)return;fetch('{prefix}search-index.json').then(function(r){{return r.json()}}).then(function(d){{idx=d;render()}})}}
+function render(){{var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){{box.style.display='none';return}}
+var hits=idx.filter(function(p){{return norm(p[0]).indexOf(q)>=0}}).sort(function(a,b){{return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}}).slice(0,8);
+if(!hits.length){{box.style.display='none';return}}
+box.innerHTML=hits.map(function(p){{return '<a href="{prefix}person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}}).join('');
+box.style.display='block'}}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){{load();render()}});
+inp.addEventListener('keydown',function(e){{var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){{e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){{a.classList.toggle('sel',i===sel)}})}}
+else if(e.key==='Enter'){{location.href=links[Math.max(sel,0)].href}}
+else if(e.key==='Escape'){{box.style.display='none';inp.blur()}}}});
+document.addEventListener('click',function(e){{if(!e.target.closest('.searchbox'))box.style.display='none'}});}})();</script>
 {body}
 <footer>{BRAND} — {TAGLINE}</footer>{clear_js}
 </div></body></html>
@@ -714,6 +737,12 @@ def main():
     people |= {d["winner"] for d in days}
     for name in people:
         (SITE / "person" / f"{slug(name)}.html").write_text(person_page(name, days))
+    wins = {}
+    for d in days:
+        wins[d["winner"]] = wins.get(d["winner"], 0) + 1
+    (SITE / "search-index.json").write_text(json.dumps(
+        [[n, slug(n), wins.get(n, 0)] for n in sorted(people)],
+        ensure_ascii=False, separators=(",", ":")))
 
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {CANON}/sitemap.xml\n")
     urls = ["/", "/archive/", "/stats/"] + [f"/archive/{ym}.html" for ym in months] \
