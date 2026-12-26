@@ -1,11 +1,11 @@
-# Yesterday
+# Fame Archive
 
 **The most famous person of the day before.** A daily broadsheet: one name,
 face-cropped photo, Wikipedia views + spike over their usual day, a one-line
 sourced "why", the top 5, a calendar archive, and a page per person.
 
-Brand: **Yesterday**. Future domain: `yesterdayfamous.com` (canonical URLs
-already point there). Launch free on `yesterdayfamous.pages.dev`, swap the
+Brand: **Fame Archive**. Future domain: `famearchive.io` (canonical URLs
+already point there). Launch free on `markddesouza.github.io/famearchive`, swap the
 domain later with no rebuild.
 
 ## How it works
@@ -32,28 +32,28 @@ drops into the same JSON format.
 
 ## Deploy (free, ~15 minutes)
 
-1. Create a GitHub repo (e.g. `yesterdayfamous`) and push this folder to it.
+1. Create a GitHub repo (e.g. `famearchive`) and push this folder to it.
 2. In the repo: **Settings → Actions → General → Workflow permissions →
    Read and write** (lets the daily job commit).
 3. Create a free Cloudflare account → **Workers & Pages → Create → Pages →
    Connect to Git** → pick the repo.
 4. Pages build settings: **Build command: (leave empty)**,
    **Build output directory: `site`**. Deploy.
-5. Your site is live at **https://yesterdayfamous.pages.dev**
+5. Your site is live at **https://markddesouza.github.io/famearchive**
    (if that subdomain is taken, Cloudflare offers a variant — rename the
-   Pages project to `yesterdayfamous` to claim it).
-6. Optional test: repo **Actions tab → Daily Yesterday → Run workflow** to
+   Pages project to `famearchive` to claim it).
+6. Optional test: repo **Actions tab → Daily Fame Archive → Run workflow** to
    compute a day on demand.
 
 ## Later: the .com (~$10/year, the only cost)
 
 1. Cloudflare dashboard → **Domain Registration → Register** →
-   `yesterdayfamous.com` (wholesale price, no upsells).
+   `famearchive.io` (wholesale price, no upsells).
 2. Pages project → **Custom domains → Set up a domain** →
-   `yesterdayfamous.com` (and `www`). SSL is automatic.
-3. Add a redirect from `yesterdayfamous.pages.dev` to the .com
+   `famearchive.io` (and `www`). SSL is automatic.
+3. Add a redirect from `markddesouza.github.io/famearchive` to the .com
    (Pages project settings / a Bulk Redirect rule) so old links keep working.
-4. Done — canonical URLs already say `https://yesterdayfamous.com`, so
+4. Done — canonical URLs already say `https://famearchive.io`, so
    search engines need no re-indexing and nothing is rebuilt.
 
 ## Local use

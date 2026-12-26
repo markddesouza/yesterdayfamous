@@ -22,27 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
-import base64 as _b64, gzip as _gz, glob as _glob
-_parts=sorted(_glob.glob(str(ROOT/"data"/"days.json.gz.b64.part*")))
-if _parts:
-    # Only decode when days.json is not already the full archive. The daily
-    # workflow commits data/days.json + site/ but not the part deletions, so
-    # the parts stay in the repo; without this guard the next run would
-    # re-decode them and overwrite days added since the archive was pushed.
-    _need=True
-    try:
-        import json as _json
-        _existing=_json.loads((ROOT/"data"/"days.json").read_text())
-        if isinstance(_existing,list) and len(_existing)>=4000:
-            _need=False
-    except Exception:
-        pass
-    if _need:
-        _raw=b"".join(open(x,"rb").read() for x in _parts)
-        (ROOT/"data"/"days.json").write_bytes(_gz.decompress(_b64.b64decode(_raw)))
-        for x in _parts: __import__("os").remove(x)
-
-UA = "YesterdayFamous/0.1 (https://yesterdayfamous.com; daily fame archive)"
+UA = "FameArchive/0.1 (https://markddesouza.github.io/famearchive; daily fame archive)"
 SKIP_PREFIXES = ("Special:", "Wikipedia:", "Portal:", "File:", "Category:",
                  "Help:", "Template:", "Talk:", "User:", "Main_Page")
 SKIP_SUFFIXES = ("_filmography", "_discography", "_videography", "_bibliography")

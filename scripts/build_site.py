@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the Yesterday static site from data/days.json into site/.
+"""Generate the Fame Archive static site from data/days.json into site/.
 
 Stdlib only. Relative links throughout; canonical URLs point at
-https://yesterdayfamous.com so the pages.dev -> .com swap needs no rebuild.
+https://markddesouza.github.io/famearchive so the pages.dev -> .com swap needs no rebuild.
 No external fonts, no JS frameworks (one tiny inline script for share/copy).
 """
 import calendar as cal
@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
 SITE = ROOT / "site"
-CANON = "https://yesterdayfamous.com"
+CANON = "https://markddesouza.github.io/famearchive"
 BRAND = "Fame Archive"
 TAGLINE = ""
 
