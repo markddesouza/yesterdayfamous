@@ -83,10 +83,13 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:10px 0 16px}
+.calnav .prev,.calnav .next{white-space:nowrap}
+.selwrap{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle}
+.selwrap .tri{font-size:9px;line-height:1;color:var(--muted);height:9px}
 .calnav .prev{justify-self:start}.calnav .next{justify-self:end}
 .calnav h1{text-align:center}
-.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select{field-sizing:content;font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
@@ -552,9 +555,9 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
     prefix = "../"
     ym = f"{year:04d}-{month:02d}"
     idx = months.index(ym)
-    prev_link = (f'<a class="prev" href="{months[idx-1]}.html">&larr; {months[idx-1]}</a>'
+    prev_link = (f'<a class="prev" href="{months[idx-1]}.html">&larr; {cal.month_abbr[int(months[idx-1][5:7])]}</a>'
                  if idx > 0 else '<span class="prev"></span>')
-    next_link = (f'<a class="next" href="{months[idx+1]}.html">{months[idx+1]} &rarr;</a>'
+    next_link = (f'<a class="next" href="{months[idx+1]}.html">{cal.month_abbr[int(months[idx+1][5:7])]} &rarr;</a>'
                  if idx < len(months) - 1 else '<span class="next"></span>')
     years = sorted({ym[:4] for ym in months})
     months_by_year = {y: [int(ym[5:7]) for ym in months if ym[:4] == y]
@@ -569,10 +572,17 @@ def calendar_page(year, month, by_date, months, latest, canonical=None, extra_ht
               "function go(y,m){var ms=Y[y];if(ms.indexOf(+m)<0)"
               "m=String(ms[ms.length-1]).padStart(2,'0');"
               "location.href=y+'-'+String(m).padStart(2,'0')+'.html';}")
-    heading = (f'<h1><select aria-label="Month" onchange="go({year},this.value)">'
-               f'{month_opts}</select> '
+    m_up = '&#9650;' if month < max(months_by_year[str(year)]) else ''
+    m_dn = '&#9660;' if month > min(months_by_year[str(year)]) else ''
+    y_up = '&#9650;' if str(year) < max(years) else ''
+    y_dn = '&#9660;' if str(year) > min(years) else ''
+    heading = (f'<h1><span class="selwrap"><span class="tri">{m_up}</span>'
+               f'<select aria-label="Month" onchange="go({year},this.value)">'
+               f'{month_opts}</select><span class="tri">{m_dn}</span></span> '
+               f'<span class="selwrap"><span class="tri">{y_up}</span>'
                f'<select aria-label="Year" onchange="go(this.value,{month:02d})">'
-               f'{year_opts}</select></h1><script>{nav_js}</script>')
+               f'{year_opts}</select><span class="tri">{y_dn}</span></span></h1>'
+               f'<script>{nav_js}</script>')
     weeks = cal.Calendar(firstweekday=6).monthdayscalendar(year, month)
     rows = []
     for week in weeks:
