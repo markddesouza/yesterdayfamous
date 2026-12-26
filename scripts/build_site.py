@@ -443,7 +443,7 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} — {BRAND}</title>
 <meta name="description" content="{esc(description)}">
-<link rel="canonical" href="{CANON}{canonical_path}">
+<link rel="icon" type="image/png" href="{prefix}favicon.png"><link rel="canonical" href="{CANON}{canonical_path}">
 <meta property="og:title" content="{esc(title)} — {BRAND}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{CANON}{canonical_path}">{og}
@@ -751,6 +751,10 @@ def main():
         wins[d["winner"]] = wins.get(d["winner"], 0) + 1
     _logo = pathlib.Path(__file__).parent.parent / "assets-logo.svg"
     if _logo.exists(): (SITE / "logo.svg").write_bytes(_logo.read_bytes())
+    _fav = pathlib.Path(__file__).parent.parent / "assets-favicon.b64"
+    if _fav.exists():
+        import base64 as _b64
+        (SITE / "favicon.png").write_bytes(_b64.b64decode(_fav.read_text()))
     (SITE / "search-index.json").write_text(json.dumps(
         [[n, slug(n), wins.get(n, 0)] for n in sorted(people)],
         ensure_ascii=False, separators=(",", ":")))
