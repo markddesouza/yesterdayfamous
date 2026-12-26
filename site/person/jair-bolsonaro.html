@@ -3,10 +3,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jair Bolsonaro — Fame Archive</title>
 <meta name="description" content="President of Brazil from 2019 to 2023">
-<link rel="canonical" href="https://markddesouza.github.io/famearchive/person/jair-bolsonaro.html">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="canonical" href="https://famearchive.pages.dev/person/jair-bolsonaro.html">
 <meta property="og:title" content="Jair Bolsonaro — Fame Archive">
 <meta property="og:description" content="President of Brazil from 2019 to 2023">
-<meta property="og:url" content="https://markddesouza.github.io/famearchive/person/jair-bolsonaro.html"><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jair_Bolsonaro_em_24_de_abril_de_2019_%281%29_%28cropped%29.jpg/960px-Jair_Bolsonaro_em_24_de_abril_de_2019_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail">
+<meta property="og:url" content="https://famearchive.pages.dev/person/jair-bolsonaro.html"><meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jair_Bolsonaro_em_24_de_abril_de_2019_%281%29_%28cropped%29.jpg/960px-Jair_Bolsonaro_em_24_de_abril_de_2019_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail">
 <style>
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
 *{box-sizing:border-box}
@@ -69,10 +69,13 @@ ul.past .d:hover{text-decoration:underline}
 ul.past .n{font-size:19px;text-decoration:none}
 ul.past .n:hover{text-decoration:underline}
 .more{display:inline-block;margin-top:16px;font-size:15px}
-.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:baseline;margin:10px 0 16px}
+.calnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:10px 0 16px}
+.calnav .prev,.calnav .next{white-space:nowrap}
+.selwrap{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle}
+.selwrap .tri{font-size:9px;line-height:1;color:var(--muted);height:9px}
 .calnav .prev{justify-self:start}.calnav .next{justify-self:end}
 .calnav h1{text-align:center}
-.calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
+.calnav select{field-sizing:content;font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
@@ -193,7 +196,7 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 </style></head><body><div class="wrap">
 <header class="top"><a class="home" href="../index.html" title="Fame Archive"><img src="../logo.svg" alt="Fame Archive" style="height:44px;display:block"></a>
 <a class="home" href="../archive/index.html" title="Archive calendar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a></header>
-<script>(function(){var inp=document.getElementById('search');if(!inp)return;,box=document.getElementById('search-results'),idx=null,sel=-1;
+<script>(function(){var inp=document.getElementById('search');if(!inp)return;var box=document.getElementById('search-results'),idx=null,sel=-1;
 function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
 function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
 function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
