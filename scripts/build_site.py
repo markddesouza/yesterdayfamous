@@ -6,6 +6,7 @@ https://markddesouza.github.io/famearchive so the pages.dev -> .com swap needs n
 No external fonts, no JS frameworks (one tiny inline script for share/copy).
 """
 import calendar as cal
+import pathlib
 import html
 import json
 import re
@@ -742,6 +743,8 @@ def main():
     wins = {}
     for d in days:
         wins[d["winner"]] = wins.get(d["winner"], 0) + 1
+    _logo = pathlib.Path(__file__).parent.parent / "assets-logo.svg"
+    if _logo.exists(): (SITE / "logo.svg").write_bytes(_logo.read_bytes())
     (SITE / "search-index.json").write_text(json.dumps(
         [[n, slug(n), wins.get(n, 0)] for n in sorted(people)],
         ensure_ascii=False, separators=(",", ":")))
