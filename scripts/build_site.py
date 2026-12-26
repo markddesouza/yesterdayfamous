@@ -17,8 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
 SITE = ROOT / "site"
 CANON = "https://yesterdayfamous.com"
-BRAND = "Yesterday"
-TAGLINE = "The most famous person of the day before."
+BRAND = "Fame Archive"
+TAGLINE = ""
 
 CSS = """
 :root{--ink:#111;--muted:#6b6b6b;--rule:#111;--hair:#ddd;--accent:#b3001b;--paper:#fdfcf9}
@@ -437,8 +437,8 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{CANON}{canonical_path}">{og}
 <style>{CSS}</style></head><body><div class="wrap">
-<header class="top"><a class="home" href="{prefix}index.html">Yesterday</a>
-<a class="home" href="{prefix}archive/index.html">Archive</a>
+<header class="top"><a class="home" href="{prefix}index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
+<a class="home" href="{prefix}archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
 <span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
 <script>(function(){{var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
 function norm(s){{return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}}
@@ -456,7 +456,7 @@ else if(e.key==='Enter'){{location.href=links[Math.max(sel,0)].href}}
 else if(e.key==='Escape'){{box.style.display='none';inp.blur()}}}});
 document.addEventListener('click',function(e){{if(!e.target.closest('.searchbox'))box.style.display='none'}});}})();</script>
 {body}
-<footer>{BRAND} — {TAGLINE}</footer>{clear_js}
+<footer>{BRAND}</footer>{clear_js}
 </div></body></html>
 """
 
@@ -521,7 +521,6 @@ def day_body(day, days, depth, hero=True):
                      f'<a class="more" href="{prefix}archive/index.html">See the full archive calendar &rarr;</a>')
     share_text = f'{day["winner"]} was the most famous person on {fmt_date(day["date"])}.'
     return f"""
-<div class="masthead"><div class="brand">{BRAND}</div><div class="tag">{TAGLINE}</div></div>
 <div class="dateline">{fmt_date(day["date"])}</div>
 <div class="winner"><div class="kicker">Most famous person</div>
 <h1><a href="{prefix}person/{slug(day["winner"])}.html">{esc(day["winner"])}</a></h1>
@@ -715,7 +714,7 @@ def main():
     from email.utils import format_datetime
     from datetime import datetime, timezone
     items="".join(f"""<item><title>{esc(d['winner'])} — {fmt_date(d['date'])}</title><link>{CANON}/day/{d['date']}.html</link><guid>{CANON}/day/{d['date']}.html</guid><pubDate>{format_datetime(datetime.fromisoformat(d['date']).replace(hour=14,minute=30,tzinfo=timezone.utc))}</pubDate><description>{esc(d.get('why') or d['winner']+' was the most famous person that day.')} ({esc(d.get('category') or 'Other')}, {esc(d.get('sentiment') or 'neutral')})</description></item>""" for d in reversed(days))
-    (SITE / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Yesterday</title><link>'+CANON+'</link><description>'+TAGLINE+'</description>'+items+'</channel></rss>\n')
+    (SITE / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Fame Archive</title><link>'+CANON+'</link><description>'+TAGLINE+'</description>'+items+'</channel></rss>\n')
     ly, lm = int(months[-1][:4]), int(months[-1][5:7])
     archive_index = calendar_page(ly, lm, by_date, months, latest["date"],
                       canonical="/archive/")
