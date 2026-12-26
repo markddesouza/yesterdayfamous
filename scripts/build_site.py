@@ -26,7 +26,7 @@ CSS = """
 body{margin:0;background:var(--paper);color:var(--ink);
  font-family:Georgia,'Times New Roman',Times,serif;line-height:1.45}
 a{color:inherit}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px 64px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
 header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
@@ -426,6 +426,10 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
     # Archive filters persist across month navigation only; leaving the
     # archive (any non-archive page) resets them.
     clear_js = "" if canonical_path.startswith("/archive/") else CLEAR_FILTER_JS
+    if canonical_path.startswith("/archive/"):
+        top_right = '<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span>'
+    else:
+        top_right = f'<a class="home" href="{prefix}archive/index.html" title="Archive calendar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>'
     og = f'<meta property="og:image" content="{esc(og_image)}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -437,10 +441,9 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{CANON}{canonical_path}">{og}
 <style>{CSS}</style></head><body><div class="wrap">
-<header class="top"><a class="home" href="{prefix}index.html" title="Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Home"><path d="M3 11 L12 3 L21 11"/><path d="M6 9.5 V21 H18 V9.5"/><path d="M10 21 V14 H14 V21"/></svg></a>
-<a class="home" href="{prefix}archive/index.html" title="Archive"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-label="Archive calendar"><rect x="3" y="5" width="18" height="16"/><path d="M3 10 H21"/><path d="M8 3 V7 M16 3 V7"/></svg></a>
-<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
-<script>(function(){{var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+<header class="top"><a class="home" href="{prefix}index.html" title="Fame Archive"><img src="{prefix}logo.svg" alt="Fame Archive" style="height:44px;display:block"></a>
+{top_right}</header>
+<script>(function(){{var inp=document.getElementById('search');if(!inp)return;,box=document.getElementById('search-results'),idx=null,sel=-1;
 function norm(s){{return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}}
 function load(){{if(idx)return;fetch('{prefix}search-index.json').then(function(r){{return r.json()}}).then(function(d){{idx=d;render()}})}}
 function render(){{var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){{box.style.display='none';return}}
