@@ -450,7 +450,7 @@ def page(title, canonical_path, body, depth=0, description=TAGLINE, og_image="")
 <style>{CSS}</style></head><body><div class="wrap">
 <header class="top"><a class="home" href="{prefix}index.html" title="Fame Archive"><img src="{prefix}logo.svg" alt="Fame Archive" style="height:44px;display:block"></a>
 {top_right}</header>
-<script>(function(){{var inp=document.getElementById('search');if(!inp)return;,box=document.getElementById('search-results'),idx=null,sel=-1;
+<script>(function(){{var inp=document.getElementById('search');if(!inp)return;var box=document.getElementById('search-results'),idx=null,sel=-1;
 function norm(s){{return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}}
 function load(){{if(idx)return;fetch('{prefix}search-index.json').then(function(r){{return r.json()}}).then(function(d){{idx=d;render()}})}}
 function render(){{var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){{box.style.display='none';return}}
