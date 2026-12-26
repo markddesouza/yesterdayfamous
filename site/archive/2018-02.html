@@ -244,7 +244,7 @@ document.addEventListener('click',function(e){if(!e.target.closest('.searchbox')
        }else{ state[it.value]=!state[it.value]; now=state[it.value]; }
        b.className=now?'on':'';b.setAttribute('aria-pressed',now);apply();};
      panel.appendChild(b);});}
- group('Genre',cats.map(function(c){return{label:c,value:c};}),'cat');
+ group('Genre',cats.filter(function(c){return c!=='Other'}).map(function(c){return{label:c,value:c};}),'cat');
  group('Sentiment',sents.map(function(c){return{label:c.charAt(0).toUpperCase()+c.slice(1),value:c};}),'sent');
  group('Extras',[{label:'Repeat winners',value:'repeat'},
    {label:'100×+ spike',value:'spike'},
