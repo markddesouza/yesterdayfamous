@@ -18,6 +18,13 @@ header.top{display:flex;align-items:baseline;justify-content:space-between;
  padding:18px 0 10px;border-bottom:3px double var(--rule)}
 .home{font-weight:bold;text-decoration:none;font-size:15px;letter-spacing:.02em}
 .home:hover{text-decoration:underline}
+.searchbox{position:relative}
+.searchbox input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--hair);border-radius:999px;background:transparent;color:inherit;width:150px}
+.searchbox input:focus{outline:2px solid var(--accent);outline-offset:1px;width:210px}
+#search-results{position:absolute;right:0;top:calc(100% + 6px);width:min(320px,86vw);background:#fff;border:1px solid var(--hair);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);overflow:hidden;z-index:50;display:none}
+#search-results a{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;text-decoration:none;font-size:15px}
+#search-results a:hover,#search-results a.sel{background:#f4f2ec}
+#search-results .wins{color:var(--muted);font-size:13px;white-space:nowrap}
 .masthead{text-align:center;padding:26px 0 6px}
 .masthead .brand{font-size:clamp(44px,11vw,76px);font-weight:bold;letter-spacing:-.01em;line-height:1}
 .masthead .tag{color:var(--muted);font-style:italic;margin-top:6px;font-size:16px}
@@ -67,7 +74,7 @@ ul.past .n:hover{text-decoration:underline}
 .calnav h1{text-align:center}
 .calnav select{font:inherit;font-weight:bold;color:inherit;background:transparent;border:none;appearance:none;-webkit-appearance:none;cursor:pointer;text-align:center;padding:0;margin:0}
 .calnav select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-table.cal td .nm-short{display:none}
+table.cal td span.nm-short{display:none!important}
 .calnav h1{font-size:32px;margin:0}
 .calnav a{text-decoration:none;color:var(--muted)}
 .calnav a:hover{text-decoration:underline;color:var(--ink)}
@@ -175,8 +182,8 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
  table.cal td{padding:2px}
  table.cal td .num{font-size:10px}
  table.cal td .nm{font-size:9px;white-space:normal;overflow:visible;text-overflow:clip}
- table.cal td .nm-full{display:none}
- table.cal td .nm-short{display:block}
+ table.cal td span.nm-full{display:none!important}
+ table.cal td span.nm-short{display:block!important}
  table.cal td .cal-initials{font-size:14px}
  table.stats{table-layout:fixed}
  table.stats td{font-size:15px;overflow-wrap:break-word}
@@ -185,15 +192,31 @@ table.stats td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:
 }
 </style></head><body><div class="wrap">
 <header class="top"><a class="home" href="../index.html">Yesterday</a>
-<a class="home" href="../archive/index.html">Archive</a></header>
-<div class="masthead"><div class="brand">Stats</div><div class="tag">4195 days on record.</div></div>
+<a class="home" href="../archive/index.html">Archive</a>
+<span class="searchbox"><input id="search" type="search" placeholder="Search people" autocomplete="off" aria-label="Search people"><span id="search-results"></span></span></header>
+<script>(function(){var inp=document.getElementById('search'),box=document.getElementById('search-results'),idx=null,sel=-1;
+function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function load(){if(idx)return;fetch('../search-index.json').then(function(r){return r.json()}).then(function(d){idx=d;render()})}
+function render(){var q=norm(inp.value.trim());sel=-1;if(!idx||q.length<2){box.style.display='none';return}
+var hits=idx.filter(function(p){return norm(p[0]).indexOf(q)>=0}).sort(function(a,b){return (norm(a[0]).indexOf(q)-norm(b[0]).indexOf(q))||(b[2]-a[2])}).slice(0,8);
+if(!hits.length){box.style.display='none';return}
+box.innerHTML=hits.map(function(p){return '<a href="../person/'+p[1]+'.html"><span>'+p[0]+'</span>'+(p[2]?'<span class="wins">'+p[2]+(p[2]==1?' day':' days')+'</span>':'')+'</a>'}).join('');
+box.style.display='block'}
+inp.addEventListener('focus',load);inp.addEventListener('input',function(){load();render()});
+inp.addEventListener('keydown',function(e){var links=box.querySelectorAll('a');if(!links.length)return;
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;
+links.forEach(function(a,i){a.classList.toggle('sel',i===sel)})}
+else if(e.key==='Enter'){location.href=links[Math.max(sel,0)].href}
+else if(e.key==='Escape'){box.style.display='none';inp.blur()}});
+document.addEventListener('click',function(e){if(!e.target.closest('.searchbox'))box.style.display='none'});})();</script>
+<div class="masthead"><div class="brand">Stats</div><div class="tag">4194 days on record.</div></div>
 <h2 class="section">Records</h2><table class="stats">
-<tr><td>Longest streak — Jeffrey Dahmer</td><td class="n">16 days</td></tr>
+<tr><td>Longest streak — <a href="../person/jeffrey-dahmer.html">Jeffrey Dahmer</a></td><td class="n">16 days</td></tr>
 <tr><td>Biggest spike — <a href="../day/2018-05-23.html">Meghan, Duchess of Sussex</a></td><td class="n">822294&times;</td></tr>
 <tr><td>Most views — <a href="../day/2025-09-10.html">Charlie Kirk</a></td><td class="n">14,954,133</td></tr>
 </table>
 <h2 class="section">Top repeat winners</h2><table class="stats"><tr><td><a href="../person/donald-trump.html">Donald Trump</a></td><td class="n">50 days</td></tr><tr><td><a href="../person/jeffrey-epstein.html">Jeffrey Epstein</a></td><td class="n">28 days</td></tr><tr><td><a href="../person/kamala-harris.html">Kamala Harris</a></td><td class="n">23 days</td></tr><tr><td><a href="../person/meghan-duchess-of-sussex.html">Meghan, Duchess of Sussex</a></td><td class="n">21 days</td></tr><tr><td><a href="../person/elizabeth-ii.html">Elizabeth II</a></td><td class="n">17 days</td></tr><tr><td><a href="../person/elon-musk.html">Elon Musk</a></td><td class="n">17 days</td></tr><tr><td><a href="../person/jeffrey-dahmer.html">Jeffrey Dahmer</a></td><td class="n">17 days</td></tr></table>
-<h2 class="section">Why they were famous</h2><table class="stats"><tr><td>Death<div class="sbar" style="width:100%"></div></td><td class="n">1244</td></tr><tr><td>Entertainment<div class="sbar" style="width:66%"></div></td><td class="n">822</td></tr><tr><td>Sports<div class="sbar" style="width:57%"></div></td><td class="n">707</td></tr><tr><td>Other<div class="sbar" style="width:46%"></div></td><td class="n">570</td></tr><tr><td>Politics<div class="sbar" style="width:45%"></div></td><td class="n">565</td></tr><tr><td>Crime &amp; courts<div class="sbar" style="width:19%"></div></td><td class="n">237</td></tr><tr><td>Business<div class="sbar" style="width:4%"></div></td><td class="n">48</td></tr><tr><td>Science<div class="sbar" style="width:0%"></div></td><td class="n">2</td></tr></table>
-<h2 class="section">Positive vs Negative</h2><table class="stats"><tr><td>Negative<div class="sbar" style="width:100%"></div></td><td class="n">1804</td></tr><tr><td>Positive<div class="sbar" style="width:80%"></div></td><td class="n">1438</td></tr><tr><td>Mixed<div class="sbar" style="width:53%"></div></td><td class="n">953</td></tr></table>
+<h2 class="section">Why they were famous</h2><table class="stats"><tr><td>Death<div class="sbar" style="width:100%"></div></td><td class="n">1243</td></tr><tr><td>Entertainment<div class="sbar" style="width:66%"></div></td><td class="n">822</td></tr><tr><td>Sports<div class="sbar" style="width:57%"></div></td><td class="n">707</td></tr><tr><td>Other<div class="sbar" style="width:46%"></div></td><td class="n">570</td></tr><tr><td>Politics<div class="sbar" style="width:45%"></div></td><td class="n">565</td></tr><tr><td>Crime &amp; courts<div class="sbar" style="width:19%"></div></td><td class="n">237</td></tr><tr><td>Business<div class="sbar" style="width:4%"></div></td><td class="n">48</td></tr><tr><td>Science<div class="sbar" style="width:0%"></div></td><td class="n">2</td></tr></table>
+<h2 class="section">Positive vs Negative</h2><table class="stats"><tr><td>Negative<div class="sbar" style="width:100%"></div></td><td class="n">1803</td></tr><tr><td>Positive<div class="sbar" style="width:80%"></div></td><td class="n">1438</td></tr><tr><td>Mixed<div class="sbar" style="width:53%"></div></td><td class="n">953</td></tr></table>
 <footer>Yesterday — The most famous person of the day before.</footer><script>try{sessionStorage.removeItem('yesterday-archive-filters')}catch(e){}</script>
 </div></body></html>

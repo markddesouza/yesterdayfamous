@@ -702,7 +702,7 @@ def main():
     repeat_html="".join(f'<tr><td><a href="../person/{slug(n)}.html">{esc(n)}</a></td><td class="n">{c} days</td></tr>' for n,c in repeat) or '<tr><td>No repeat winners yet</td><td class="n">—</td></tr>'
     stats_body=f"""<div class="masthead"><div class="brand">Stats</div><div class="tag">{len(days)} days on record.</div></div>
 <h2 class="section">Records</h2><table class="stats">
-<tr><td>Longest streak — {esc(best_name)}</td><td class="n">{best_streak} days</td></tr>
+<tr><td>Longest streak — <a href="../person/{slug(best_name)}.html">{esc(best_name)}</a></td><td class="n">{best_streak} days</td></tr>
 <tr><td>Biggest spike — <a href="../day/{biggest_spike['date']}.html">{esc(biggest_spike['winner'])}</a></td><td class="n">{biggest_spike['spike']:g}&times;</td></tr>
 <tr><td>Most views — <a href="../day/{most_views['date']}.html">{esc(most_views['winner'])}</a></td><td class="n">{most_views['views']:,}</td></tr>
 </table>
