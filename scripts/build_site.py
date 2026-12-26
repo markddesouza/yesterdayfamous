@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "days.json"
 SITE = ROOT / "site"
-CANON = "https://markddesouza.github.io/famearchive"
+CANON = "https://famearchive.pages.dev"
 BRAND = "Fame Archive"
 TAGLINE = ""
 
@@ -541,7 +541,7 @@ def day_body(day, days, depth, hero=True):
 <div class="chip-row">{chip(day)}</div>
 {why}
 {countdown_html() if depth==0 else ""}
-<div class="share"><button onclick="navigator.clipboard&&navigator.clipboard.writeText({json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')});this.textContent='Copied'">Share</button></div>
+<div class="share"><button data-share={json.dumps(share_text + ' ' + CANON + '/day/' + day['date'] + '.html')} onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.share);this.textContent='Copied'">Share</button></div>
 </div>
 {past_html}
 {also_that_day(day, depth, compact=True) if depth else ""}
